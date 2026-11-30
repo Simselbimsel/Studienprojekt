@@ -1,0 +1,33 @@
+<?xml version="1.0" ?>
+<timetable station="Türkheim(Bay)Bf">
+	<s id="-678243083420967899-2611300734-12">
+		<tl t="p" o="GYRE" c="ARV" n="78914"/>
+		<ar pt="2611300919" pp="3" l="RE96" fb="RE96" ppth="Lindau-Reutin|Lindau-Insel|Hergatz|Wangen(Allgäu)|Kißlegg|Leutkirch|Aichstetten|Marstetten-Aitrach|Tannheim(Württ)|Memmingen|Mindelheim"/>
+		<dp pt="2611300920" pp="3" l="RE96" fb="RE96" ppth="Buchloe|Kaufering|Geltendorf|München-Pasing|München Hbf"/>
+	</s>
+	<s id="-6460059138823274772-2611300907-2">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57561"/>
+		<ar pt="2611300914" pp="4" l="RE73" fb="RE73" ppth="Bad Wörishofen"/>
+	</s>
+	<s id="4198453754277309874-2611300907-6">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57507"/>
+		<ar pt="2611300938" pp="3" l="RE71" fb="RE71" ppth="Memmingen|Sontheim(Schwab)|Stetten(Schwab)|Mindelheim|Rammingen(Bay)"/>
+		<dp pt="2611300944" pp="3" l="RE71" fb="RE71" wings="-5313323808924571187-2611300935" ppth="Buchloe|Augsburg Hbf"/>
+		<tra t="v" id="-4509253919983916137" ref-to="-5313323808924571187-2611300935" s="a" o="p" jt="j"/>
+	</s>
+	<s id="5100309247804856749-2611300912-2">
+		<tl t="p" o="GYRE" c="ARV" n="78921"/>
+		<ar pt="2611300917" pp="1" l="RE72" fb="RE72" ppth="Buchloe"/>
+		<dp pt="2611300920" pp="1" l="RE72" fb="RE72" ppth="Rammingen(Bay)|Mindelheim|Stetten(Schwab)|Sontheim(Schwab)|Memmingen"/>
+	</s>
+	<s id="8114702797430511019-2611300922-1">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57560"/>
+		<dp pt="2611300922" pp="4" l="RE73" fb="RE73" ppth="Bad Wörishofen"/>
+	</s>
+	<s id="-5313323808924571187-2611300935-2">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57527"/>
+		<ar pt="2611300941" pp="3" l="RE73" fb="RE73" ppth="Bad Wörishofen"/>
+		<dp pt="2611300944" pp="3" l="RE73" fb="RE73" ppth="Buchloe|Augsburg Hbf"/>
+		<tra t="v" id="-4509253919983916137" ref-from="4198453754277309874-2611300907" s="a" o="p" jt="j"/>
+	</s>
+</timetable>
