@@ -1,0 +1,30 @@
+<?xml version="1.0" ?>
+<timetable station="Schwabmünchen">
+	<s id="-4147790645534504248-2612011236-4">
+		<tl f="N" t="p" o="8007D4" c="RE" n="57419"/>
+		<ar pt="2612011328" pp="3" l="RE79" fb="RE79" ppth="Kempten(Allgäu)Hbf|Kaufbeuren|Buchloe"/>
+		<dp pt="2612011329" pp="3" l="RE79" fb="RE79" ppth="Bobingen|Augsburg Hbf"/>
+	</s>
+	<s id="-3023146805601000319-2612011246-6">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62740"/>
+		<ar pt="2612011308" pp="1" l="RB77" fb="RB77" ppth="Augsburg Hbf|Augsburg Morellstr.|Augsburg Messe|Inningen|Bobingen"/>
+		<dp pt="2612011308" pp="1" l="RB77" fb="RB77" ppth="Buchloe|Kaufbeuren|Biessenhofen|Ebenhofen|Marktoberdorf Nord|Marktoberdorf|Marktoberdorf Schule|Leuterschach|Lengenwang|Seeg|Weizern-Hopferau|Füssen"/>
+	</s>
+	<s id="-2454037141098681617-2612011327-6">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57510"/>
+		<ar pt="2612011351" pp="1" l="RE73" fb="RE73" wings="6228200794411567716-2612011327" ppth="Augsburg Hbf|Augsburg Morellstr.|Augsburg Messe|Inningen|Bobingen"/>
+		<dp pt="2612011352" pp="1" l="RE73" fb="RE73" wings="6228200794411567716-2612011327" ppth="Buchloe|Türkheim(Bay)Bf|Bad Wörishofen"/>
+		<tra t="v" id="-5739327274789429689" ref-to="6228200794411567716-2612011327" s="a" o="p"/>
+	</s>
+	<s id="6228200794411567716-2612011327-6">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57530"/>
+		<ar pt="2612011351" pp="1" l="RE71" fb="RE71" ppth="Augsburg Hbf|Augsburg Morellstr.|Augsburg Messe|Inningen|Bobingen"/>
+		<dp pt="2612011352" pp="1" l="RE71" fb="RE71" ppth="Buchloe|Türkheim(Bay)Bf|Rammingen(Bay)|Mindelheim|Stetten(Schwab)|Sontheim(Schwab)|Memmingen"/>
+		<tra t="v" id="-5739327274789429689" ref-from="-2454037141098681617-2612011327" s="a" o="p"/>
+	</s>
+	<s id="-429407822370893915-2612011338-2">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62751"/>
+		<ar pt="2612011347" pp="3" l="RB77" fb="RB77" ppth="Buchloe"/>
+		<dp pt="2612011348" pp="3" l="RB77" fb="RB77" ppth="Bobingen|Inningen|Augsburg Messe|Augsburg Morellstr.|Augsburg Hbf"/>
+	</s>
+</timetable>

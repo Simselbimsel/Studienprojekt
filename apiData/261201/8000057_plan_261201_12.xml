@@ -1,0 +1,62 @@
+<?xml version="1.0" ?>
+<timetable station="Buchloe">
+	<s id="-6824535405539281740-2612011043-12">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3291"/>
+		<ar pt="2612011253" pp="2" l="RE7" fb="RE7" ppth="Lindau-Reutin|Lindau-Insel|Hergatz|Heimenkirch|Röthenbach(Allgäu)|Oberstaufen|Immenstadt|Kempten(Allgäu)Hbf|Günzach|Biessenhofen|Kaufbeuren"/>
+		<dp pt="2612011255" pp="2" l="RE7" fb="RE7" ppth="Augsburg Hbf"/>
+	</s>
+	<s id="-3447816127011628747-2612010932-3">
+		<tl t="p" o="85" c="ECE" n="99"/>
+		<ar pt="2612011223" pp="3" fb="ECE 99" pde="Zürich HB" ppth="Lindau-Reutin|Memmingen"/>
+		<dp pt="2612011225" pp="3" fb="ECE 99" ppth="München Hbf Gl.27-36"/>
+	</s>
+	<s id="-7496138102815450433-2612011120-12">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62747"/>
+		<ar pt="2612011230" pp="2" l="RB77" fb="RB77" ppth="Füssen|Weizern-Hopferau|Seeg|Lengenwang|Leuterschach|Marktoberdorf Schule|Marktoberdorf|Marktoberdorf Nord|Ebenhofen|Biessenhofen|Kaufbeuren"/>
+		<dp pt="2612011238" pp="2" l="RB77" fb="RB77" ppth="Schwabmünchen|Bobingen|Inningen|Augsburg Messe|Augsburg Morellstr.|Augsburg Hbf"/>
+	</s>
+	<s id="5741248698940018024-2612011132-5">
+		<tl t="p" o="GYRE" c="ARV" n="78931"/>
+		<ar pt="2612011232" pp="3" l="RE96" fb="RE96" ppth="München Hbf|München-Pasing|Geltendorf|Kaufering"/>
+		<dp pt="2612011233" pp="3" l="RE96" fb="RE96" ppth="Türkheim(Bay)Bf|Mindelheim|Memmingen|Tannheim(Württ)|Marstetten-Aitrach|Aichstetten|Leutkirch|Kißlegg|Wangen(Allgäu)|Hergatz|Lindau-Insel|Lindau-Reutin"/>
+	</s>
+	<s id="-5617111448487572386-2612011136-3">
+		<tl f="N" t="p" o="8007D4" c="RE" n="57417"/>
+		<ar pt="2612011218" pp="1" l="RE79" fb="RE79" ppth="Kempten(Allgäu)Hbf|Kaufbeuren"/>
+	</s>
+	<s id="-686650174691011472-2612011138-2">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57508"/>
+		<ar pt="2612011204" pp="5" l="RE73" fb="RE73" wings="-881954567041668716-2612011138" ppth="Augsburg Hbf"/>
+		<dp pt="2612011207" pp="5" l="RE73" fb="RE73" wings="-881954567041668716-2612011138" ppth="Türkheim(Bay)Bf|Bad Wörishofen"/>
+		<tra t="v" id="4905680011389957712" ref-to="-881954567041668716-2612011138" s="a" o="p"/>
+	</s>
+	<s id="-881954567041668716-2612011138-2">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57528"/>
+		<ar pt="2612011204" pp="5" l="RE71" fb="RE71" ppth="Augsburg Hbf"/>
+		<dp pt="2612011207" pp="5" l="RE71" fb="RE71" ppth="Türkheim(Bay)Bf|Rammingen(Bay)|Mindelheim|Stetten(Schwab)|Sontheim(Schwab)|Memmingen"/>
+		<tra t="v" id="4905680011389957712" ref-from="-686650174691011472-2612011138" s="a" o="p"/>
+	</s>
+	<s id="-8965369099917231588-2612011146-3">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3880"/>
+		<ar pt="2612011204" pp="4" l="RE70" fb="RE70" ppth="Geltendorf|Kaufering"/>
+		<dp pt="2612011207" pp="4" l="RE70" fb="RE70" ppth="Kaufbeuren|Biessenhofen|Günzach|Kempten(Allgäu)Hbf|Immenstadt|Oberstaufen|Röthenbach(Allgäu)|Heimenkirch|Hergatz|Lindau-Insel|Lindau-Reutin"/>
+	</s>
+	<s id="-2482187170066926053-2612011147-7">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62736"/>
+		<ar pt="2612011220" pp="5" l="RB77" fb="RB77" ppth="Augsburg Hbf|Augsburg Morellstr.|Augsburg Messe|Inningen|Bobingen|Schwabmünchen"/>
+		<dp pt="2612011230" pp="5" l="RB77" fb="RB77" ppth="Kaufbeuren|Biessenhofen|Ebenhofen|Marktoberdorf Nord|Marktoberdorf|Marktoberdorf Schule|Leuterschach|Lengenwang|Seeg|Weizern-Hopferau|Füssen"/>
+	</s>
+	<s id="-5131629811233261612-2612011207-7">
+		<tl t="p" o="GYRE" c="ARV" n="78924"/>
+		<ar pt="2612011247" pp="3" l="RE72" fb="RE72" ppth="Memmingen|Sontheim(Schwab)|Stetten(Schwab)|Mindelheim|Rammingen(Bay)|Türkheim(Bay)Bf"/>
+	</s>
+	<s id="-3994666563350735500-2612011208-4">
+		<tl f="N" t="p" o="8007D4" c="RE" n="57414"/>
+		<ar pt="2612011237" pp="5" l="RE79" fb="RE79" ppth="Augsburg Hbf|Bobingen|Schwabmünchen"/>
+		<dp pt="2612011238" pp="5" l="RE79" fb="RE79" ppth="Kaufbeuren|Kempten(Allgäu)Hbf"/>
+	</s>
+	<s id="-2084421771954557666-2612011237-3">
+		<tl f="N" t="p" o="8007D5" c="RE" n="59680"/>
+		<ar pt="2612011255" pp="1" l="RE70" fb="RE70" ppth="Geltendorf|Kaufering"/>
+	</s>
+</timetable>
