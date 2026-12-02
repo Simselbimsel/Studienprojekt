@@ -1,0 +1,44 @@
+<?xml version="1.0" ?>
+<timetable station="Pegnitz">
+	<s id="4289875069109015707-2612021546-12">
+		<tl f="N" t="p" o="800759" c="RE" n="3442"/>
+		<ar pt="2612021718" pp="2" l="RE38" fb="RE38" ppth="Bamberg|Bad Staffelstein|Lichtenfels|Burgkunstadt|Kulmbach|Untersteinach(b Stadtsteinach)|Neuenmarkt-Wirsberg|Trebgast|Harsdorf|Bayreuth Hbf|Creußen(Oberfr)"/>
+		<dp pt="2612021719" pp="2" l="RE38" fb="RE38" ppth="Hersbruck(r Pegnitz)|Nürnberg Hbf"/>
+	</s>
+	<s id="6969478781875532009-2612021636-5">
+		<tl f="N" t="p" o="800759" c="RE" n="3034"/>
+		<ar pt="2612021744" pp="2" l="RE30" fb="RE30" ppth="Hof Hbf|Münchberg|Trebgast|Bayreuth Hbf"/>
+		<dp pt="2612021746" pp="2" l="RE30" fb="RE30" ppth="Neuhaus(Pegnitz)|Nürnberg Hbf"/>
+	</s>
+	<s id="-2579229728982164799-2612021637-3">
+		<tl f="N" t="p" o="800759" c="RE" n="3091"/>
+		<ar pt="2612021714" pp="1" l="RE30" fb="RE30" wings="6130605909631607722-2612021637|8910633439739045804-2612021637" ppth="Nürnberg Hbf|Neuhaus(Pegnitz)"/>
+		<dp pt="2612021716" pp="1" l="RE30" fb="RE30" ppth="Schnabelwaid|Creußen(Oberfr)|Bayreuth Hbf"/>
+		<tra t="v" id="-8594444654857473014" ref-to="6130605909631607722-2612021637" s="a" o="p" jt="s"/>
+		<tra t="v" id="-8002922802671035351" ref-to="8910633439739045804-2612021637" s="a" o="p" jt="s"/>
+	</s>
+	<s id="8910633439739045804-2612021637-3">
+		<tl f="N" t="p" o="800759" c="RE" n="4891"/>
+		<ar pt="2612021714" pp="1" l="RE31" fb="RE31" wings="6130605909631607722-2612021637" ppth="Nürnberg Hbf|Neuhaus(Pegnitz)"/>
+		<dp pt="2612021720" pp="1" l="RE31" fb="RE31" wings="6130605909631607722-2612021637" ppth="Kirchenlaibach|Marktredwitz|Oberkotzau|Hof Hbf"/>
+		<tra t="v" id="-8002922802671035351" ref-from="-2579229728982164799-2612021637" s="a" o="p" jt="s"/>
+		<tra t="v" id="1154116539727009361" ref-to="6130605909631607722-2612021637" s="a" o="p"/>
+	</s>
+	<s id="6130605909631607722-2612021637-3">
+		<tl f="N" t="p" o="800759" c="RE" n="5291"/>
+		<ar pt="2612021714" pp="1" l="RE33" fb="RE33" ppth="Nürnberg Hbf|Neuhaus(Pegnitz)"/>
+		<dp pt="2612021720" pp="1" l="RE33" fb="RE33" ppth="Kirchenlaibach|Marktredwitz|Arzberg(Oberfr)|Schirnding|Cheb"/>
+		<tra t="v" id="-8594444654857473014" ref-from="-2579229728982164799-2612021637" s="a" o="p" jt="s"/>
+		<tra t="v" id="1154116539727009361" ref-from="8910633439739045804-2612021637" s="a" o="p"/>
+	</s>
+	<s id="-2753957614413638980-2612021705-3">
+		<tl f="N" t="p" o="800759" c="RE" n="3415"/>
+		<ar pt="2612021743" pp="1" l="RE32" fb="RE32" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)"/>
+		<dp pt="2612021744" pp="1" l="RE32" fb="RE32" ppth="Bayreuth Hbf|Trebgast|Neuenmarkt-Wirsberg|Kulmbach|Burgkunstadt|Hochstadt-Marktzeuln|Lichtenfels"/>
+	</s>
+	<s id="8110284145164295484-2612021709-3">
+		<tl f="N" t="p" o="800759" c="RE" n="3834"/>
+		<ar pt="2612021740" pp="2" l="RE31" fb="RE31" ppth="Marktredwitz|Kirchenlaibach"/>
+		<dp pt="2612021746" pp="2" l="RE31" fb="RE31" ppth="Neuhaus(Pegnitz)|Nürnberg Hbf"/>
+	</s>
+</timetable>
