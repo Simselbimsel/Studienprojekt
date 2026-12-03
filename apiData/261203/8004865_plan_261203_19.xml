@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<timetable station="Poppenhausen">
+	<s id="-8636949297921472620-2612031810-17">
+		<tl f="D" t="p" o="EB" c="EB" n="80699"/>
+		<ar pt="2612031934" pp="1" l="RB50" fb="RB50" ppth="Gemünden(Main)|Kleingemünden|Wolfsmünster|Gräfendorf|Michelaubrück|Weickersgrüben|Morlesau|Diebach|Hammelburg|Hammelburg Ost|Westheim-Langendorf|Elfershausen-Trimberg|Euerdorf|Bad Kissingen|Oerlenbach|Ebenhausen(Unterfr)"/>
+		<dp pt="2612031934" pp="1" l="RB50" fb="RB50" ppth="Oberwerrn|Schweinfurt Hbf|Schweinfurt Mitte|Schweinfurt Stadt"/>
+		<tra t="v" id="-2482643081144942181" ref-from="3331392421364936410-2612031906" s="a" o="p"/>
+	</s>
+	<s id="-6738052640766598330-2612031905-4">
+		<tl f="D" t="p" o="EB" c="EB" n="80696"/>
+		<ar pt="2612031924" pp="1" l="RB50" fb="RB50" ppth="Schweinfurt Stadt|Schweinfurt Mitte|Schweinfurt Hbf"/>
+		<dp pt="2612031925" pp="1" l="RB50" fb="RB50" ppth="Ebenhausen(Unterfr)|Oerlenbach|Bad Kissingen|Euerdorf|Elfershausen-Trimberg|Westheim-Langendorf|Hammelburg Ost|Hammelburg|Diebach|Morlesau|Weickersgrüben|Michelaubrück|Gräfendorf|Wolfsmünster|Kleingemünden|Gemünden(Main)"/>
+		<tra t="v" id="-8915428740870099934" ref-from="-5468455811296866670-2612031905" s="a" o="p"/>
+	</s>
+	<s id="-5468455811296866670-2612031905-4">
+		<tl f="D" t="p" o="EB" c="EB" n="80756"/>
+		<ar pt="2612031924" pp="1" l="RB40" fb="RB40" wings="-6738052640766598330-2612031905" ppth="Schweinfurt Stadt|Schweinfurt Mitte|Schweinfurt Hbf"/>
+		<dp pt="2612031925" pp="1" l="RB40" fb="RB40" wings="-6738052640766598330-2612031905" ppth="Ebenhausen(Unterfr)|Rottershausen|Münnerstadt|Burglauer|Bad Neustadt(Saale)|Mellrichstadt Bf|Rentwertshausen|Bibra|Wölfershausen|Grimmenthal|Untermaßfeld|Meiningen"/>
+		<tra t="v" id="-8915428740870099934" ref-to="-6738052640766598330-2612031905" s="a" o="p"/>
+	</s>
+	<s id="3331392421364936410-2612031906-6">
+		<tl f="D" t="p" o="EB" c="EB" n="80757"/>
+		<ar pt="2612031934" pp="1" l="RB40" fb="RB40" wings="-8636949297921472620-2612031810" ppth="Bad Neustadt(Saale)|Burglauer|Münnerstadt|Rottershausen|Ebenhausen(Unterfr)"/>
+		<dp pt="2612031934" pp="1" l="RB40" fb="RB40" wings="-8636949297921472620-2612031810" ppth="Oberwerrn|Schweinfurt Hbf|Schweinfurt Mitte|Schweinfurt Stadt"/>
+		<tra t="v" id="-2482643081144942181" ref-to="-8636949297921472620-2612031810" s="a" o="p"/>
+	</s>
+</timetable>

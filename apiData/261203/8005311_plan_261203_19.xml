@@ -1,0 +1,39 @@
+<?xml version="1.0" ?>
+<timetable station="Schaftlach">
+	<s id="2144372796766472849-2612031826-7">
+		<tl f="D" t="p" o="T8" c="BRB" n="86941"/>
+		<ar pt="2612031912" pp="1" l="RB57" fb="RB57" ppth="München Hbf Gl.27-36|München Donnersbergerbrücke|München Harras|München Siemenswerke|Holzkirchen|Warngau"/>
+		<dp pt="2612031918" pp="1" l="RB57" fb="RB57" ppth="Moosrain|Finsterwald|Gmund(Tegernsee)|Tegernsee"/>
+		<tra t="v" id="6508553508452596953" ref-from="-5285623213109416319-2612031826" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-5285623213109416319-2612031826-7">
+		<tl f="D" t="p" o="T8" c="BRB" n="86841"/>
+		<ar pt="2612031912" pp="1" l="RB56" fb="RB56" wings="2144372796766472849-2612031826" ppth="München Hbf Gl.27-36|München Donnersbergerbrücke|München Harras|München Siemenswerke|Holzkirchen|Warngau"/>
+		<dp pt="2612031918" pp="1" l="RB56" fb="RB56" ppth="Reichersbeuern|Bad Tölz|Gaißach|Obergries|Lenggries"/>
+		<tra t="v" id="6508553508452596953" ref-to="2144372796766472849-2612031826" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-2982629087362095148-2612031847-6">
+		<tl f="D" t="p" o="T8" c="BRB" n="86844"/>
+		<ar pt="2612031910" pp="2" l="RB56" fb="RB56" ppth="Lenggries|Obergries|Gaißach|Bad Tölz|Reichersbeuern"/>
+		<dp pt="2612031917" pp="2" l="RB56" fb="RB56" wings="-900834252985630887-2612031852" ppth="Warngau|Holzkirchen|München Siemenswerke|München Harras|München Donnersbergerbrücke|München Hbf Gl.27-36"/>
+		<tra t="v" id="323893802444092807" ref-to="-900834252985630887-2612031852" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-900834252985630887-2612031852-5">
+		<tl f="D" t="p" o="T8" c="BRB" n="86944"/>
+		<ar pt="2612031913" pp="2" l="RB57" fb="RB57" ppth="Tegernsee|Gmund(Tegernsee)|Finsterwald|Moosrain"/>
+		<dp pt="2612031917" pp="2" l="RB57" fb="RB57" ppth="Warngau|Holzkirchen|München Siemenswerke|München Harras|München Donnersbergerbrücke|München Hbf Gl.27-36"/>
+		<tra t="v" id="323893802444092807" ref-from="-2982629087362095148-2612031847" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-8539799744586632583-2612031903-7">
+		<tl f="D" t="p" o="T8" c="BRB" n="86943"/>
+		<ar pt="2612031945" pp="1" l="RB57" fb="RB57" wings="-8691821341055389280-2612031903" ppth="München Hbf Gl.27-36|München Donnersbergerbrücke|München Harras|München Siemenswerke|Holzkirchen|Warngau"/>
+		<dp pt="2612031948" pp="1" l="RB57" fb="RB57" ppth="Moosrain|Finsterwald|Gmund(Tegernsee)|Tegernsee"/>
+		<tra t="v" id="4199716796996606483" ref-to="-8691821341055389280-2612031903" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-8691821341055389280-2612031903-7">
+		<tl f="D" t="p" o="T8" c="BRB" n="86843"/>
+		<ar pt="2612031945" pp="1" l="RB56" fb="RB56" ppth="München Hbf Gl.27-36|München Donnersbergerbrücke|München Harras|München Siemenswerke|Holzkirchen|Warngau"/>
+		<dp pt="2612031948" pp="1" l="RB56" fb="RB56" ppth="Reichersbeuern|Bad Tölz|Gaißach|Obergries|Lenggries"/>
+		<tra t="v" id="4199716796996606483" ref-from="-8539799744586632583-2612031903" s="a" o="p" jt="s"/>
+	</s>
+</timetable>
