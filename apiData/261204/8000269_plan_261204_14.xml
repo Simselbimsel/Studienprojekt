@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+<timetable station="Neukirchen(b Sulzb)">
+	<s id="3794182626854929269-2612041335-7">
+		<tl f="N" t="p" o="800759" c="RE" n="3570"/>
+		<ar pt="2612041440" pp="2" l="RE40" fb="RE40" ppth="Regensburg Hbf|Regenstauf|Maxhütte-Haidhof|Schwandorf|Amberg|Sulzbach-Rosenberg"/>
+		<dp pt="2612041443" pp="2" l="RE40" fb="RE40" wings="-381217162976791781-2612041353" ppth="Etzelwang|Hartmannshof|Hersbruck(r Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="6379507095785100640" ref-to="-381217162976791781-2612041353" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-6531118366876866078-2612041340-5">
+		<tl f="N" t="p" o="800759" c="RE" n="3469"/>
+		<ar pt="2612041411" pp="3" l="RE41" fb="RE41" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)|Hartmannshof|Etzelwang"/>
+		<dp pt="2612041413" pp="3" l="RE41" fb="RE41" ppth="Vilseck|Freihung|Weiherhammer|Weiden(Oberpf)|Altenstadt(Waldnaab)|Neustadt(Waldnaab)"/>
+		<tra t="v" id="-5466687074943294972" ref-from="7320452399154442886-2612041340" s="a" o="p" jt="s"/>
+	</s>
+	<s id="7320452399154442886-2612041340-5">
+		<tl f="N" t="p" o="800759" c="RE" n="3569"/>
+		<ar pt="2612041411" pp="3" l="RE40" fb="RE40" wings="-6531118366876866078-2612041340" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)|Hartmannshof|Etzelwang"/>
+		<dp pt="2612041415" pp="3" l="RE40" fb="RE40" ppth="Sulzbach-Rosenberg|Amberg|Schwandorf|Maxhütte-Haidhof|Regenstauf|Regensburg Hbf"/>
+		<tra t="v" id="-5466687074943294972" ref-to="-6531118366876866078-2612041340" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-381217162976791781-2612041353-7">
+		<tl f="N" t="p" o="800759" c="RE" n="3470"/>
+		<ar pt="2612041437" pp="2" l="RE41" fb="RE41" ppth="Neustadt(Waldnaab)|Altenstadt(Waldnaab)|Weiden(Oberpf)|Weiherhammer|Freihung|Vilseck"/>
+		<dp pt="2612041443" pp="2" l="RE41" fb="RE41" ppth="Etzelwang|Hartmannshof|Hersbruck(r Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="6379507095785100640" ref-from="3794182626854929269-2612041335" s="a" o="p" jt="j"/>
+	</s>
+	<s id="4887991033702521867-2612041425-4">
+		<tl f="N" t="p" o="800759" c="RE" n="3497"/>
+		<ar pt="2612041440" pp="3" l="RE40" fb="RE40" ppth="Hersbruck(r Pegnitz)|Hartmannshof|Etzelwang"/>
+		<dp pt="2612041441" pp="3" l="RE40" fb="RE40" ppth="Sulzbach-Rosenberg|Amberg|Schwandorf"/>
+	</s>
+</timetable>
