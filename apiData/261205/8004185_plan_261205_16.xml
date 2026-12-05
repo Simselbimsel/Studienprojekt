@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<timetable station="Murnau">
+	<s id="6024049495099900062-2612051530-7">
+		<tl f="N" t="p" o="800790" c="RB" n="5526"/>
+		<ar pt="2612051627" pp="3" l="RB60" fb="RB60" ppth="München Hbf Gl.27-36|München-Pasing|Tutzing|Weilheim(Oberbay)|Huglfing|Uffing a Staffelsee"/>
+		<dp pt="2612051628" pp="3" l="RB60" fb="RB60" pde="Pfronten-Steinach" ppth="Ohlstadt|Eschenlohe|Oberau|Farchant|Garmisch-Partenkirchen|Garmisch-Partenkirchen Hausberg|Untergrainau|Ehrwald Zugspitzbahn"/>
+		<tra t="v" id="8985444935095197076" ref-from="-4376796942515647789-2612051530" s="a" o="p"/>
+	</s>
+	<s id="-4376796942515647789-2612051530-7">
+		<tl f="N" t="p" o="800790" c="RB" n="5429"/>
+		<ar pt="2612051627" pp="3" l="RB6" fb="RB6" wings="6024049495099900062-2612051530" ppth="München Hbf Gl.27-36|München-Pasing|Tutzing|Weilheim(Oberbay)|Huglfing|Uffing a Staffelsee"/>
+		<dp pt="2612051628" pp="3" l="RB6" fb="RB6" wings="6024049495099900062-2612051530" pde="Seefeld in Tirol" ppth="Ohlstadt|Eschenlohe|Oberau|Farchant|Garmisch-Partenkirchen|Klais|Mittenwald|Scharnitz"/>
+		<tra t="v" id="8985444935095197076" ref-to="6024049495099900062-2612051530" s="a" o="p"/>
+	</s>
+	<s id="6967000447681190776-2612051533-2">
+		<tl f="F" t="p" o="80" c="ICE" n="1090"/>
+		<ar pt="2612051558" pp="1" fb="ICE 1090" hi="1" ppth="Garmisch-Partenkirchen"/>
+		<dp pt="2612051600" pp="1" fb="ICE 1090" ppth="Weilheim(Oberbay)|Tutzing|München Hbf|Augsburg Hbf|Günzburg|Ulm Hbf|Stuttgart Hbf|Mannheim Hbf|Neustadt(Weinstr)Hbf|Kaiserslautern Hbf|Homburg(Saar)Hbf|Saarbrücken Hbf"/>
+	</s>
+	<s id="7389033637485895194-2612051607-6">
+		<tl f="N" t="p" o="800790" c="RB" n="59476"/>
+		<ar pt="2612051631" pp="1" l="RB6" fb="RB6" ppth="Garmisch-Partenkirchen|Farchant|Oberau|Eschenlohe|Ohlstadt"/>
+		<dp pt="2612051632" pp="1" l="RB6" fb="RB6" ppth="Uffing a Staffelsee|Huglfing|Weilheim(Oberbay)|Tutzing|München-Pasing|München Hbf Gl.27-36"/>
+	</s>
+</timetable>
