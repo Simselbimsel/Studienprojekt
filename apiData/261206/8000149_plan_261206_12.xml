@@ -1,0 +1,125 @@
+<?xml version="1.0" ?>
+<timetable station="Hamm(Westf)Hbf">
+	<s id="-6277139203416202979-2612060724-6">
+		<tl t="p" o="FLX30" c="FLX" n="1322"/>
+		<ar pt="2612061206" pp="10" l="30" fb="FLX 1322" ppth="Berlin Hbf|Berlin Südkreuz|Hannover Hbf|Bielefeld Hbf|Gütersloh Hbf"/>
+		<dp pt="2612061208" pp="10" l="30" fb="FLX 1322" ppth="Dortmund Hbf|Bochum Hbf|Essen Hbf|Duisburg Hbf|Düsseldorf Hbf|Köln Hbf"/>
+	</s>
+	<s id="7024771559125615258-2612060838-6">
+		<tl f="F" t="p" o="80" c="ICE" n="942"/>
+		<ar pt="2612061249" pp="10" fb="ICE 942" wings="2625224039751841654-2612060838" ppth="Berlin Hbf|Magdeburg Hbf|Braunschweig Hbf|Hannover Hbf|Bielefeld Hbf"/>
+		<dp pt="2612061254" pp="10" fb="ICE 942" ppth="Dortmund Hbf|Bochum Hbf|Essen Hbf|Duisburg Hbf|Düsseldorf Flughafen|Düsseldorf Hbf"/>
+		<tra t="v" id="5126307390448033392" ref-to="2625224039751841654-2612060838" s="a" o="p" jt="s"/>
+	</s>
+	<s id="2625224039751841654-2612060838-6">
+		<tl f="F" t="p" o="80" c="ICE" n="952"/>
+		<ar pt="2612061249" pp="10" fb="ICE 952" ppth="Berlin Hbf|Magdeburg Hbf|Braunschweig Hbf|Hannover Hbf|Bielefeld Hbf"/>
+		<dp pt="2612061256" pp="10" fb="ICE 952" ppth="Hagen Hbf|Wuppertal Hbf|Köln Hbf"/>
+		<tra t="v" id="5126307390448033392" ref-from="7024771559125615258-2612060838" s="a" o="p" jt="s"/>
+	</s>
+	<s id="5738545251191354438-2612060948-13">
+		<tl t="p" o="NXRE" c="NX" n="89717"/>
+		<ar pt="2612061213" pp="9" l="RE6" fb="RE6" ppth="Köln/Bonn Flughafen|Köln Messe/Deutz Gl.11-12|Leverkusen Mitte|Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf|Mülheim(Ruhr)Hbf|Essen Hbf|Wattenscheid|Bochum Hbf|Dortmund Hbf|Kamen"/>
+		<dp pt="2612061215" pp="9" l="RE6" fb="RE6" ppth="Hamm-Heessen|Ahlen(Westf)|Beckum-Neubeckum|Oelde|Rheda-Wiedenbrück|Gütersloh Hbf|Bielefeld Hbf|Herford|Löhne(Westf)|Bad Oeynhausen|Porta Westfalica|Minden(Westf)"/>
+	</s>
+	<s id="-8010658708968773926-2612060951-26">
+		<tl t="p" o="NXRE" c="NX" n="26815"/>
+		<ar pt="2612061239" pp="6" l="RE1" fb="RE1" ppth="Aachen Hbf|Aachen-Rothe Erde|Stolberg(Rheinl)Hbf|Eschweiler Hbf|Langerwehe|Düren|Horrem|Köln-Ehrenfeld|Köln Hbf|Köln Messe/Deutz|Köln-Mülheim|Leverkusen Mitte|Düsseldorf-Benrath|Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf|Mülheim(Ruhr)Hbf|Essen Hbf|Wattenscheid|Bochum Hbf|Dortmund Hbf|Dortmund-Scharnhorst|Dortmund-Kurl|Kamen-Methler|Kamen"/>
+	</s>
+	<s id="-4742593095288541702-2612061010-21">
+		<tl f="N" t="p" o="8003MW" c="RE" n="20075"/>
+		<ar pt="2612061234" pp="5" l="RE13" fb="RE13" ppth="Kaldenkirchen|Breyell|Boisheim|Dülken|Viersen|Mönchengladbach Hbf|Neuss Hbf|Düsseldorf-Bilk|Düsseldorf Hbf|Wuppertal-Vohwinkel|Wuppertal Hbf|Wuppertal-Barmen|Wuppertal-Oberbarmen|Schwelm|Ennepetal|Hagen Hbf|Schwerte(Ruhr)|Holzwickede|Unna|Bönen"/>
+	</s>
+	<s id="605085576810829439-2612061024-8">
+		<tl f="F" t="p" o="80" c="ICE" n="547"/>
+		<ar pt="2612061205" pp="9" fb="ICE 547" ppth="Köln Hbf|Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf|Essen Hbf|Bochum Hbf|Dortmund Hbf"/>
+		<dp pt="2612061206" pp="9" fb="ICE 547" ppth="Bielefeld Hbf|Minden(Westf)|Hannover Hbf|Braunschweig Hbf|Potsdam Hbf|Berlin Hbf"/>
+	</s>
+	<s id="-7336873669354967671-2612061035-7">
+		<tl t="p" o="NX" c="Bus" n="919"/>
+		<ar pt="2612061205" pp="" l="RB89" fb="Bus RB89" ppth="Münster(Westf)Hbf|Münster-Hiltrup|Rinkerode|Drensteinfurt|Mersch(Westf)|Hamm-Bockum-Hövel"/>
+	</s>
+	<s id="702053641179667951-2612061046-17">
+		<tl f="D" t="p" o="R2RE" c="ERB" n="89877"/>
+		<ar pt="2612061229" pp="8" l="RE3" fb="RE3" ppth="Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf|Oberhausen Hbf|Essen-Altenessen|Gelsenkirchen Hbf|Herne-Wanne-Eickel Hbf|Herne|Castrop-Rauxel Hbf|Dortmund-Mengede|Dortmund Hbf|Dortmund-Scharnhorst|Dortmund-Kurl|Kamen-Methler|Kamen|Bönen-Nordbögge"/>
+	</s>
+	<s id="4770725316274411630-2612061059-8">
+		<tl t="p" o="NXRE" c="NX" n="26715"/>
+		<ar pt="2612061156" pp="6" l="RE11" fb="RE11" ppth="Duisburg Hbf|Mülheim(Ruhr)Hbf|Essen Hbf|Wattenscheid|Bochum Hbf|Dortmund Hbf|Kamen"/>
+		<dp pt="2612061207" pp="6" l="RE11" fb="RE11" ppth="Soest|Lippstadt|Paderborn Hbf|Altenbeken|Willebadessen|Warburg(Westf)|Hofgeismar|Kassel-Wilhelmshöhe"/>
+	</s>
+	<s id="-2910276447883383535-2612061103-9">
+		<tl t="p" o="NXRE" c="NX" n="26716"/>
+		<ar pt="2612061250" pp="8" l="RE11" fb="RE11" ppth="Kassel-Wilhelmshöhe|Hofgeismar|Warburg(Westf)|Willebadessen|Altenbeken|Paderborn Hbf|Lippstadt|Soest"/>
+		<dp pt="2612061255" pp="8" l="RE11" fb="RE11" ppth="Kamen|Dortmund Hbf|Bochum Hbf|Wattenscheid|Essen Hbf|Mülheim(Ruhr)Hbf|Duisburg Hbf"/>
+	</s>
+	<s id="-2868859632197206187-2612061105-7">
+		<tl t="p" o="NX" c="Bus" n="921"/>
+		<ar pt="2612061235" pp="" l="RB89" fb="Bus RB89" ppth="Münster(Westf)Hbf|Münster-Hiltrup|Rinkerode|Drensteinfurt|Mersch(Westf)|Hamm-Bockum-Hövel"/>
+	</s>
+	<s id="6525248512417679119-2612061121-13">
+		<tl f="D" t="p" o="R2RB" c="ERB" n="90018"/>
+		<ar pt="2612061214" pp="2" l="RB89" fb="RB89" ppth="Paderborn Hbf|Scharmede|Salzkotten|Geseke|Geseke-Ehringhausen|Dedinghausen|Lippstadt|Bad Sassendorf|Soest|Borgeln|Welver|Hamm-Westtünnen"/>
+	</s>
+	<s id="8113925916129131779-2612061121-14">
+		<tl t="p" o="NXRE" c="NX" n="17414"/>
+		<ar pt="2612061257" pp="4" l="RE7" fb="RE7" ppth="Köln Hbf|Köln Messe/Deutz|Opladen|Solingen Hbf|Wuppertal Hbf|Wuppertal-Oberbarmen|Schwelm|Ennepetal|Hagen Hbf|Schwerte(Ruhr)|Holzwickede|Unna|Bönen"/>
+	</s>
+	<s id="-1038376269027885308-2612061128-13">
+		<tl t="p" o="NXRE" c="NX" n="89720"/>
+		<ar pt="2612061242" pp="10" l="RE6" fb="RE6" ppth="Minden(Westf)|Porta Westfalica|Bad Oeynhausen|Löhne(Westf)|Herford|Bielefeld Hbf|Gütersloh Hbf|Rheda-Wiedenbrück|Oelde|Beckum-Neubeckum|Ahlen(Westf)|Hamm-Heessen"/>
+		<dp pt="2612061244" pp="10" l="RE6" fb="RE6" ppth="Kamen|Dortmund Hbf|Bochum Hbf|Wattenscheid|Essen Hbf|Mülheim(Ruhr)Hbf|Duisburg Hbf|Düsseldorf Flughafen|Düsseldorf Hbf|Leverkusen Mitte|Köln Messe/Deutz Gl.11-12|Köln/Bonn Flughafen"/>
+	</s>
+	<s id="-7027115144813682714-2612061137-9">
+		<tl f="D" t="p" o="R2RB" c="ERB" n="89976"/>
+		<ar pt="2612061219" pp="12" l="RB69" fb="RB69" ppth="Bielefeld Hbf|Bielefeld-Brackwede|Gütersloh Hbf|Rheda-Wiedenbrück|Oelde|Beckum-Neubeckum|Ahlen(Westf)|Hamm-Heessen"/>
+	</s>
+	<s id="4656817143892892321-2612061143-3">
+		<tl t="p" o="NX" c="Bus" n="7014"/>
+		<ar pt="2612061253" pp="" l="RE7" fb="Bus RE7" ppth="Münster(Westf)Hbf|Drensteinfurt"/>
+	</s>
+	<s id="2158405389397111336-2612061151-13">
+		<tl f="D" t="p" o="R2RB" c="ERB" n="90068"/>
+		<ar pt="2612061244" pp="3" l="RB89" fb="RB89" ppth="Paderborn Hbf|Scharmede|Salzkotten|Geseke|Geseke-Ehringhausen|Dedinghausen|Lippstadt|Bad Sassendorf|Soest|Borgeln|Welver|Hamm-Westtünnen"/>
+	</s>
+	<s id="8728962382953701629-2612061203-1">
+		<tl t="p" o="NXRE" c="NX" n="17417"/>
+		<dp pt="2612061203" pp="5" l="RE7" fb="RE7" ppth="Bönen|Unna|Holzwickede|Schwerte(Ruhr)|Hagen Hbf|Ennepetal|Schwelm|Wuppertal-Oberbarmen|Wuppertal Hbf|Solingen Hbf|Opladen|Köln Messe/Deutz|Köln Hbf"/>
+	</s>
+	<s id="-5193047775052181788-2612061207-1">
+		<tl t="p" o="NX" c="Bus" n="7013"/>
+		<dp pt="2612061207" pp="" l="RE7" fb="Bus RE7" ppth="Drensteinfurt|Münster(Westf)Hbf"/>
+	</s>
+	<s id="-7852394029130022233-2612061216-1">
+		<tl f="D" t="p" o="R2RB" c="ERB" n="90069"/>
+		<dp pt="2612061216" pp="3" l="RB89" fb="RB89" ppth="Hamm-Westtünnen|Welver|Borgeln|Soest|Bad Sassendorf|Lippstadt|Dedinghausen|Geseke-Ehringhausen|Geseke|Salzkotten|Scharmede|Paderborn Hbf"/>
+	</s>
+	<s id="-8544525118403598760-2612061220-1">
+		<tl t="p" o="NXRE" c="NX" n="26818"/>
+		<dp pt="2612061220" pp="1" l="RE1" fb="RE1" ppth="Bönen-Nordbögge|Kamen|Kamen-Methler|Dortmund-Kurl|Dortmund Hbf|Bochum Hbf|Wattenscheid|Essen Hbf|Mülheim(Ruhr)Hbf|Duisburg Hbf|Düsseldorf Flughafen|Düsseldorf Hbf|Düsseldorf-Benrath|Leverkusen Mitte|Köln-Mülheim|Köln Messe/Deutz|Köln Hbf|Köln-Ehrenfeld|Horrem|Düren|Langerwehe|Eschweiler Hbf|Stolberg(Rheinl)Hbf|Aachen-Rothe Erde|Aachen Hbf"/>
+	</s>
+	<s id="-8024526963026335017-2612061225-1">
+		<tl t="p" o="NX" c="Bus" n="926"/>
+		<dp pt="2612061225" pp="" l="RB89" fb="Bus RB89" ppth="Hamm-Bockum-Hövel|Mersch(Westf)|Drensteinfurt|Rinkerode|Münster-Hiltrup|Münster(Westf)Hbf"/>
+	</s>
+	<s id="322786228515014626-2612061225-1">
+		<tl f="D" t="p" o="R2RE" c="ERB" n="20078"/>
+		<dp pt="2612061225" pp="6" l="RE13" fb="RE13" ppth="Bönen|Unna|Holzwickede|Schwerte(Ruhr)|Hagen Hbf|Ennepetal|Schwelm|Wuppertal-Oberbarmen|Wuppertal-Barmen|Wuppertal Hbf|Wuppertal-Vohwinkel|Düsseldorf Hbf|Düsseldorf-Bilk|Neuss Hbf|Mönchengladbach Hbf|Viersen|Dülken|Boisheim|Breyell|Kaldenkirchen|Venlo"/>
+	</s>
+	<s id="823276943097877729-2612061230-1">
+		<tl f="D" t="p" o="R2RE" c="ERB" n="89882"/>
+		<dp pt="2612061230" pp="11" l="RE3" fb="RE3" ppth="Bönen-Nordbögge|Kamen|Kamen-Methler|Dortmund-Kurl|Dortmund-Scharnhorst|Dortmund Hbf|Dortmund-Mengede|Castrop-Rauxel Hbf|Herne|Herne-Wanne-Eickel Hbf|Gelsenkirchen Hbf|Essen-Altenessen|Oberhausen Hbf|Duisburg Hbf|Düsseldorf Flughafen|Düsseldorf Hbf"/>
+	</s>
+	<s id="8860970342811008224-2612061246-1">
+		<tl f="D" t="p" o="R2RB" c="ERB" n="90021"/>
+		<dp pt="2612061246" pp="2" l="RB89" fb="RB89" ppth="Hamm-Westtünnen|Welver|Borgeln|Soest|Bad Sassendorf|Lippstadt|Dedinghausen|Geseke-Ehringhausen|Geseke|Salzkotten|Scharmede|Paderborn Hbf"/>
+	</s>
+	<s id="-7992053930443700239-2612061250-1">
+		<tl f="D" t="p" o="R2RB" c="ERB" n="89979"/>
+		<dp pt="2612061250" pp="12" l="RB69" fb="RB69" ppth="Hamm-Heessen|Ahlen(Westf)|Beckum-Neubeckum|Oelde|Rheda-Wiedenbrück|Gütersloh Hbf|Isselhorst-Avenwedde|Bielefeld-Brackwede|Bielefeld Hbf"/>
+	</s>
+	<s id="5410245119069036841-2612061255-1">
+		<tl t="p" o="NX" c="Bus" n="928"/>
+		<dp pt="2612061255" pp="" l="RB89" fb="Bus RB89" ppth="Hamm-Bockum-Hövel|Mersch(Westf)|Drensteinfurt|Rinkerode|Münster-Hiltrup|Münster(Westf)Hbf"/>
+	</s>
+</timetable>
