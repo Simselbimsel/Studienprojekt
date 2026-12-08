@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<timetable station="Poppenhausen">
+	<s id="-7538958064950118665-2612080521-12">
+		<tl f="D" t="p" o="EB" c="EB" n="80727"/>
+		<ar pt="2612080628" pp="1" l="RB40" fb="RB40" ppth="Meiningen|Ritschenhausen|Wölfershausen|Bibra|Rentwertshausen|Mellrichstadt Bf|Bad Neustadt(Saale)|Burglauer|Münnerstadt|Rottershausen|Ebenhausen(Unterfr)"/>
+		<dp pt="2612080628" pp="1" l="RB40" fb="RB40" ppth="Oberwerrn|Schweinfurt Hbf|Schweinfurt Mitte|Schweinfurt Stadt"/>
+		<tra t="v" id="4532410171144874087" ref-from="6117883072297100998-2612080545" s="a" o="p"/>
+	</s>
+	<s id="6117883072297100998-2612080545-9">
+		<tl f="D" t="p" o="EB" c="EB" n="80671"/>
+		<ar pt="2612080628" pp="1" l="RB50" fb="RB50" wings="-7538958064950118665-2612080521" ppth="Hammelburg|Hammelburg Ost|Westheim-Langendorf|Elfershausen-Trimberg|Euerdorf|Bad Kissingen|Oerlenbach|Ebenhausen(Unterfr)"/>
+		<dp pt="2612080628" pp="1" l="RB50" fb="RB50" wings="-7538958064950118665-2612080521" ppth="Oberwerrn|Schweinfurt Hbf|Schweinfurt Mitte|Schweinfurt Stadt"/>
+		<tra t="v" id="4532410171144874087" ref-to="-7538958064950118665-2612080521" s="a" o="p"/>
+	</s>
+	<s id="7840068841737111010-2612080610-3">
+		<tl f="D" t="p" o="EB" c="EB" n="80724"/>
+		<ar pt="2612080619" pp="1" l="RB40" fb="RB40" wings="-4566654316906870549-2612080610" ppth="Schweinfurt Hbf|Oberwerrn"/>
+		<dp pt="2612080619" pp="1" l="RB40" fb="RB40" wings="-4566654316906870549-2612080610" ppth="Ebenhausen(Unterfr)|Rottershausen|Münnerstadt|Burglauer|Bad Neustadt(Saale)|Mellrichstadt Bf|Rentwertshausen|Bibra|Wölfershausen|Ritschenhausen|Meiningen"/>
+		<tra t="v" id="1994880791876923176" ref-to="-4566654316906870549-2612080610" s="a" o="p"/>
+	</s>
+	<s id="-4566654316906870549-2612080610-3">
+		<tl f="D" t="p" o="EB" c="EB" n="80674"/>
+		<ar pt="2612080619" pp="1" l="RB50" fb="RB50" ppth="Schweinfurt Hbf|Oberwerrn"/>
+		<dp pt="2612080619" pp="1" l="RB50" fb="RB50" ppth="Ebenhausen(Unterfr)|Oerlenbach|Bad Kissingen|Euerdorf|Elfershausen-Trimberg|Westheim-Langendorf|Hammelburg Ost|Hammelburg|Diebach|Morlesau|Weickersgrüben|Michelaubrück|Gräfendorf|Wolfsmünster|Kleingemünden|Gemünden(Main)"/>
+		<tra t="v" id="1994880791876923176" ref-from="7840068841737111010-2612080610" s="a" o="p"/>
+	</s>
+</timetable>

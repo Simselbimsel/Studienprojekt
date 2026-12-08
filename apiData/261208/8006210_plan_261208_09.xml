@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<timetable station="Warngau">
+	<s id="5882136552991970631-2612080847-7">
+		<tl f="D" t="p" o="T8" c="BRB" n="86816"/>
+		<ar pt="2612080921" pp="1" l="RB56" fb="RB56" ppth="Lenggries|Obergries|Gaißach|Bad Tölz|Reichersbeuern|Schaftlach"/>
+		<dp pt="2612080921" pp="1" l="RB56" fb="RB56" ppth="Holzkirchen|München Siemenswerke|München Harras|München Donnersbergerbrücke|München Hbf Gl.27-36"/>
+		<tra t="v" id="9047442214627712330" ref-from="807619203834549064-2612080852" s="a" o="p"/>
+	</s>
+	<s id="807619203834549064-2612080852-6">
+		<tl f="D" t="p" o="T8" c="BRB" n="86916"/>
+		<ar pt="2612080921" pp="1" l="RB57" fb="RB57" wings="5882136552991970631-2612080847" ppth="Tegernsee|Gmund(Tegernsee)|Finsterwald|Moosrain|Schaftlach"/>
+		<dp pt="2612080921" pp="1" l="RB57" fb="RB57" wings="5882136552991970631-2612080847" ppth="Holzkirchen|München Siemenswerke|München Harras|München Donnersbergerbrücke|München Hbf Gl.27-36"/>
+		<tra t="v" id="9047442214627712330" ref-to="5882136552991970631-2612080847" s="a" o="p"/>
+	</s>
+	<s id="-5579838215685171199-2612080902-6">
+		<tl f="D" t="p" o="T8" c="BRB" n="86909"/>
+		<ar pt="2612080940" pp="1" l="RB57" fb="RB57" wings="7966458489588701240-2612080902" ppth="München Hbf Gl.27-36|München Donnersbergerbrücke|München Harras|München Siemenswerke|Holzkirchen"/>
+		<dp pt="2612080940" pp="1" l="RB57" fb="RB57" wings="7966458489588701240-2612080902" ppth="Schaftlach|Moosrain|Finsterwald|Gmund(Tegernsee)|Tegernsee"/>
+		<tra t="v" id="-6146822329218900779" ref-to="7966458489588701240-2612080902" s="a" o="p"/>
+	</s>
+	<s id="7966458489588701240-2612080902-6">
+		<tl f="D" t="p" o="T8" c="BRB" n="86809"/>
+		<ar pt="2612080940" pp="1" l="RB56" fb="RB56" ppth="München Hbf Gl.27-36|München Donnersbergerbrücke|München Harras|München Siemenswerke|Holzkirchen"/>
+		<dp pt="2612080940" pp="1" l="RB56" fb="RB56" ppth="Schaftlach|Reichersbeuern|Bad Tölz|Gaißach|Obergries|Lenggries"/>
+		<tra t="v" id="-6146822329218900779" ref-from="-5579838215685171199-2612080902" s="a" o="p"/>
+	</s>
+</timetable>

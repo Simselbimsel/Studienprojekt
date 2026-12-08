@@ -1,0 +1,38 @@
+<?xml version="1.0" ?>
+<timetable station="Türkheim(Bay)Bf">
+	<s id="-4113546380112566713-2612080610-6">
+		<tl t="p" o="GYRE" c="ARV" n="78915"/>
+		<ar pt="2612080717" pp="3" l="RE72" fb="RE72" ppth="München Hbf|München-Pasing|Geltendorf|Kaufering|Buchloe"/>
+		<dp pt="2612080718" pp="3" l="RE72" fb="RE72" ppth="Rammingen(Bay)|Mindelheim|Stetten(Schwab)|Sontheim(Schwab)|Memmingen"/>
+	</s>
+	<s id="4711062730194664241-2612080640-5">
+		<tl t="p" o="GYRE" c="ARV" n="78906"/>
+		<ar pt="2612080705" pp="3" l="RE72" fb="RE72" ppth="Memmingen|Sontheim(Schwab)|Stetten(Schwab)|Mindelheim"/>
+		<dp pt="2612080706" pp="3" l="RE72" fb="RE72" ppth="Buchloe|Kaufering|Geltendorf|München-Pasing|München Hbf"/>
+	</s>
+	<s id="-7046664587479428612-2612080656-2">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57553"/>
+		<ar pt="2612080703" pp="4" l="RE73" fb="RE73" ppth="Bad Wörishofen"/>
+	</s>
+	<s id="5797052102738224636-2612080707-6">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57505"/>
+		<ar pt="2612080738" pp="3" l="RE71" fb="RE71" ppth="Memmingen|Sontheim(Schwab)|Stetten(Schwab)|Mindelheim|Rammingen(Bay)"/>
+		<dp pt="2612080744" pp="3" l="RE71" fb="RE71" ppth="Buchloe|Augsburg Hbf"/>
+		<tra t="v" id="-7536951412830518223" ref-from="-8403814876657697618-2612080735" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-9087324247216284137-2612080722-1">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57554"/>
+		<dp pt="2612080722" pp="4" l="RE73" fb="RE73" ppth="Bad Wörishofen"/>
+	</s>
+	<s id="-9047608568553187048-2612080732-2">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57556"/>
+		<ar pt="2612080738" pp="4" l="RE73" fb="RE73" ppth="Buchloe"/>
+		<dp pt="2612080746" pp="4" l="RE73" fb="RE73" ppth="Bad Wörishofen"/>
+	</s>
+	<s id="-8403814876657697618-2612080735-2">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57525"/>
+		<ar pt="2612080741" pp="3" l="RE73" fb="RE73" ppth="Bad Wörishofen"/>
+		<dp pt="2612080744" pp="3" l="RE73" fb="RE73" wings="5797052102738224636-2612080707" ppth="Buchloe|Augsburg Hbf"/>
+		<tra t="v" id="-7536951412830518223" ref-to="5797052102738224636-2612080707" s="a" o="p" jt="j"/>
+	</s>
+</timetable>
