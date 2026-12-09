@@ -1,0 +1,39 @@
+<?xml version="1.0" ?>
+<timetable station="Ebenhausen(Unterfr)">
+	<s id="-3156442020688625749-2612090707-16">
+		<tl f="D" t="p" o="EB" c="EB" n="80679"/>
+		<ar pt="2612090823" pp="3" l="RB50" fb="RB50" ppth="Gemünden(Main)|Kleingemünden|Wolfsmünster|Gräfendorf|Michelaubrück|Weickersgrüben|Morlesau|Diebach|Hammelburg|Hammelburg Ost|Westheim-Langendorf|Elfershausen-Trimberg|Euerdorf|Bad Kissingen|Oerlenbach"/>
+		<dp pt="2612090826" pp="3" l="RB50" fb="RB50" ppth="Poppenhausen|Schweinfurt Hbf|Schweinfurt Mitte|Schweinfurt Stadt"/>
+		<tra t="v" id="-7869341606063562557" ref-from="7484190217604123663-2612090726" s="a" o="p" jt="j"/>
+	</s>
+	<s id="7484190217604123663-2612090726-10">
+		<tl f="D" t="p" o="EB" c="EB" n="80731"/>
+		<ar pt="2612090818" pp="3" l="RB40" fb="RB40" ppth="Grimmenthal|Wölfershausen|Bibra|Rentwertshausen|Mellrichstadt Bf|Bad Neustadt(Saale)|Burglauer|Münnerstadt|Rottershausen"/>
+		<dp pt="2612090826" pp="3" l="RB40" fb="RB40" wings="-3156442020688625749-2612090707" ppth="Poppenhausen|Schweinfurt Hbf|Schweinfurt Mitte|Schweinfurt Stadt"/>
+		<tra t="v" id="-7869341606063562557" ref-to="-3156442020688625749-2612090707" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-8519404511431968667-2612090801-3">
+		<tl f="N" t="p" o="8004NT" c="RE" n="3772"/>
+		<ar pt="2612090838" pp="3" l="RE7" fb="RE7" ppth="Würzburg Hbf|Schweinfurt Hbf"/>
+		<dp pt="2612090843" pp="3" l="RE7" fb="RE7" ppth="Oerlenbach|Bad Kissingen"/>
+		<tra t="v" id="-4790721315970944004" ref-from="1334679016662297641-2612090801" s="a" o="p" jt="s"/>
+	</s>
+	<s id="1334679016662297641-2612090801-3">
+		<tl f="N" t="p" o="8004NT" c="RE" n="3752"/>
+		<ar pt="2612090838" pp="3" l="RE7" fb="RE7" wings="-8519404511431968667-2612090801" ppth="Würzburg Hbf|Schweinfurt Hbf"/>
+		<dp pt="2612090840" pp="3" l="RE7" fb="RE7" ppth="Münnerstadt|Bad Neustadt(Saale)|Mellrichstadt Bf|Grimmenthal|Suhl|Zella-Mehlis|Plaue(Thür)|Arnstadt Hbf|Neudietendorf|Erfurt Hbf"/>
+		<tra t="v" id="-4790721315970944004" ref-to="-8519404511431968667-2612090801" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-7962894806606079115-2612090806-6">
+		<tl f="D" t="p" o="EB" c="EB" n="80730"/>
+		<ar pt="2612090824" pp="4" l="RB40" fb="RB40" wings="5639611880997529601-2612090806" ppth="Schweinfurt Stadt|Schweinfurt Mitte|Schweinfurt Hbf|Oberwerrn|Poppenhausen"/>
+		<dp pt="2612090827" pp="4" l="RB40" fb="RB40" ppth="Rottershausen|Münnerstadt|Burglauer|Bad Neustadt(Saale)"/>
+		<tra t="v" id="6398577088697466331" ref-to="5639611880997529601-2612090806" s="a" o="p" jt="s"/>
+	</s>
+	<s id="5639611880997529601-2612090806-6">
+		<tl f="D" t="p" o="EB" c="EB" n="80678"/>
+		<ar pt="2612090824" pp="4" l="RB50" fb="RB50" ppth="Schweinfurt Stadt|Schweinfurt Mitte|Schweinfurt Hbf|Oberwerrn|Poppenhausen"/>
+		<dp pt="2612090825" pp="4" l="RB50" fb="RB50" ppth="Oerlenbach|Bad Kissingen|Euerdorf|Elfershausen-Trimberg|Westheim-Langendorf|Hammelburg Ost|Hammelburg|Diebach|Morlesau|Weickersgrüben|Michelaubrück|Gräfendorf|Wolfsmünster|Kleingemünden|Gemünden(Main)"/>
+		<tra t="v" id="6398577088697466331" ref-from="-7962894806606079115-2612090806" s="a" o="p" jt="s"/>
+	</s>
+</timetable>
