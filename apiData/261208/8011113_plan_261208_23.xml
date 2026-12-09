@@ -1,0 +1,73 @@
+<?xml version="1.0" ?>
+<timetable station="Berlin Südkreuz">
+	<s id="5920790384366355547-2612081600-15">
+		<tl f="F" t="p" o="84" c="ICE" n="241"/>
+		<ar pt="2612082300" pp="5" fb="ICE 241" ppth="Amsterdam Centraal|Hilversum|Amersfoort Centraal|Apeldoorn|Deventer|Hengelo|Bad Bentheim|Rheine|Osnabrück Altstadt|Hamburg-Harburg|Hamburg-Bergedorf|Wittenberge|Berlin-Spandau|Berlin Hbf"/>
+	</s>
+	<s id="-4550645364654346112-2612081745-11">
+		<tl f="F" t="p" o="80" c="ICE" n="955"/>
+		<ar pt="2612082355" pp="3" fb="ICE 955" wings="-8275737537227179086-2612081750" ppth="Köln Hbf|Wuppertal Hbf|Hagen Hbf|Hamm(Westf)Hbf|Bielefeld Hbf|Hannover Hbf|Braunschweig Hbf|Magdeburg Hbf|Potsdam Hbf|Berlin Hbf"/>
+		<tra t="v" id="5634502402676740432" ref-to="-8275737537227179086-2612081750" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-8275737537227179086-2612081750-14">
+		<tl f="F" t="p" o="80" c="ICE" n="945"/>
+		<ar pt="2612082355" pp="3" fb="ICE 945" ppth="Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf|Essen Hbf|Bochum Hbf|Dortmund Hbf|Hamm(Westf)Hbf|Bielefeld Hbf|Hannover Hbf|Braunschweig Hbf|Magdeburg Hbf|Potsdam Hbf|Berlin Hbf"/>
+		<tra t="v" id="5634502402676740432" ref-from="-4550645364654346112-2612081745" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-6836417876429418811-2612081834-6">
+		<tl f="F" t="p" o="80" c="ICE" n="1000"/>
+		<ar pt="2612082315" pp="7" fb="ICE 1000" ppth="München Hbf|Ingolstadt Hbf|Nürnberg Hbf|Erfurt Hbf|Halle(Saale)Hbf"/>
+		<dp pt="2612082317" pp="7" fb="ICE 1000" hi="1" ppth="Berlin Hbf|Berlin Gesundbrunnen"/>
+	</s>
+	<s id="-7466330707253798365-2612082005-8">
+		<tl f="F" t="p" o="80" c="ICE" n="500"/>
+		<ar pt="2612082322" pp="7" fb="ICE 500" ppth="Nürnberg Hbf|Erlangen|Bamberg|Erfurt Hbf|Leipzig Hbf|Bitterfeld|Lutherstadt Wittenberg Hbf"/>
+		<dp pt="2612082324" pp="7" fb="ICE 500" hi="1" ppth="Berlin Hbf"/>
+	</s>
+	<s id="4512456530991552636-2612082130-18">
+		<tl f="D" t="p" o="OWRE" c="OE" n="62039"/>
+		<ar pt="2612082304" pp="8" l="RE8" fb="RE8" ppth="Elsterwerda|Hohenleipisch|Rückersdorf|Doberlug-Kirchhain|Walddrehna|Luckau-Uckro|Drahnsdorf|Golßen(Niederlausitz)|Klasdorf Glashütte|Baruth(Mark)|Neuhof(b Zossen)|Wünsdorf-Waldstadt|Zossen|Dabendorf|Rangsdorf|Dahlewitz|Blankenfelde(Teltow-Fläming)"/>
+	</s>
+	<s id="3265133052771071185-2612082204-15">
+		<tl f="N" t="p" o="800158" c="RE" n="3359"/>
+		<ar pt="2612082341" pp="4" l="RE3" fb="RE3" ppth="Schwedt(Oder)|Schwedt(Oder)Mitte|Pinnow(Uckermark)|Angermünde|Chorin|Britz|Eberswalde Hbf|Melchow|Biesenthal|Rüdnitz|Bernau(b Berlin)|Berlin Gesundbrunnen|Berlin Hbf|Berlin Potsdamer Platz"/>
+		<dp pt="2612082344" pp="4" l="RE3" fb="RE3" ppth="Berlin-Lichterfelde Ost|Teltow|Großbeeren|Birkengrund|Ludwigsfelde|Thyrow|Trebbin|Woltersdorf/Nuthe-Urstromtal|Luckenwalde|Jüterbog"/>
+	</s>
+	<s id="677187316121789157-2612082233-11">
+		<tl f="D" t="p" o="OWRB" c="OE" n="62085"/>
+		<ar pt="2612082322" pp="6" l="RB10" fb="RB10" ppth="Nauen|Brieselang|Finkenkrug|Falkensee|Seegefeld|Albrechtshof|Berlin-Spandau|Berlin Jungfernheide|Berlin Hbf|Berlin Potsdamer Platz"/>
+	</s>
+	<s id="-4453510486180462303-2612082307-3">
+		<tl f="N" t="p" o="800165" c="RE" n="21959"/>
+		<ar pt="2612082314" pp="3" l="FEX" fb="FEX" ppth="Berlin Hbf|Berlin Potsdamer Platz"/>
+		<dp pt="2612082316" pp="3" l="FEX" fb="FEX" ppth="Flughafen BER"/>
+	</s>
+	<s id="-7138410051225202863-2612082320-3">
+		<tl f="F" t="p" o="80" c="ICE" n="905"/>
+		<ar pt="2612082334" pp="5" fb="ICE 905" hi="1" ppth="Berlin Gesundbrunnen|Berlin Hbf"/>
+		<dp pt="2612082336" pp="5" fb="ICE 905" ppth="Lutherstadt Wittenberg Hbf|Bitterfeld|Leipzig Hbf|Naumburg(Saale)Hbf|Jena Paradies|Jena-Göschwitz|Saalfeld(Saale)|Lichtenfels|Bamberg|Erlangen|Nürnberg Hbf|Treuchtlingen|Donauwörth|Augsburg Hbf|München-Pasing|München Hbf"/>
+	</s>
+	<s id="8603949856800861913-2612082337-3">
+		<tl f="N" t="p" o="800165" c="RE" n="21963"/>
+		<ar pt="2612082344" pp="3" l="FEX" fb="FEX" ppth="Berlin Hbf|Berlin Potsdamer Platz"/>
+		<dp pt="2612082346" pp="3" l="FEX" fb="FEX" ppth="Flughafen BER"/>
+	</s>
+	<s id="707692460492138158-2612082342-1">
+		<tl f="F" t="p" o="80" c="ICE" n="1540"/>
+		<dp pt="2612082342" pp="7" fb="ICE 1540" ppth="Berlin Hbf|Berlin-Wannsee|Potsdam Hbf|Brandenburg Hbf|Magdeburg Hbf|Braunschweig Hbf|Hannover Hbf|Minden(Westf)|Bielefeld Hbf|Gütersloh Hbf|Hamm(Westf)Hbf|Dortmund Hbf|Bochum Hbf|Essen Hbf|Duisburg Hbf|Düsseldorf Flughafen|Düsseldorf Hbf|Köln Hbf"/>
+	</s>
+	<s id="7106596216782637287-2612082346-2">
+		<tl f="N" t="p" o="800165" c="RE" n="21962"/>
+		<ar pt="2612082358" pp="8" l="FEX" fb="FEX" ppth="Flughafen BER"/>
+		<dp pt="2612090000" pp="8" l="FEX" fb="FEX" ppth="Berlin Potsdamer Platz|Berlin Hbf"/>
+	</s>
+	<s id="-5925818993088415368-2612082351-1">
+		<tl f="D" t="p" o="OWRE" c="OE" n="62036"/>
+		<dp pt="2612082351" pp="3" l="RE8" fb="RE8" ppth="Blankenfelde(Teltow-Fläming)|Dahlewitz|Rangsdorf|Dabendorf|Zossen|Wünsdorf-Waldstadt|Neuhof(b Zossen)|Baruth(Mark)"/>
+	</s>
+	<s id="-3050912806916685959-2612082352-3">
+		<tl f="N" t="p" o="800165" c="RE" n="21965"/>
+		<ar pt="2612082359" pp="3" l="FEX" fb="FEX" ppth="Berlin Hbf|Berlin Potsdamer Platz"/>
+		<dp pt="2612090001" pp="3" l="FEX" fb="FEX" ppth="Flughafen BER"/>
+	</s>
+</timetable>

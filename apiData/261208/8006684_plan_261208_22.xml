@@ -1,0 +1,29 @@
+<?xml version="1.0" ?>
+<timetable station="Zwiesel(Bay)">
+	<s id="-247701798003803893-2612082200-1">
+		<tl t="p" o="W9" c="WBA" n="84033"/>
+		<dp pt="2612082200" pp="1" l="RB36" fb="RB36" ppth="Lichtenthal|Zwieselau|Frauenau|Klingenbrunn|Spiegelau|Großarmschlag|Rosenau(b Grafenau)|Grafenau"/>
+	</s>
+	<s id="-8040182768016694457-2612082202-1">
+		<tl t="p" o="W9" c="WBA" n="83992"/>
+		<dp pt="2612082202" pp="4" l="RB37" fb="RB37" ppth="Außenried|Langdorf|Böhmhof|Bodenmais"/>
+	</s>
+	<s id="-1325889890168816823-2612082206-9">
+		<tl t="p" o="W9" c="WBA" n="83937"/>
+		<ar pt="2612082257" pp="2" l="RB35" fb="RB35" ppth="Plattling|Pankofen|Deggendorf Hbf|Grafling-Arzting|Gotteszell|Triefenried|Regen|Bettmannsäge"/>
+	</s>
+	<s id="-2519122412914095105-2612082207-9">
+		<tl t="p" o="W9" c="WBA" n="84034"/>
+		<ar pt="2612082254" pp="1" l="RB36" fb="RB36" ppth="Grafenau|Rosenau(b Grafenau)|Großarmschlag|Spiegelau|Klingenbrunn|Frauenau|Zwieselau|Lichtenthal"/>
+	</s>
+	<s id="-2843725599182276278-2612082229-5">
+		<tl t="p" o="W9" c="WBA" n="83989"/>
+		<ar pt="2612082249" pp="5" l="RB37" fb="RB37" tra="4411430512702711339-2612082258-1" ppth="Bodenmais|Böhmhof|Langdorf|Außenried"/>
+		<tra t="d" id="-7824127255541582305" ref-to="4411430512702711339-2612082258-1" s="a" o="p"/>
+	</s>
+	<s id="4411430512702711339-2612082258-1">
+		<tl t="p" o="W9" c="WBA" n="83942"/>
+		<dp pt="2612082258" pp="5" l="RB35" fb="RB35" tra="-2843725599182276278-2612082229-5" ppth="Bettmannsäge|Regen|Triefenried|Gotteszell|Grafling-Arzting|Deggendorf Hbf|Pankofen|Plattling"/>
+		<tra t="d" id="-7824127255541582305" ref-from="-2843725599182276278-2612082229-5" s="a" o="p"/>
+	</s>
+</timetable>
