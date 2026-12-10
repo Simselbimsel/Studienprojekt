@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+<timetable station="Eching">
+	<s id="1784781351984094522-2612102251-4">
+		<tl f="S" t="p" o="800725" c="S" n="8185"/>
+		<ar pt="2612102307" pp="2" l="S1" fb="S1" ppth="München Flughafen Terminal|München Flughafen Besucherpark|Neufahrn(b Freising)"/>
+		<dp pt="2612102307" pp="2" l="S1" fb="S1" ppth="Lohhof|Unterschleißheim|Oberschleißheim|München-Feldmoching|München-Fasanerie|München-Moosach|München-Laim|München Hirschgarten|München Donnersbergerbrücke|München Hbf Gl.27-36"/>
+		<tra t="v" id="1592830195842445248" ref-from="-1546218847525217550-2612102255" s="a" o="p"/>
+	</s>
+	<s id="-1546218847525217550-2612102255-4">
+		<tl f="S" t="p" o="800725" c="S" n="8925"/>
+		<ar pt="2612102307" pp="2" l="S1" fb="S1" wings="1784781351984094522-2612102251" ppth="Freising|Pulling(b Freising)|Neufahrn(b Freising)"/>
+		<dp pt="2612102307" pp="2" l="S1" fb="S1" wings="1784781351984094522-2612102251" ppth="Lohhof|Unterschleißheim|Oberschleißheim|München-Feldmoching|München-Fasanerie|München-Moosach|München-Laim|München Hirschgarten|München Donnersbergerbrücke|München Hbf Gl.27-36"/>
+		<tra t="v" id="1592830195842445248" ref-to="1784781351984094522-2612102251" s="a" o="p"/>
+	</s>
+	<s id="-442100546152762508-2612102302-11">
+		<tl f="S" t="p" o="800725" c="S" n="8178"/>
+		<ar pt="2612102338" pp="1" l="S1" fb="S1" ppth="München Hbf Gl.27-36|München Donnersbergerbrücke|München Hirschgarten|München-Laim|München-Moosach|München-Fasanerie|München-Feldmoching|Oberschleißheim|Unterschleißheim|Lohhof"/>
+		<dp pt="2612102338" pp="1" l="S1" fb="S1" ppth="Neufahrn(b Freising)|Pulling(b Freising)|Freising"/>
+	</s>
+	<s id="-5358056322146018840-2612102331-4">
+		<tl f="S" t="p" o="800725" c="S" n="8189"/>
+		<ar pt="2612102347" pp="2" l="S1" fb="S1" wings="-7218494257282398158-2612102334" ppth="München Flughafen Terminal|München Flughafen Besucherpark|Neufahrn(b Freising)"/>
+		<dp pt="2612102347" pp="2" l="S1" fb="S1" wings="-7218494257282398158-2612102334" ppth="Lohhof|Unterschleißheim|Oberschleißheim|München-Feldmoching|München-Fasanerie|München-Moosach|München-Laim|München Hirschgarten|München Donnersbergerbrücke|München Hbf Gl.27-36"/>
+		<tra t="v" id="8626487274097018091" ref-to="-7218494257282398158-2612102334" s="a" o="p"/>
+	</s>
+	<s id="-7218494257282398158-2612102334-4">
+		<tl f="S" t="p" o="800725" c="S" n="8929"/>
+		<ar pt="2612102347" pp="2" l="S1" fb="S1" ppth="Freising|Pulling(b Freising)|Neufahrn(b Freising)"/>
+		<dp pt="2612102347" pp="2" l="S1" fb="S1" ppth="Lohhof|Unterschleißheim|Oberschleißheim|München-Feldmoching|München-Fasanerie|München-Moosach|München-Laim|München Hirschgarten|München Donnersbergerbrücke|München Hbf Gl.27-36"/>
+		<tra t="v" id="8626487274097018091" ref-from="-5358056322146018840-2612102331" s="a" o="p"/>
+	</s>
+</timetable>
