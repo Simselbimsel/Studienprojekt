@@ -1,0 +1,47 @@
+<?xml version="1.0" ?>
+<timetable station="Inningen">
+	<s id="-7496138102815450433-2612111120-15">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62747"/>
+		<ar pt="2612111259" pp="2" l="RB77" fb="RB77" ppth="Füssen|Weizern-Hopferau|Seeg|Lengenwang|Leuterschach|Marktoberdorf Schule|Marktoberdorf|Marktoberdorf Nord|Ebenhofen|Biessenhofen|Kaufbeuren|Buchloe|Schwabmünchen|Bobingen"/>
+		<dp pt="2612111300" pp="2" l="RB77" fb="RB77" ppth="Augsburg Messe|Augsburg Morellstr.|Augsburg Hbf"/>
+	</s>
+	<s id="1005808381730336486-2612111306-7">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62929"/>
+		<ar pt="2612111332" pp="2" l="RB69" fb="RB69" ppth="Kaufering|Klosterlechfeld|Lagerlechfeld|Graben(Lechfeld)Gewerbepark|Oberottmarshausen|Bobingen"/>
+		<dp pt="2612111333" pp="2" l="RB69" fb="RB69" ppth="Augsburg Messe|Augsburg Morellstr.|Augsburg Hbf"/>
+	</s>
+	<s id="-2073960107975749261-2612111311-4">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62926"/>
+		<ar pt="2612111322" pp="1" l="RB69" fb="RB69" ppth="Augsburg Hbf|Augsburg Morellstr.|Augsburg Messe"/>
+		<dp pt="2612111323" pp="1" l="RB69" fb="RB69" ppth="Bobingen|Oberottmarshausen|Graben(Lechfeld)Gewerbepark|Lagerlechfeld|Klosterlechfeld|Kaufering"/>
+	</s>
+	<s id="-2454037141098681617-2612111327-4">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57510"/>
+		<ar pt="2612111336" pp="1" l="RE73" fb="RE73" wings="6228200794411567716-2612111327" ppth="Augsburg Hbf|Augsburg Morellstr.|Augsburg Messe"/>
+		<dp pt="2612111337" pp="1" l="RE73" fb="RE73" wings="6228200794411567716-2612111327" ppth="Bobingen|Schwabmünchen|Buchloe|Türkheim(Bay)Bf|Bad Wörishofen"/>
+		<tra t="v" id="-3819804536357431467" ref-to="6228200794411567716-2612111327" s="a" o="p"/>
+	</s>
+	<s id="6228200794411567716-2612111327-4">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57530"/>
+		<ar pt="2612111336" pp="1" l="RE71" fb="RE71" ppth="Augsburg Hbf|Augsburg Morellstr.|Augsburg Messe"/>
+		<dp pt="2612111337" pp="1" l="RE71" fb="RE71" ppth="Bobingen|Schwabmünchen|Buchloe|Türkheim(Bay)Bf|Rammingen(Bay)|Mindelheim|Stetten(Schwab)|Sontheim(Schwab)|Memmingen"/>
+		<tra t="v" id="-3819804536357431467" ref-from="-2454037141098681617-2612111327" s="a" o="p"/>
+	</s>
+	<s id="-429407822370893915-2612111338-4">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62751"/>
+		<ar pt="2612111359" pp="2" l="RB77" fb="RB77" ppth="Buchloe|Schwabmünchen|Bobingen"/>
+		<dp pt="2612111400" pp="2" l="RB77" fb="RB77" ppth="Augsburg Messe|Augsburg Morellstr.|Augsburg Hbf"/>
+	</s>
+	<s id="7898316098469333798-2612111346-4">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62928"/>
+		<ar pt="2612111355" pp="1" l="RB69" fb="RB69" ppth="Augsburg Hbf|Augsburg Morellstr.|Augsburg Messe"/>
+		<dp pt="2612111355" pp="1" l="RB69" fb="RB69" ppth="Bobingen|Oberottmarshausen|Graben(Lechfeld)Gewerbepark|Lagerlechfeld|Klosterlechfeld|Kaufering"/>
+		<tra t="v" id="-8983307277275371592" ref-from="4106166169276713703-2612111346" s="a" o="p"/>
+	</s>
+	<s id="4106166169276713703-2612111346-4">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62742"/>
+		<ar pt="2612111355" pp="1" l="RB77" fb="RB77" wings="7898316098469333798-2612111346" ppth="Augsburg Hbf|Augsburg Morellstr.|Augsburg Messe"/>
+		<dp pt="2612111355" pp="1" l="RB77" fb="RB77" wings="7898316098469333798-2612111346" ppth="Bobingen|Schwabmünchen|Buchloe|Kaufbeuren|Biessenhofen|Ebenhofen|Marktoberdorf Nord|Marktoberdorf|Marktoberdorf Schule|Leuterschach|Lengenwang|Seeg|Weizern-Hopferau|Füssen"/>
+		<tra t="v" id="-8983307277275371592" ref-to="7898316098469333798-2612111346" s="a" o="p"/>
+	</s>
+</timetable>
