@@ -1,0 +1,52 @@
+<?xml version="1.0" ?>
+<timetable station="Marktredwitz">
+	<s id="1054117684669084790-2612120542-12">
+		<tl f="N" t="p" o="8007H3" c="RE" n="4852"/>
+		<ar pt="2612120852" pp="3" l="RE2" fb="RE2" ppth="München Hbf|Freising|Moosburg|Landshut(Bay)Hbf|Ergoldsbach|Neufahrn(Niederbay)|Eggmühl|Regensburg Hbf|Schwandorf|Weiden(Oberpf)|Wiesau(Oberpf)"/>
+		<dp pt="2612120853" pp="3" l="RE2" fb="RE2" ppth="Hof Hbf"/>
+	</s>
+	<s id="-8902107317870709765-2612120628-16">
+		<tl f="D" t="p" o="A9" c="ag" n="84549"/>
+		<ar pt="2612120804" pp="3" l="RB97" fb="RB97" ppth="Weidenberg|Görschnitz|Untersteinach(Bayr)|Döhlau|Friedrichsthal(b Bayreuth)|Laineck|Bayreuth-St Georgen|Bayreuth Hbf|Stockau|Seybothenreuth|Kirchenlaibach|Haidenaab-Göppmannsbühl|Immenreuth|Neusorg|Waldershof"/>
+		<dp pt="2612120805" pp="3" l="RB97" fb="RB97" ppth="Wunsiedel-Holenbrunn|Röslau|Marktleuthen|Kirchenlamitz Ost|Martinlamitz|Oberkotzau|Hof Hbf|Hof-Neuhof|Köditz|Stegenwaldhaus|Selbitz|Naila|Marxgrün|Höllenthal|Bad Steben"/>
+	</s>
+	<s id="-2507789456981449856-2612120630-26">
+		<tl f="D" t="p" o="A9" c="ag" n="20893"/>
+		<ar pt="2612120859" pp="4" l="RB95" fb="RB95" ppth="Bad Steben|Höllenthal|Marxgrün|Naila|Selbitz|Rothenbürg|Stegenwaldhaus|Köditz|Hof-Neuhof|Hof Hbf|Oberkotzau|Wurlitz|Rehau|Schönwald(Oberfr)|Selb-Plößberg|As(CZ)|Hazlov|Vojtanov obec|Frantiskovy Lazne|Frantiskovy Lazne Aquaforum|Cheb|Cheb-Skalka|Pomezi nad Ohri|Schirnding|Arzberg(Oberfr)"/>
+	</s>
+	<s id="7305454048849270476-2612120635-6">
+		<tl f="N" t="p" o="800759" c="RE" n="5281"/>
+		<ar pt="2612120751" pp="2" l="RE33" fb="RE33" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)|Neuhaus(Pegnitz)|Pegnitz|Kirchenlaibach"/>
+		<dp pt="2612120800" pp="2" l="RE33" fb="RE33" ppth="Schirnding|Cheb"/>
+		<tra t="v" id="5678670116938688171" ref-from="8458824405240291696-2612120635" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-794383693052253333-2612120651-18">
+		<tl t="p" o="O9" c="OPB" n="79712"/>
+		<ar pt="2612120843" pp="2" l="RB23" fb="RB23" ppth="Regensburg Hbf|Regenstauf|Maxhütte-Haidhof|Schwandorf|Irrenlohe|Schwarzenfeld(Opf)|Nabburg|Pfreimd|Wernberg|Luhe|Luhe-Wildenau|Weiden(Oberpf)|Altenstadt(Waldnaab)|Windischeschenbach|Reuth(b Erbendorf)|Wiesau(Oberpf)|Pechbrunn"/>
+	</s>
+	<s id="-208444141150033841-2612120736-4">
+		<tl f="N" t="p" o="800759" c="RE" n="5280"/>
+		<ar pt="2612120759" pp="5" l="RE33" fb="RE33" ppth="Cheb|Schirnding|Arzberg(Oberfr)"/>
+		<dp pt="2612120806" pp="5" l="RE33" fb="RE33" ppth="Kirchenlaibach|Pegnitz|Neuhaus(Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="-4307457524321342926" ref-from="4775721178558658779-2612120739" s="a" o="p" jt="j"/>
+	</s>
+	<s id="4758480531957517514-2612120737-5">
+		<tl f="N" t="p" o="800759" c="RE" n="3823"/>
+		<ar pt="2612120857" pp="1" l="RE31" fb="RE31" ppth="Nürnberg Hbf|Neuhaus(Pegnitz)|Pegnitz|Kirchenlaibach"/>
+	</s>
+	<s id="4775721178558658779-2612120739-3">
+		<tl f="N" t="p" o="800759" c="RE" n="4880"/>
+		<ar pt="2612120802" pp="5" l="RE31" fb="RE31" ppth="Hof Hbf|Oberkotzau"/>
+		<dp pt="2612120806" pp="5" l="RE31" fb="RE31" wings="-208444141150033841-2612120736" ppth="Kirchenlaibach|Pegnitz|Neuhaus(Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="-4307457524321342926" ref-to="-208444141150033841-2612120736" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-5750046326465985467-2612120739-16">
+		<tl f="D" t="p" o="A9" c="ag" n="84556"/>
+		<ar pt="2612120855" pp="5" l="RB97" fb="RB97" ppth="Bad Steben|Höllenthal|Marxgrün|Naila|Selbitz|Stegenwaldhaus|Köditz|Hof-Neuhof|Hof Hbf|Oberkotzau|Martinlamitz|Kirchenlamitz Ost|Marktleuthen|Röslau|Wunsiedel-Holenbrunn"/>
+		<dp pt="2612120856" pp="5" l="RB97" fb="RB97" ppth="Waldershof|Neusorg|Immenreuth|Haidenaab-Göppmannsbühl|Kirchenlaibach|Seybothenreuth|Stockau|Bayreuth Hbf"/>
+	</s>
+	<s id="5306014209272699210-2612120815-1">
+		<tl t="p" o="O9" c="OPB" n="79719"/>
+		<dp pt="2612120815" pp="1" l="RB23" fb="RB23" ppth="Pechbrunn|Wiesau(Oberpf)|Reuth(b Erbendorf)|Windischeschenbach|Altenstadt(Waldnaab)|Weiden(Oberpf)|Luhe-Wildenau|Luhe|Wernberg|Pfreimd|Nabburg|Schwarzenfeld(Opf)|Irrenlohe|Schwandorf|Maxhütte-Haidhof|Regenstauf|Regensburg Hbf"/>
+	</s>
+</timetable>

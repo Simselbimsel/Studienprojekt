@@ -1,0 +1,42 @@
+<?xml version="1.0" ?>
+<timetable station="Neuhaus(Pegnitz)">
+	<s id="4979896586911399871-2612120808-15">
+		<tl f="N" t="p" o="800720" c="RB" n="58517"/>
+		<ar pt="2612120900" pp="3" l="RB30" fb="RB30" ppth="Nürnberg Hbf|Nürnberg Ost|Nürnberg-Erlenstegen|Behringersdorf|Rückersdorf(Mfr)|Ludwigshöhe|Lauf(rechts Pegnitz)|Neunkirchen a Sand|Reichenschwand|Hersbruck(r Pegnitz)|Hohenstadt(Mittelfr)|Vorra(Pegnitz)|Rupprechtstegen|Velden(b Hersbruck)"/>
+	</s>
+	<s id="-8694425251230756160-2612120836-6">
+		<tl f="N" t="p" o="800759" c="RE" n="3026"/>
+		<ar pt="2612120955" pp="1" l="RE30" fb="RE30" ppth="Hof Hbf|Münchberg|Trebgast|Bayreuth Hbf|Pegnitz"/>
+		<dp pt="2612120956" pp="1" l="RE30" fb="RE30" ppth="Nürnberg Hbf"/>
+	</s>
+	<s id="2549556762187634326-2612120837-2">
+		<tl f="N" t="p" o="800759" c="RE" n="3083"/>
+		<ar pt="2612120905" pp="2" l="RE30" fb="RE30" ppth="Nürnberg Hbf"/>
+		<dp pt="2612120906" pp="2" l="RE30" fb="RE30" ppth="Pegnitz|Schnabelwaid|Creußen(Oberfr)|Bayreuth Hbf"/>
+		<tra t="v" id="8960281044914370577" ref-from="-1145924864795855698-2612120837" s="a" o="p"/>
+	</s>
+	<s id="-8186505431939187398-2612120837-2">
+		<tl f="N" t="p" o="800759" c="RE" n="4883"/>
+		<ar pt="2612120905" pp="2" l="RE31" fb="RE31" ppth="Nürnberg Hbf"/>
+		<dp pt="2612120906" pp="2" l="RE31" fb="RE31" ppth="Pegnitz|Kirchenlaibach|Marktredwitz|Oberkotzau|Hof Hbf"/>
+		<tra t="v" id="4940200348377159344" ref-from="-1145924864795855698-2612120837" s="a" o="p"/>
+		<tra t="v" id="8502021801699543730" ref-from="-1145924864795855698-2612120837" s="a" o="p"/>
+	</s>
+	<s id="-1145924864795855698-2612120837-2">
+		<tl f="N" t="p" o="800759" c="RE" n="5283"/>
+		<ar pt="2612120905" pp="2" l="RE33" fb="RE33" wings="-8186505431939187398-2612120837|2549556762187634326-2612120837" ppth="Nürnberg Hbf"/>
+		<dp pt="2612120906" pp="2" l="RE33" fb="RE33" wings="-8186505431939187398-2612120837|2549556762187634326-2612120837" ppth="Pegnitz|Kirchenlaibach|Marktredwitz|Arzberg(Oberfr)|Cheb"/>
+		<tra t="v" id="4940200348377159344" ref-to="-8186505431939187398-2612120837" s="a" o="p"/>
+		<tra t="v" id="8502021801699543730" ref-to="-8186505431939187398-2612120837" s="a" o="p"/>
+		<tra t="v" id="8960281044914370577" ref-to="2549556762187634326-2612120837" s="a" o="p"/>
+	</s>
+	<s id="-5975545533202362555-2612120901-1">
+		<tl f="N" t="p" o="800720" c="RB" n="58520"/>
+		<dp pt="2612120901" pp="9" l="RB30" fb="RB30" ppth="Velden(b Hersbruck)|Rupprechtstegen|Vorra(Pegnitz)|Hohenstadt(Mittelfr)|Hersbruck(r Pegnitz)|Reichenschwand|Neunkirchen a Sand|Lauf(rechts Pegnitz)|Ludwigshöhe|Rückersdorf(Mfr)|Behringersdorf|Nürnberg-Erlenstegen|Nürnberg Ost|Nürnberg Hbf"/>
+	</s>
+	<s id="-6950505108276500590-2612120909-4">
+		<tl f="N" t="p" o="800759" c="RE" n="3826"/>
+		<ar pt="2612120955" pp="1" l="RE31" fb="RE31" ppth="Marktredwitz|Kirchenlaibach|Pegnitz"/>
+		<dp pt="2612120956" pp="1" l="RE31" fb="RE31" ppth="Nürnberg Hbf"/>
+	</s>
+</timetable>

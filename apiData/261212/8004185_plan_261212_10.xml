@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+<timetable station="Murnau">
+	<s id="6800946211839570293-2612120913-4">
+		<tl f="N" t="p" o="800790" c="RE" n="4695"/>
+		<ar pt="2612121001" pp="3" l="RE61" fb="RE61" ppth="München Hbf Gl.27-36|München-Pasing|Weilheim(Oberbay)"/>
+		<dp pt="2612121002" pp="3" l="RE61" fb="RE61" ppth="Garmisch-Partenkirchen|Klais|Mittenwald"/>
+	</s>
+	<s id="-7273132148898954770-2612120837-10">
+		<tl f="N" t="p" o="800790" c="RB" n="5511"/>
+		<ar pt="2612121031" pp="1" l="RB60" fb="RB60" wings="-1888436610413160144-2612120838" pde="Pfronten-Steinach" ppth="Ehrwald Zugspitzbahn|Griesen(Oberbay)|Untergrainau|Garmisch-Partenkirchen Hausberg|Garmisch-Partenkirchen|Farchant|Oberau|Eschenlohe|Ohlstadt"/>
+		<dp pt="2612121032" pp="1" l="RB60" fb="RB60" wings="-1888436610413160144-2612120838" ppth="Uffing a Staffelsee|Huglfing|Weilheim(Oberbay)|Tutzing|München-Pasing|München Hbf Gl.27-36"/>
+		<tra t="v" id="4624508357656502590" ref-to="-1888436610413160144-2612120838" s="a" o="p"/>
+	</s>
+	<s id="-5755604572146794014-2612120932-7">
+		<tl f="N" t="p" o="800790" c="RB" n="5538"/>
+		<ar pt="2612121027" pp="3" l="RB60" fb="RB60" ppth="München Hbf Gl.27-36|München-Pasing|Tutzing|Weilheim(Oberbay)|Huglfing|Uffing a Staffelsee"/>
+		<dp pt="2612121028" pp="3" l="RB60" fb="RB60" pde="Pfronten-Steinach" ppth="Ohlstadt|Eschenlohe|Oberau|Farchant|Garmisch-Partenkirchen|Garmisch-Partenkirchen Hausberg|Untergrainau|Ehrwald Zugspitzbahn"/>
+		<tra t="v" id="117603844280300641" ref-from="-96487719403363661-2612120932" s="a" o="p"/>
+	</s>
+	<s id="-96487719403363661-2612120932-7">
+		<tl f="N" t="p" o="800790" c="RB" n="5415"/>
+		<ar pt="2612121027" pp="3" l="RB6" fb="RB6" wings="-5755604572146794014-2612120932" ppth="München Hbf Gl.27-36|München-Pasing|Tutzing|Weilheim(Oberbay)|Huglfing|Uffing a Staffelsee"/>
+		<dp pt="2612121028" pp="3" l="RB6" fb="RB6" wings="-5755604572146794014-2612120932" pde="Seefeld in Tirol" ppth="Ohlstadt|Eschenlohe|Oberau|Farchant|Garmisch-Partenkirchen|Klais|Mittenwald|Scharnitz"/>
+		<tra t="v" id="117603844280300641" ref-to="-5755604572146794014-2612120932" s="a" o="p"/>
+	</s>
+	<s id="-1888436610413160144-2612120838-8">
+		<tl f="N" t="p" o="81" c="RB" n="5408"/>
+		<ar pt="2612121031" pp="1" l="RB6" fb="RB6" pde="Innsbruck Hbf" ppth="Mittenwald|Klais|Garmisch-Partenkirchen|Farchant|Oberau|Eschenlohe|Ohlstadt"/>
+		<dp pt="2612121032" pp="1" l="RB6" fb="RB6" ppth="Uffing a Staffelsee|Huglfing|Weilheim(Oberbay)|Tutzing|München-Pasing|München Hbf Gl.27-36"/>
+		<tra t="v" id="4624508357656502590" ref-from="-7273132148898954770-2612120837" s="a" o="p"/>
+	</s>
+</timetable>
