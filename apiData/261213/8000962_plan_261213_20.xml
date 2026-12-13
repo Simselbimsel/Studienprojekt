@@ -1,0 +1,30 @@
+<?xml version="1.0" ?>
+<timetable station="Biessenhofen">
+	<s id="4621354708034096772-2612131843-10">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3287"/>
+		<ar pt="2612132036" pp="3" l="RE7" fb="RE7" ppth="Lindau-Reutin|Lindau-Insel|Hergatz|Heimenkirch|Röthenbach(Allgäu)|Oberstaufen|Immenstadt|Kempten(Allgäu)Hbf|Günzach"/>
+		<dp pt="2612132037" pp="3" l="RE7" fb="RE7" ppth="Kaufbeuren|Buchloe|Schwabmünchen|Bobingen|Inningen|Augsburg Hbf"/>
+	</s>
+	<s id="-8762870797121392295-2612131920-10">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62793"/>
+		<ar pt="2612132010" pp="1" l="RB77" fb="RB77" ppth="Füssen|Weizern-Hopferau|Seeg|Lengenwang|Leuterschach|Marktoberdorf Schule|Marktoberdorf|Marktoberdorf Nord|Ebenhofen"/>
+		<dp pt="2612132011" pp="1" l="RB77" fb="RB77" ppth="Kaufbeuren|Buchloe|Schwabmünchen|Bobingen|Inningen|Augsburg Messe|Augsburg Morellstr.|Augsburg Hbf"/>
+	</s>
+	<s id="-384975893550853352-2612131920-7">
+		<tl f="N" t="p" o="8007D5" c="RE" n="7892"/>
+		<ar pt="2612132025" pp="4" l="RE76" fb="RE76" ppth="München Hbf Gl.27-36|München-Pasing|Geltendorf|Kaufering|Buchloe|Kaufbeuren"/>
+		<dp pt="2612132026" pp="4" l="RE76" fb="RE76" ppth="Günzach|Kempten(Allgäu)Hbf|Martinszell(Allgäu)|Immenstadt|Blaichach(Allgäu)|Sonthofen|Altstädten(Allgäu)|Fischen|Langenwang(Schwab)|Oberstdorf"/>
+		<tra t="v" id="7587666580678217767" ref-from="6523266399399988461-2612131920" s="a" o="p"/>
+	</s>
+	<s id="6523266399399988461-2612131920-7">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3892"/>
+		<ar pt="2612132025" pp="4" l="RE70" fb="RE70" wings="-384975893550853352-2612131920" ppth="München Hbf Gl.27-36|München-Pasing|Geltendorf|Kaufering|Buchloe|Kaufbeuren"/>
+		<dp pt="2612132026" pp="4" l="RE70" fb="RE70" wings="-384975893550853352-2612131920" ppth="Günzach|Kempten(Allgäu)Hbf|Martinszell(Allgäu)|Immenstadt|Oberstaufen|Röthenbach(Allgäu)|Heimenkirch|Hergatz|Lindau-Insel|Lindau-Reutin"/>
+		<tra t="v" id="7587666580678217767" ref-to="-384975893550853352-2612131920" s="a" o="p"/>
+	</s>
+	<s id="-98745368468316763-2612131939-7">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62706"/>
+		<ar pt="2612132050" pp="2" l="RB68" fb="RB68" ppth="München Hbf Gl.27-36|München-Pasing|Geltendorf|Kaufering|Buchloe|Kaufbeuren"/>
+		<dp pt="2612132050" pp="2" l="RB68" fb="RB68" ppth="Ebenhofen|Marktoberdorf Nord|Marktoberdorf|Marktoberdorf Schule|Leuterschach|Lengenwang|Seeg|Weizern-Hopferau|Füssen"/>
+	</s>
+</timetable>

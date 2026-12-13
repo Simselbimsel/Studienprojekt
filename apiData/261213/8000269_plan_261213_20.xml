@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<timetable station="Neukirchen(b Sulzb)">
+	<s id="-2963672607633888684-2612131935-7">
+		<tl f="N" t="p" o="800759" c="RE" n="3582"/>
+		<ar pt="2612132037" pp="2" l="RE40" fb="RE40" ppth="Regensburg Hbf|Regenstauf|Maxhütte-Haidhof|Schwandorf|Amberg|Sulzbach-Rosenberg"/>
+		<dp pt="2612132044" pp="2" l="RE40" fb="RE40" wings="-6523495454278959179-2612131956" ppth="Etzelwang|Hartmannshof|Hersbruck(r Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="-7916902237741781891" ref-to="-6523495454278959179-2612131956" s="a" o="p" jt="j"/>
+	</s>
+	<s id="5502162529122480175-2612131943-5">
+		<tl f="N" t="p" o="800759" c="RE" n="3481"/>
+		<ar pt="2612132013" pp="3" l="RE41" fb="RE41" wings="5905229563142797783-2612131943" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)|Hartmannshof|Etzelwang"/>
+		<dp pt="2612132016" pp="3" l="RE41" fb="RE41" ppth="Vilseck|Freihung|Weiherhammer|Weiden(Oberpf)|Altenstadt(Waldnaab)|Neustadt(Waldnaab)"/>
+		<tra t="v" id="8145168213630966086" ref-to="5905229563142797783-2612131943" s="a" o="p" jt="s"/>
+	</s>
+	<s id="5905229563142797783-2612131943-5">
+		<tl f="N" t="p" o="800759" c="RE" n="3581"/>
+		<ar pt="2612132013" pp="3" l="RE47" fb="RE47" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)|Hartmannshof|Etzelwang"/>
+		<dp pt="2612132018" pp="3" l="RE47" fb="RE47" ppth="Sulzbach-Rosenberg|Amberg|Schwandorf|Bodenwöhr Nord|Neubäu|Roding|Pösing|Cham(Oberpf)|Kothmaißling|Weiding|Arnschwang|Furth im Wald"/>
+		<tra t="v" id="8145168213630966086" ref-from="5502162529122480175-2612131943" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-6523495454278959179-2612131956-7">
+		<tl f="N" t="p" o="800759" c="RE" n="3482"/>
+		<ar pt="2612132041" pp="2" l="RE41" fb="RE41" ppth="Neustadt(Waldnaab)|Altenstadt(Waldnaab)|Weiden(Oberpf)|Weiherhammer|Freihung|Vilseck"/>
+		<dp pt="2612132044" pp="2" l="RE41" fb="RE41" ppth="Etzelwang|Hartmannshof|Hersbruck(r Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="-7916902237741781891" ref-from="-2963672607633888684-2612131935" s="a" o="p" jt="j"/>
+	</s>
+</timetable>
