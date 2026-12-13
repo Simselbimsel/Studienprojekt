@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<timetable station="Neukirchen(b Sulzb)">
+	<s id="4893720318638193620-2612130529-5">
+		<tl f="N" t="p" o="800759" c="RE" n="3453"/>
+		<ar pt="2612130602" pp="3" l="RE41" fb="RE41" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)|Hartmannshof|Etzelwang"/>
+		<dp pt="2612130604" pp="3" l="RE41" fb="RE41" ppth="Vilseck|Freihung|Thansüß|Weiherhammer|Weiden(Oberpf)|Altenstadt(Waldnaab)|Neustadt(Waldnaab)"/>
+		<tra t="v" id="4321249937903941199" ref-from="5119406175748841559-2612130529" s="a" o="p" jt="s"/>
+	</s>
+	<s id="5119406175748841559-2612130529-5">
+		<tl f="N" t="p" o="800759" c="RE" n="3553"/>
+		<ar pt="2612130602" pp="3" l="RE40" fb="RE40" wings="4893720318638193620-2612130529" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)|Hartmannshof|Etzelwang"/>
+		<dp pt="2612130607" pp="3" l="RE40" fb="RE40" ppth="Sulzbach-Rosenberg|Amberg|Irrenlohe|Schwandorf|Maxhütte-Haidhof|Regenstauf|Regensburg Hbf"/>
+		<tra t="v" id="4321249937903941199" ref-to="4893720318638193620-2612130529" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-8177072213545980204-2612130605-4">
+		<tl f="N" t="p" o="800759" c="RE" n="3554"/>
+		<ar pt="2612130637" pp="2" l="RE40" fb="RE40" ppth="Schwandorf|Amberg|Sulzbach-Rosenberg"/>
+		<dp pt="2612130646" pp="2" l="RE40" fb="RE40" wings="1695975190155021660-2612130605" ppth="Etzelwang|Hartmannshof|Hersbruck(r Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="2336604832751374014" ref-to="1695975190155021660-2612130605" s="a" o="p" jt="j"/>
+	</s>
+	<s id="1695975190155021660-2612130605-5">
+		<tl f="N" t="p" o="800759" c="RE" n="3454"/>
+		<ar pt="2612130642" pp="2" l="RE41" fb="RE41" ppth="Weiden(Oberpf)|Weiherhammer|Freihung|Vilseck"/>
+		<dp pt="2612130646" pp="2" l="RE41" fb="RE41" ppth="Etzelwang|Hartmannshof|Hersbruck(r Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="2336604832751374014" ref-from="-8177072213545980204-2612130605" s="a" o="p" jt="j"/>
+	</s>
+</timetable>
