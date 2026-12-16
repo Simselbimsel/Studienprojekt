@@ -1,0 +1,115 @@
+<?xml version="1.0" ?>
+<timetable station="Braunschweig Hbf">
+	<s id="8652078400714170233-2612160424-13">
+		<tl f="F" t="p" o="80" c="ICE" n="541"/>
+		<ar pt="2612160812" pp="7" fb="ICE 541" ppth="Köln Hbf|Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf|Essen Hbf|Bochum Hbf|Dortmund Hbf|Hamm(Westf)Hbf|Gütersloh Hbf|Bielefeld Hbf|Minden(Westf)|Hannover Hbf"/>
+		<dp pt="2612160814" pp="7" fb="ICE 541" ppth="Magdeburg Hbf|Potsdam Hbf|Berlin Hbf|Berlin Ostbahnhof"/>
+	</s>
+	<s id="-577277869460880859-2612160604-6">
+		<tl f="F" t="p" o="80" c="ICE" n="996"/>
+		<ar pt="2612160859" pp="7" fb="ICE 996" ppth="Frankfurt(Main)Hbf|Fulda|Kassel-Wilhelmshöhe|Göttingen|Hildesheim Hbf"/>
+	</s>
+	<s id="-6543090459025161898-2612160619-5">
+		<tl f="F" t="p" o="80" c="ICE" n="944"/>
+		<ar pt="2612160848" pp="6" fb="ICE 944" ppth="Berlin Ostbahnhof|Berlin Hbf|Potsdam Hbf|Magdeburg Hbf"/>
+		<dp pt="2612160850" pp="6" fb="ICE 944" ppth="Hannover Hbf|Bielefeld Hbf|Hamm(Westf)Hbf|Dortmund Hbf|Bochum Hbf|Essen Hbf|Duisburg Hbf|Düsseldorf Flughafen|Düsseldorf Hbf"/>
+		<tra t="v" id="-1527401362647356678" ref-from="-5526084993451463045-2612160619" s="a" o="p"/>
+	</s>
+	<s id="-5526084993451463045-2612160619-5">
+		<tl f="F" t="p" o="80" c="ICE" n="954"/>
+		<ar pt="2612160848" pp="6" fb="ICE 954" wings="-6543090459025161898-2612160619" ppth="Berlin Ostbahnhof|Berlin Hbf|Potsdam Hbf|Magdeburg Hbf"/>
+		<dp pt="2612160850" pp="6" fb="ICE 954" wings="-6543090459025161898-2612160619" ppth="Hannover Hbf|Bielefeld Hbf|Hamm(Westf)Hbf|Hagen Hbf|Wuppertal Hbf|Köln Hbf"/>
+		<tra t="v" id="-1527401362647356678" ref-to="-6543090459025161898-2612160619" s="a" o="p"/>
+	</s>
+	<s id="-118775371347779303-2612160631-17">
+		<tl f="D" t="p" o="W3" c="WFB" n="95823"/>
+		<ar pt="2612160847" pp="4b" l="RE70" fb="RE70" ppth="Bielefeld Hbf|Herford|Löhne(Westf)|Bad Oeynhausen|Porta Westfalica|Minden(Westf)|Bückeburg|Stadthagen|Haste|Wunstorf|Hannover Hbf|Lehrte|Hämelerwald|Vöhrum|Peine|Vechelde"/>
+	</s>
+	<s id="-6516961171778985155-2612160656-22">
+		<tl f="N" t="p" o="800489" c="RB" n="16406"/>
+		<ar pt="2612160841" pp="8" l="RB40" fb="RB40" ppth="Burg(Magdeburg)|Möser|Gerwisch|Biederitz|Magdeburg Herrenkrug|Magdeburg-Neustadt|Magdeburg Hbf|Magdeburg-Sudenburg|Niederndodeleben|Wellen(Magdeburg)|Ochtmersleben|Dreileben-Drackenstedt|Ovelgünne|Eilsleben(b Magdeburg)|Wefensleben|Marienborn|Helmstedt|Frellstedt|Königslutter|Schandelah|Weddel(Braunschw)"/>
+	</s>
+	<s id="-5531398979391536271-2612160708-16">
+		<tl f="D" t="p" o="X2" c="erx" n="83607"/>
+		<ar pt="2612160854" pp="1" l="RB47" fb="RB47" ppth="Uelzen|Stederdorf(Kr Uelzen)|Wieren|Bad Bodenteich|Wittingen|Knesebeck|Vorhop|Schönewörde|Wahrenholz|Triangel|Gifhorn Stadt|Gifhorn|Rötgesbüttel|Meine|Braunschweig-Gliesmarode"/>
+	</s>
+	<s id="-6219983533535135814-2612160734-4">
+		<tl f="N" t="p" o="8002A3" c="RB" n="14224"/>
+		<ar pt="2612160803" pp="3b" l="RB45" fb="RB45" ppth="Schöppenstedt|Dettum|Wolfenbüttel"/>
+	</s>
+	<s id="-5682112346136062190-2612160734-10">
+		<tl f="N" t="p" o="8002A3" c="RB" n="14308"/>
+		<ar pt="2612160850" pp="4a" l="RB46" fb="RB46" ppth="Herzberg(Harz)|Herzberg Schloß|Osterode am Harz Leege|Osterode am Harz Mitte|Gittelde/Bad Grund(Harz)|Münchehof(Harz)|Seesen|Salzgitter-Ringelheim|Salzgitter-Bad"/>
+	</s>
+	<s id="4890587905636682403-2612160745-7">
+		<tl f="D" t="p" o="X2" c="erx" n="81558"/>
+		<ar pt="2612160835" pp="2" l="RB43" fb="RB43" wings="3455708049190530015-2612160745" ppth="Goslar|Oker|Vienenburg|Schladen(Harz)|Börßum|Wolfenbüttel"/>
+		<tra t="v" id="-1509513630240004686" ref-to="3455708049190530015-2612160745" s="a" o="p" jt="s"/>
+	</s>
+	<s id="3455708049190530015-2612160745-6">
+		<tl f="D" t="p" o="X2" c="erx" n="81508"/>
+		<ar pt="2612160835" pp="2" l="RB42" fb="RB42" ppth="Bad Harzburg|Vienenburg|Schladen(Harz)|Börßum|Wolfenbüttel"/>
+		<tra t="v" id="-1509513630240004686" ref-from="4890587905636682403-2612160745" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-7680128240669086719-2612160747-4">
+		<tl t="p" o="R0" c="ENO" n="83556"/>
+		<ar pt="2612160808" pp="6" l="RE50" fb="RE50" ppth="Wolfsburg Hbf|Fallersleben|Weddel(Braunschw)"/>
+		<dp pt="2612160811" pp="6" l="RE50" fb="RE50" ppth="Lengede-Broistedt|Woltwiesche|Hoheneggelsen|Hildesheim Hbf"/>
+	</s>
+	<s id="-1061723643861041853-2612160749-3">
+		<tl f="N" t="p" o="8002A3" c="RB" n="14265"/>
+		<ar pt="2612160809" pp="3a" l="RB48" fb="RB48" ppth="Salzgitter-Lebenstedt|Salzgitter-Thiede"/>
+	</s>
+	<s id="-4288498820572542911-2612160803-8">
+		<tl t="p" o="R0" c="ENO" n="75559"/>
+		<ar pt="2612160851" pp="7" l="RE50" fb="RE50" ppth="Elze(Han)|Nordstemmen|Emmerke|Hildesheim Hbf|Hoheneggelsen|Woltwiesche|Lengede-Broistedt"/>
+		<dp pt="2612160856" pp="7" l="RE50" fb="RE50" ppth="Weddel(Braunschw)|Fallersleben|Wolfsburg Hbf"/>
+	</s>
+	<s id="1920767523343157919-2612160803-1">
+		<tl f="D" t="p" o="X2" c="erx" n="83606"/>
+		<dp pt="2612160803" pp="1" l="RB47" fb="RB47" ppth="Braunschweig-Gliesmarode|Meine|Rötgesbüttel|Isenbüttel|Gifhorn|Gifhorn Stadt|Wahrenholz|Schönewörde|Vorhop|Knesebeck|Wittingen|Bad Bodenteich|Wieren|Stederdorf(Kr Uelzen)|Uelzen"/>
+	</s>
+	<s id="3542814398303397204-2612160805-1">
+		<tl f="N" t="p" o="8002A3" c="RB" n="14307"/>
+		<dp pt="2612160805" pp="4a" l="RB46" fb="RB46" ppth="Salzgitter-Bad|Salzgitter-Ringelheim|Seesen|Münchehof(Harz)|Gittelde/Bad Grund(Harz)|Osterode am Harz Mitte|Osterode am Harz Leege|Herzberg Schloß|Herzberg(Harz)"/>
+	</s>
+	<s id="-5910754832397950076-2612160815-5">
+		<tl f="N" t="p" o="8002A3" c="RB" n="14367"/>
+		<ar pt="2612160840" pp="3a" l="RB44" fb="RB44" ppth="Salzgitter-Lebenstedt|Salzgitter-Watenstedt|Salzgitter-Immendorf|Salzgitter-Thiede"/>
+	</s>
+	<s id="1506349198348671469-2612160816-2">
+		<tl f="F" t="p" o="80" c="ICE" n="795"/>
+		<ar pt="2612160847" pp="5" fb="ICE 795" ppth="Hannover Hbf"/>
+		<dp pt="2612160855" pp="5" fb="ICE 795" ppth="Hildesheim Hbf|Göttingen|Kassel-Wilhelmshöhe|Darmstadt Hbf|Bensheim|Weinheim(Bergstr)Hbf|Heidelberg Hbf|Stuttgart Hbf"/>
+	</s>
+	<s id="543425183571017441-2612160817-1">
+		<tl f="D" t="p" o="W3" c="WFB" n="95774"/>
+		<dp pt="2612160817" pp="5" l="RE60" fb="RE60" ppth="Vechelde|Peine|Vöhrum|Hämelerwald|Lehrte|Hannover Hbf|Wunstorf|Haste|Stadthagen|Bückeburg|Minden(Westf)|Porta Westfalica|Bad Oeynhausen|Löhne(Westf)|Kirchlengern|Bünde(Westf)|Melle|Osnabrück Hbf|Osnabrück Altstadt|Ibbenbüren-Laggenbeck|Ibbenbüren|Ibbenbüren-Esch|Hörstel|Rheine"/>
+	</s>
+	<s id="1505119225678119181-2612160818-1">
+		<tl f="N" t="p" o="800489" c="RB" n="16413"/>
+		<dp pt="2612160818" pp="8" l="RB40" fb="RB40" ppth="Weddel(Braunschw)|Schandelah|Königslutter|Frellstedt|Helmstedt|Marienborn|Wefensleben|Eilsleben(b Magdeburg)|Ovelgünne|Dreileben-Drackenstedt|Ochtmersleben|Wellen(Magdeburg)|Niederndodeleben|Magdeburg-Sudenburg|Magdeburg Hbf|Magdeburg-Neustadt|Magdeburg Herrenkrug|Biederitz|Gerwisch|Möser|Burg(Magdeburg)"/>
+	</s>
+	<s id="-1098404672549646570-2612160819-1">
+		<tl f="N" t="p" o="8002A3" c="RB" n="14366"/>
+		<dp pt="2612160819" pp="3a" l="RB44" fb="RB44" ppth="Salzgitter-Thiede|Salzgitter-Immendorf|Salzgitter-Watenstedt|Salzgitter-Lebenstedt"/>
+	</s>
+	<s id="-1161818606286307071-2612160824-1">
+		<tl f="D" t="p" o="X2" c="erx" n="81507"/>
+		<dp pt="2612160824" pp="2" l="RB42" fb="RB42" wings="-3142170536244295073-2612160824" ppth="Wolfenbüttel|Börßum|Schladen(Harz)|Vienenburg|Bad Harzburg"/>
+		<tra t="v" id="2947003137193421134" ref-to="-3142170536244295073-2612160824" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-3142170536244295073-2612160824-1">
+		<tl f="D" t="p" o="X2" c="erx" n="81557"/>
+		<dp pt="2612160824" pp="2" l="RB43" fb="RB43" ppth="Wolfenbüttel|Börßum|Schladen(Harz)|Vienenburg|Oker|Goslar"/>
+		<tra t="v" id="2947003137193421134" ref-from="-1161818606286307071-2612160824" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-7124693321551220778-2612160851-1">
+		<tl f="N" t="p" o="8002A3" c="RB" n="14268"/>
+		<dp pt="2612160851" pp="3a" l="RB48" fb="RB48" ppth="Salzgitter-Thiede|Salzgitter-Lebenstedt"/>
+	</s>
+	<s id="4854025055022587476-2612160857-1">
+		<tl f="N" t="p" o="8002A3" c="RB" n="14227"/>
+		<dp pt="2612160857" pp="3a" l="RB45" fb="RB45" ppth="Wolfenbüttel|Dettum|Schöppenstedt"/>
+	</s>
+</timetable>
