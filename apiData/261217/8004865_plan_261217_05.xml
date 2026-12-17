@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<timetable station="Poppenhausen">
+	<s id="-5703740939195656459-2612170458-4">
+		<tl f="N" t="p" o="8004NT" c="RE" n="3771"/>
+		<ar pt="2612170512" pp="1" l="RE57" fb="RE57" ppth="Bad Kissingen|Oerlenbach|Ebenhausen(Unterfr)"/>
+		<dp pt="2612170512" pp="1" l="RE57" fb="RE57" ppth="Oberwerrn|Schweinfurt Hbf"/>
+	</s>
+	<s id="2165276553116394932-2612170506-7">
+		<tl f="D" t="p" o="EB" c="EB" n="80725"/>
+		<ar pt="2612170543" pp="1" l="RB40" fb="RB40" wings="-3193842694515999862-2612170526" ppth="Mellrichstadt Bf|Bad Neustadt(Saale)|Burglauer|Münnerstadt|Rottershausen|Ebenhausen(Unterfr)"/>
+		<dp pt="2612170543" pp="1" l="RB40" fb="RB40" wings="-3193842694515999862-2612170526" ppth="Oberwerrn|Schweinfurt Hbf"/>
+		<tra t="v" id="-3706873861286712906" ref-to="-3193842694515999862-2612170526" s="a" o="p"/>
+	</s>
+	<s id="-3193842694515999862-2612170526-4">
+		<tl f="D" t="p" o="EB" c="EB" n="80707"/>
+		<ar pt="2612170543" pp="1" l="RB50" fb="RB50" ppth="Bad Kissingen|Oerlenbach|Ebenhausen(Unterfr)"/>
+		<dp pt="2612170543" pp="1" l="RB50" fb="RB50" ppth="Oberwerrn|Schweinfurt Hbf"/>
+		<tra t="v" id="-3706873861286712906" ref-from="2165276553116394932-2612170506" s="a" o="p"/>
+	</s>
+</timetable>
