@@ -1,0 +1,52 @@
+<?xml version="1.0" ?>
+<timetable station="Hildesheim Hbf">
+	<s id="5974710740393533751-2612170936-14">
+		<tl f="N" t="p" o="RSNM" c="RB" n="14561"/>
+		<ar pt="2612171127" pp="1" l="RB77" fb="RB77" ppth="Herford|Löhne(Westf)|Bad Oeynhausen Süd|Vlotho|Rinteln|Hessisch Oldendorf|Hameln|Coppenbrügge|Marienau|Osterwald|Elze(Han)|Nordstemmen|Emmerke"/>
+	</s>
+	<s id="385097017768537058-2612171034-10">
+		<tl t="p" o="TDHS" c="SBH" n="34313"/>
+		<ar pt="2612171113" pp="5" l="S3" fb="S3" ppth="Hannover Hbf|Hannover-Kleefeld|Hannover Karl-Wiechert-Allee|Hannover Anderten-Misburg|Ahlten|Lehrte|Sehnde|Algermissen|Harsum"/>
+	</s>
+	<s id="-5458348401483013967-2612171044-6">
+		<tl f="D" t="p" o="X2" c="erx" n="83463"/>
+		<ar pt="2612171115" pp="1" l="RE10" fb="RE10" ppth="Hannover Hbf|Hannover Messe/Laatzen|Rethen(Leine)|Sarstedt|Barnten"/>
+		<dp pt="2612171115" pp="1" l="RE10" fb="RE10" ppth="Hildesheim Ost|Derneburg(Han)|Baddeckenstedt|Salzgitter-Ringelheim|Goslar|Bad Harzburg"/>
+	</s>
+	<s id="8580532105363537471-2612171047-8">
+		<tl t="p" o="R0" c="ENO" n="83562"/>
+		<ar pt="2612171145" pp="15" l="RE50" fb="RE50" ppth="Wolfsburg Hbf|Fallersleben|Weddel(Braunschw)|Braunschweig Hbf|Lengede-Broistedt|Woltwiesche|Hoheneggelsen"/>
+	</s>
+	<s id="2623874677432042559-2612171051-7">
+		<tl f="D" t="p" o="X2" c="erx" n="83464"/>
+		<ar pt="2612171142" pp="3" l="RE10" fb="RE10" ppth="Bad Harzburg|Goslar|Salzgitter-Ringelheim|Baddeckenstedt|Derneburg(Han)|Hildesheim Ost"/>
+		<dp pt="2612171143" pp="3" l="RE10" fb="RE10" ppth="Emmerke|Barnten|Sarstedt|Hannover Messe/Laatzen|Hannover Hbf"/>
+	</s>
+	<s id="8681289004291489524-2612171055-2">
+		<tl f="F" t="p" o="80" c="ICE" n="797"/>
+		<ar pt="2612171117" pp="3" fb="ICE 797" ppth="Braunschweig Hbf"/>
+		<dp pt="2612171121" pp="3" fb="ICE 797" ppth="Göttingen|Kassel-Wilhelmshöhe|Fulda|Frankfurt(Main)Süd|Frankfurt(M) Flughafen Fernbf"/>
+	</s>
+	<s id="-3546811532605390349-2612171102-7">
+		<tl f="N" t="p" o="RSNM" c="RB" n="14464"/>
+		<ar pt="2612171126" pp="4" l="RB79" fb="RB79" tra="5831535111676562195-2612171137-1" ppth="Bodenburg|Bad Salzdetfurth|Bad Salzdetfurth Solebad|Wesseln|Groß Düngen|Hildesheim Ost"/>
+		<tra t="d" id="-1725112617015504869" ref-to="5831535111676562195-2612171137-1" s="a" o="p"/>
+	</s>
+	<s id="7925070867755578683-2612171122-1">
+		<tl t="p" o="R0" c="ENO" n="83565"/>
+		<dp pt="2612171122" pp="15" l="RE50" fb="RE50" ppth="Hoheneggelsen|Woltwiesche|Lengede-Broistedt|Braunschweig Hbf|Weddel(Braunschw)|Fallersleben|Wolfsburg Hbf"/>
+	</s>
+	<s id="154769775295976502-2612171134-1">
+		<tl f="N" t="p" o="RSNM" c="RB" n="14461"/>
+		<dp pt="2612171134" pp="1" l="RB79" fb="RB79" ppth="Hildesheim Ost|Groß Düngen|Wesseln|Bad Salzdetfurth Solebad|Bad Salzdetfurth|Bodenburg"/>
+	</s>
+	<s id="5831535111676562195-2612171137-1">
+		<tl f="N" t="p" o="RSNM" c="RB" n="14564"/>
+		<dp pt="2612171137" pp="4" l="RB77" fb="RB77" tra="-3546811532605390349-2612171102-7" ppth="Emmerke|Nordstemmen|Elze(Han)|Osterwald|Marienau|Coppenbrügge|Hameln|Hessisch Oldendorf|Rinteln|Vlotho|Bad Oeynhausen Süd|Löhne(Westf)|Herford"/>
+		<tra t="d" id="-1725112617015504869" ref-from="-3546811532605390349-2612171102-7" s="a" o="p"/>
+	</s>
+	<s id="-1653192922661519024-2612171143-1">
+		<tl t="p" o="TDHS" c="SBH" n="34314"/>
+		<dp pt="2612171143" pp="5" l="S3" fb="S3" ppth="Harsum|Algermissen|Sehnde|Lehrte|Ahlten|Hannover Anderten-Misburg|Hannover Karl-Wiechert-Allee|Hannover-Kleefeld|Hannover Hbf"/>
+	</s>
+</timetable>
