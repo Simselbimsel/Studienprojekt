@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<timetable station="Pegnitz">
+	<s id="385604376055049228-2612172036-5">
+		<tl f="N" t="p" o="800759" c="RE" n="3038"/>
+		<ar pt="2612172144" pp="2" l="RE30" fb="RE30" ppth="Hof Hbf|Münchberg|Trebgast|Bayreuth Hbf"/>
+		<dp pt="2612172146" pp="2" l="RE30" fb="RE30" wings="-4974954397196978134-2612172101" ppth="Neuhaus(Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="876707001813364412" ref-to="-4974954397196978134-2612172101" s="a" o="p" jt="j"/>
+	</s>
+	<s id="1930147649003529383-2612172037-4">
+		<tl f="N" t="p" o="800759" c="RE" n="4895"/>
+		<ar pt="2612172117" pp="1" l="RE31" fb="RE31" wings="-3182669734444239041-2612172037" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)|Neuhaus(Pegnitz)"/>
+		<dp pt="2612172123" pp="1" l="RE31" fb="RE31" ppth="Kirchenlaibach|Immenreuth|Neusorg|Waldershof|Marktredwitz|Wunsiedel-Holenbrunn|Röslau|Marktleuthen|Kirchenlamitz Ost|Martinlamitz|Oberkotzau|Hof Hbf"/>
+		<tra t="v" id="-6327393026291512027" ref-to="-3182669734444239041-2612172037" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-3182669734444239041-2612172037-4">
+		<tl f="N" t="p" o="800759" c="RE" n="3095"/>
+		<ar pt="2612172117" pp="1" l="RE30" fb="RE30" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)|Neuhaus(Pegnitz)"/>
+		<dp pt="2612172119" pp="1" l="RE30" fb="RE30" ppth="Schnabelwaid|Creußen(Oberfr)|Bayreuth Hbf|Bindlach|Ramsenthal|Harsdorf|Trebgast|Neuenmarkt-Wirsberg|Ludwigschorgast|Untersteinach(b Stadtsteinach)|Kulmbach|Mainleus|Mainroth|Burgkunstadt|Hochstadt-Marktzeuln|Lichtenfels"/>
+		<tra t="v" id="-6327393026291512027" ref-from="1930147649003529383-2612172037" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-4974954397196978134-2612172101-8">
+		<tl f="N" t="p" o="800759" c="RE" n="3838"/>
+		<ar pt="2612172140" pp="2" l="RE31" fb="RE31" ppth="Marktredwitz|Waldershof|Neusorg|Immenreuth|Haidenaab-Göppmannsbühl|Kirchenlaibach|Schnabelwaid"/>
+		<dp pt="2612172146" pp="2" l="RE31" fb="RE31" ppth="Neuhaus(Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="876707001813364412" ref-from="385604376055049228-2612172036" s="a" o="p" jt="j"/>
+	</s>
+</timetable>

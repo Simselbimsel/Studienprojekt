@@ -1,0 +1,35 @@
+<?xml version="1.0" ?>
+<timetable station="Inningen">
+	<s id="4250642068572388831-2612172000-4">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62780"/>
+		<ar pt="2612172009" pp="1" l="RB77" fb="RB77" ppth="Augsburg Hbf|Augsburg Morellstr.|Augsburg Messe"/>
+		<dp pt="2612172010" pp="1" l="RB77" fb="RB77" ppth="Bobingen"/>
+	</s>
+	<s id="367220879721250949-2612172006-7">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62947"/>
+		<ar pt="2612172032" pp="2" l="RB69" fb="RB69" ppth="Kaufering|Klosterlechfeld|Lagerlechfeld|Graben(Lechfeld)Gewerbepark|Oberottmarshausen|Bobingen"/>
+		<dp pt="2612172033" pp="2" l="RB69" fb="RB69" ppth="Augsburg Messe|Augsburg Morellstr.|Augsburg Hbf"/>
+	</s>
+	<s id="4719060773494434112-2612172012-4">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62950"/>
+		<ar pt="2612172022" pp="1" l="RB69" fb="RB69" ppth="Augsburg Hbf|Augsburg Morellstr.|Augsburg Messe"/>
+		<dp pt="2612172023" pp="1" l="RB69" fb="RB69" ppth="Bobingen|Oberottmarshausen|Graben(Lechfeld)Gewerbepark|Lagerlechfeld|Klosterlechfeld|Kaufering"/>
+	</s>
+	<s id="-6067058556037821144-2612172032-4">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57658"/>
+		<ar pt="2612172041" pp="1" l="RE17" fb="RE17" ppth="Augsburg Hbf|Augsburg Morellstr.|Augsburg Messe"/>
+		<dp pt="2612172042" pp="1" l="RE17" fb="RE17" ppth="Bobingen|Schwabmünchen|Buchloe|Kaufbeuren|Biessenhofen|Günzach|Kempten(Allgäu)Hbf|Martinszell(Allgäu)|Immenstadt|Blaichach(Allgäu)|Sonthofen|Altstädten(Allgäu)|Fischen|Langenwang(Schwab)|Oberstdorf"/>
+		<tra t="v" id="8174466093710060790" ref-from="7679590405167972610-2612172032" s="a" o="p"/>
+	</s>
+	<s id="7679590405167972610-2612172032-4">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3288"/>
+		<ar pt="2612172041" pp="1" l="RE7" fb="RE7" wings="-6067058556037821144-2612172032" ppth="Augsburg Hbf|Augsburg Morellstr.|Augsburg Messe"/>
+		<dp pt="2612172042" pp="1" l="RE7" fb="RE7" wings="-6067058556037821144-2612172032" ppth="Bobingen|Schwabmünchen|Buchloe|Kaufbeuren|Biessenhofen|Günzach|Kempten(Allgäu)Hbf|Martinszell(Allgäu)|Immenstadt|Oberstaufen|Röthenbach(Allgäu)|Heimenkirch|Hergatz|Lindau-Insel|Lindau-Reutin"/>
+		<tra t="v" id="8174466093710060790" ref-to="-6067058556037821144-2612172032" s="a" o="p"/>
+	</s>
+	<s id="-1073134180640803249-2612172038-4">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62793"/>
+		<ar pt="2612172059" pp="2" l="RB77" fb="RB77" ppth="Buchloe|Schwabmünchen|Bobingen"/>
+		<dp pt="2612172059" pp="2" l="RB77" fb="RB77" ppth="Augsburg Messe|Augsburg Morellstr.|Augsburg Hbf"/>
+	</s>
+</timetable>
