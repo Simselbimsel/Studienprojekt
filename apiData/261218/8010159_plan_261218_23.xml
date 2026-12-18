@@ -1,0 +1,104 @@
+<?xml version="1.0" ?>
+<timetable station="Halle(Saale)Hbf">
+	<s id="4534562338447407301-2612181606-9">
+		<tl t="p" o="FLX10" c="FLX" n="1248"/>
+		<ar pt="2612182348" pp="7" l="10" fb="FLX 1248" pde="Basel Bad Bf" ppth="Freiburg(Breisgau) Hbf|Offenburg|Karlsruhe Hbf|Heidelberg Hbf|Darmstadt Hbf|Frankfurt(Main)Süd|Fulda|Erfurt Hbf"/>
+		<dp pt="2612182350" pp="7" l="10" fb="FLX 1248" ppth="Berlin Südkreuz|Berlin Hbf"/>
+	</s>
+	<s id="6920528767594072536-2612181831-10">
+		<tl f="F" t="p" o="54" c="EN" n="40458"/>
+		<ar pt="2612182240" pp="" fb="EN 40458" wings="-8572647521164952896-2612181831" ppth="Praha hl.n.|Praha-Holesovice|Usti nad Labem hl.n.|Decin hl.n.|Bad Schandau|Dresden Hbf|Dresden-Neustadt|Riesa|Leipzig Messe"/>
+		<dp pt="2612182348" pp="" fb="EN 40458" hi="1" wings="-8572647521164952896-2612181831" ppth="Erfurt Hbf|Fulda|Heidelberg Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="5874549880785253526" ref-to="-8572647521164952896-2612181831" s="a" o="p"/>
+	</s>
+	<s id="-8572647521164952896-2612181831-10">
+		<tl f="F" t="p" o="54" c="EC" n="458"/>
+		<ar pt="2612182240" pp="8" fb="EC 458" ppth="Praha hl.n.|Praha-Holesovice|Usti nad Labem hl.n.|Decin hl.n.|Bad Schandau|Dresden Hbf|Dresden-Neustadt|Riesa|Leipzig Messe"/>
+		<dp pt="2612182348" pp="9" fb="EC 458" hi="1" ppth="Erfurt Hbf|Fulda|Heidelberg Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="5874549880785253526" ref-from="6920528767594072536-2612181831" s="a" o="p"/>
+	</s>
+	<s id="-5083558051405008269-2612182030-4">
+		<tl f="F" t="p" o="80" c="ICE" n="1500"/>
+		<ar pt="2612182313" pp="7" fb="ICE 1500" ppth="München Hbf|Nürnberg Hbf|Erfurt Hbf"/>
+		<dp pt="2612182315" pp="7" fb="ICE 1500" ppth="Berlin Südkreuz|Berlin Hbf|Berlin Gesundbrunnen"/>
+	</s>
+	<s id="7506180915462800781-2612182051-5">
+		<tl f="F" t="p" o="80" c="IC" n="60408"/>
+		<ar pt="2612182227" pp="9" fb="IC 60408" wings="5331894847185138451-2612182051" ppth="Berlin Hbf|Berlin Südkreuz|Lutherstadt Wittenberg Hbf|Bitterfeld"/>
+		<dp pt="2612182348" pp="9" fb="IC 60408" hi="1" wings="5331894847185138451-2612182051" ppth="Erfurt Hbf|Fulda|Heidelberg Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="-4559258230923966000" ref-to="5331894847185138451-2612182051" s="a" o="p"/>
+	</s>
+	<s id="5331894847185138451-2612182051-5">
+		<tl t="p" o="81" c="NJ" n="408"/>
+		<ar pt="2612182227" pp="9" fb="NJ 408" ppth="Berlin Hbf|Berlin Südkreuz|Lutherstadt Wittenberg Hbf|Bitterfeld"/>
+		<dp pt="2612182348" pp="9" fb="NJ 408" hi="1" ppth="Erfurt Hbf|Fulda|Heidelberg Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="-4559258230923966000" ref-from="7506180915462800781-2612182051" s="a" o="p"/>
+	</s>
+	<s id="233232256677199495-2612182123-4">
+		<tl f="F" t="p" o="80" c="IC" n="2213"/>
+		<ar pt="2612182307" pp="10 A-C" fb="IC 2213" ppth="Stendal Hbf|Magdeburg Hbf|Köthen"/>
+		<dp pt="2612182309" pp="10 A-C" fb="IC 2213" ppth="Leipzig/Halle Flughafen|Leipzig Hbf"/>
+	</s>
+	<s id="-7903502744934527344-2612182140-20">
+		<tl t="p" o="LDMDSB" c="MDS" n="37588"/>
+		<ar pt="2612182258" pp="1" l="S5" fb="S5" pde="Zwickau(Sachs)Hbf" ppth="Gößnitz|Lehndorf(Altenburg)|Altenburg|Treben-Lehma|Regis-Breitingen|Deutzen|Neukieritzsch|Böhlen Werke|Böhlen(Leipzig)|Markkleeberg|Markkleeberg Nord|Leipzig-Connewitz|Leipzig MDR|Leipzig Bayerischer Bahnhof|Leipzig Wilhelm-Leuschner-Platz|Leipzig Markt|Leipzig Hbf (tief)|Leipzig Messe|Leipzig/Halle Flughafen"/>
+		<dp pt="2612182300" pp="1" l="S5" fb="S5" ppth="Halle Steintorbrücke|Halle Dessauer Brücke|Halle Zoo|Halle Wohnstadt Nord|Halle-Trotha"/>
+	</s>
+	<s id="-9151538897035029733-2612182141-25">
+		<tl f="D" t="p" o="AMRB" c="ABR" n="74689"/>
+		<ar pt="2612182334" pp="11 E-G" l="RB25" fb="RB25" ppth="Saalfeld(Saale)|Rudolstadt-Schwarza|Rudolstadt(Thür)|Uhlstädt|Zeutsch|Orlamünde|Kahla(Thür)|Rothenstein(Saale)|Jena-Göschwitz|Jena Paradies|Jena Saalbf|Jena-Zwätzen|Porstendorf|Dornburg(Saale)|Camburg(Saale)|Bad Kösen|Naumburg(Saale)Hbf|Leißling|Weißenfels|Großkorbetha|Leuna Werke Süd|Merseburg Hbf|Schkopau|Halle-Ammendorf"/>
+	</s>
+	<s id="-3777208407951259467-2612182206-32">
+		<tl t="p" o="LDMDSB" c="MDS" n="37372"/>
+		<ar pt="2612182339" pp="3 E-F" l="S3" fb="S3" ppth="Geithain|Frohburg|Neukirchen-Wyhra|Petergrube|Borna(Leipzig)|Lobstädt|Neukieritzsch|Böhlen Werke|Böhlen(Leipzig)|Großdeuben|Markkleeberg-Gaschwitz|Markkleeberg-Großstädteln|Markkleeberg|Markkleeberg Nord|Leipzig-Connewitz|Leipzig MDR|Leipzig Bayerischer Bahnhof|Leipzig Wilhelm-Leuschner-Platz|Leipzig Markt|Leipzig Hbf (tief)|Leipzig-Gohlis|Leipzig Olbrichtstraße|Leipzig Slevogtstraße|Leipzig-Wahren|Leipzig-Lützschena|Schkeuditz|Schkeuditz West|Großkugel|Gröbers|Dieskau|Halle Messe"/>
+		<dp pt="2612182357" pp="3 E-F" l="S3" fb="S3" ppth="Halle Rosengarten|Halle-Silberhöhe|Halle Südstadt|Halle Zscherbener Straße|Halle-Neustadt|Halle-Nietleben"/>
+	</s>
+	<s id="-752329130849343138-2612182235-16">
+		<tl f="N" t="p" o="800489" c="RE" n="16341"/>
+		<ar pt="2612182344" pp="10 E-G" l="RE30" fb="RE30" ppth="Magdeburg Hbf|Magdeburg-Buckau|Magdeburg Südost|Schönebeck(Elbe)|Schönebeck-Felgeleben|Gnadau|Calbe(Saale) Ost|Sachsendorf(Calbe)|Wulfen(Anh)|Köthen|Arensdorf(Köthen)|Weißandt-Gölzau|Stumsdorf|Niemberg|Zöberitz"/>
+	</s>
+	<s id="9083514879405255098-2612182247-6">
+		<tl t="p" o="LDMDSB" c="MDS" n="37593"/>
+		<ar pt="2612182258" pp="2" l="S5" fb="S5" ppth="Halle-Trotha|Halle Wohnstadt Nord|Halle Zoo|Halle Dessauer Brücke|Halle Steintorbrücke"/>
+		<dp pt="2612182303" pp="2" l="S5" fb="S5" ppth="Leipzig/Halle Flughafen|Leipzig Messe|Leipzig Hbf (tief)|Leipzig Markt|Leipzig Wilhelm-Leuschner-Platz|Leipzig Bayerischer Bahnhof|Leipzig MDR|Leipzig-Connewitz|Markkleeberg Nord|Markkleeberg|Böhlen(Leipzig)|Böhlen Werke|Neukieritzsch|Deutzen|Regis-Breitingen|Treben-Lehma|Altenburg|Lehndorf(Altenburg)|Gößnitz"/>
+	</s>
+	<s id="4361036113484301486-2612182249-13">
+		<tl f="S" t="p" o="8004A9" c="S" n="37875"/>
+		<ar pt="2612182346" pp="4 D-F" l="S8" fb="S8" ppth="Lutherstadt Wittenberg Hbf|Pratau|Bergwitz|Radis|Gräfenhainichen|Burgkemnitz|Muldenstein|Bitterfeld|Roitzsch(Bitterf)|Brehna|Landsberg(b. Halle/Saale)|Hohenthurm"/>
+	</s>
+	<s id="-3087403438213912452-2612182250-18">
+		<tl t="p" o="LDMDSB" c="MDS" n="37594"/>
+		<ar pt="2612182357" pp="1" l="S5" fb="S5" ppth="Altenburg|Treben-Lehma|Regis-Breitingen|Deutzen|Neukieritzsch|Böhlen Werke|Böhlen(Leipzig)|Markkleeberg|Markkleeberg Nord|Leipzig-Connewitz|Leipzig MDR|Leipzig Bayerischer Bahnhof|Leipzig Wilhelm-Leuschner-Platz|Leipzig Markt|Leipzig Hbf (tief)|Leipzig Messe|Leipzig/Halle Flughafen"/>
+		<dp pt="2612190000" pp="1" l="S5" fb="S5" ppth="Halle Steintorbrücke|Halle Dessauer Brücke|Halle Zoo|Halle Wohnstadt Nord|Halle-Trotha"/>
+	</s>
+	<s id="-6604410551797567301-2612182254-7">
+		<tl t="p" o="LDMDSB" c="MDS" n="37373"/>
+		<ar pt="2612182314" pp="3 E-F" l="S3" fb="S3" ppth="Halle-Nietleben|Halle-Neustadt|Halle Zscherbener Straße|Halle Südstadt|Halle-Silberhöhe|Halle Rosengarten"/>
+		<dp pt="2612182320" pp="3 E-F" l="S3" fb="S3" ppth="Halle Messe|Dieskau|Gröbers|Großkugel|Schkeuditz West|Schkeuditz|Leipzig-Lützschena|Leipzig-Wahren|Leipzig Slevogtstraße|Leipzig Olbrichtstraße|Leipzig-Gohlis|Leipzig Hbf (tief)|Leipzig Markt|Leipzig Wilhelm-Leuschner-Platz|Leipzig Bayerischer Bahnhof|Leipzig MDR|Leipzig-Connewitz|Markkleeberg Nord|Markkleeberg|Markkleeberg-Großstädteln|Markkleeberg-Gaschwitz|Großdeuben|Böhlen(Leipzig)|Böhlen Werke|Neukieritzsch|Lobstädt|Borna(Leipzig)|Petergrube|Neukirchen-Wyhra|Frohburg|Geithain"/>
+	</s>
+	<s id="-8484787980255157877-2612182309-1">
+		<tl f="N" t="p" o="RSMD" c="RE" n="75740"/>
+		<dp pt="2612182309" pp="13" l="RE24" fb="RE24" ppth="Könnern|Belleben|Sandersleben(Anh)|Freckleben|Drohndorf-Mehringen|Aschersleben|Frose|Nachterstedt-Hoym|Gatersleben|Hedersleben-Wedderstedt|Wegeleben|Halberstadt Hbf"/>
+	</s>
+	<s id="-7678096483165044027-2612182322-1">
+		<tl f="D" t="p" o="AMRB" c="ABR" n="74690"/>
+		<dp pt="2612182322" pp="11 A-C" l="RB25" fb="RB25" ppth="Halle-Ammendorf|Schkopau|Merseburg Hbf|Leuna Werke Süd|Großkorbetha|Weißenfels|Leißling|Naumburg(Saale)Hbf|Bad Kösen|Camburg(Saale)|Dornburg(Saale)|Porstendorf|Jena-Zwätzen|Jena Saalbf|Jena Paradies|Jena-Göschwitz|Rothenstein(Saale)|Kahla(Thür)|Orlamünde|Zeutsch|Uhlstädt|Rudolstadt(Thür)|Rudolstadt-Schwarza|Saalfeld(Saale)"/>
+	</s>
+	<s id="-8938124554125853436-2612182323-1">
+		<tl f="N" t="p" o="800489" c="RE" n="16340"/>
+		<dp pt="2612182323" pp="11 E-G" l="RE30" fb="RE30" ppth="Köthen|Calbe(Saale) Ost|Schönebeck(Elbe)|Magdeburg-Buckau|Magdeburg Hbf"/>
+	</s>
+	<s id="8783826388719378635-2612182328-1">
+		<tl f="S" t="p" o="8004A9" c="S" n="37878"/>
+		<dp pt="2612182328" pp="5 D-F" l="S8" fb="S8" ppth="Hohenthurm|Landsberg(b. Halle/Saale)|Brehna|Roitzsch(Bitterf)|Bitterfeld|Muldenstein|Burgkemnitz|Gräfenhainichen|Radis|Bergwitz|Pratau|Lutherstadt Wittenberg Hbf"/>
+	</s>
+	<s id="-1984626820206266233-2612182330-1">
+		<tl f="N" t="p" o="RSMD" c="RB" n="75696"/>
+		<dp pt="2612182330" pp="12 D-F" l="RB47" fb="RB47" ppth="Halle-Trotha|Teicha|Wallwitz(Saalkr)|Nauendorf(Saalkr)|Domnitz(Saalkr)|Könnern|Baalberge|Bernburg-Roschwitz|Bernburg Hbf"/>
+	</s>
+	<s id="8521031989874852816-2612182347-6">
+		<tl t="p" o="LDMDSB" c="MDS" n="37597"/>
+		<ar pt="2612182358" pp="2" l="S5" fb="S5" ppth="Halle-Trotha|Halle Wohnstadt Nord|Halle Zoo|Halle Dessauer Brücke|Halle Steintorbrücke"/>
+		<dp pt="2612190003" pp="2" l="S5" fb="S5" ppth="Leipzig/Halle Flughafen|Leipzig Messe|Leipzig Hbf (tief)|Leipzig Markt|Leipzig Wilhelm-Leuschner-Platz|Leipzig Bayerischer Bahnhof|Leipzig MDR|Leipzig-Connewitz|Markkleeberg Nord|Markkleeberg|Böhlen(Leipzig)|Böhlen Werke|Neukieritzsch|Deutzen|Regis-Breitingen|Treben-Lehma|Altenburg"/>
+	</s>
+</timetable>
