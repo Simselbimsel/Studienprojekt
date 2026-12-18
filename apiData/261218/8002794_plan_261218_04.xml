@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+<timetable station="Hersbruck(r Pegnitz)">
+	<s id="4948678071878349921-2612180403-7">
+		<tl f="N" t="p" o="800759" c="RE" n="3550"/>
+		<ar pt="2612180458" pp="3" l="RE40" fb="RE40" wings="-3351139922928316014-2612180405" ppth="Schwandorf|Amberg|Sulzbach-Rosenberg|Neukirchen(b Sulzb)|Etzelwang|Hartmannshof"/>
+		<dp pt="2612180459" pp="3" l="RE40" fb="RE40" wings="-3351139922928316014-2612180405" ppth="Nürnberg Hbf"/>
+		<tra t="v" id="2639263826653706684" ref-to="-3351139922928316014-2612180405" s="a" o="p"/>
+	</s>
+	<s id="-3351139922928316014-2612180405-8">
+		<tl f="N" t="p" o="800759" c="RE" n="3450"/>
+		<ar pt="2612180458" pp="3" l="RE41" fb="RE41" ppth="Weiden(Oberpf)|Weiherhammer|Freihung|Vilseck|Neukirchen(b Sulzb)|Etzelwang|Hartmannshof"/>
+		<dp pt="2612180459" pp="3" l="RE41" fb="RE41" ppth="Nürnberg Hbf"/>
+		<tra t="v" id="2639263826653706684" ref-from="4948678071878349921-2612180403" s="a" o="p"/>
+	</s>
+	<s id="-8207199120288433608-2612180419-6">
+		<tl f="N" t="p" o="800720" c="RB" n="58502"/>
+		<ar pt="2612180439" pp="3" l="RB30" fb="RB30" ppth="Neuhaus(Pegnitz)|Velden(b Hersbruck)|Rupprechtstegen|Vorra(Pegnitz)|Hohenstadt(Mittelfr)"/>
+		<dp pt="2612180440" pp="3" l="RB30" fb="RB30" ppth="Reichenschwand|Neunkirchen a Sand|Lauf(rechts Pegnitz)|Ludwigshöhe|Rückersdorf(Mfr)|Behringersdorf|Nürnberg-Erlenstegen|Nürnberg Ost|Nürnberg Hbf"/>
+	</s>
+	<s id="-6700901121762185718-2612180426-2">
+		<tl f="N" t="p" o="800759" c="RE" n="3551"/>
+		<ar pt="2612180441" pp="2" l="RE40" fb="RE40" wings="2440765369392935665-2612180426" ppth="Nürnberg Hbf"/>
+		<dp pt="2612180442" pp="2" l="RE40" fb="RE40" wings="2440765369392935665-2612180426" ppth="Neukirchen(b Sulzb)|Sulzbach-Rosenberg|Amberg|Schwandorf"/>
+		<tra t="v" id="-3146835695414789101" ref-to="2440765369392935665-2612180426" s="a" o="p"/>
+	</s>
+	<s id="2440765369392935665-2612180426-2">
+		<tl f="N" t="p" o="800759" c="RE" n="3451"/>
+		<ar pt="2612180441" pp="2" l="RE41" fb="RE41" ppth="Nürnberg Hbf"/>
+		<dp pt="2612180442" pp="2" l="RE41" fb="RE41" ppth="Neukirchen(b Sulzb)|Vilseck|Freihung|Röthenbach(Oberpf)|Weiherhammer|Weiden(Oberpf)|Altenstadt(Waldnaab)|Neustadt(Waldnaab)"/>
+		<tra t="v" id="-3146835695414789101" ref-from="-6700901121762185718-2612180426" s="a" o="p"/>
+	</s>
+</timetable>

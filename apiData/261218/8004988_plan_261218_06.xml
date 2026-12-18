@@ -1,0 +1,30 @@
+<?xml version="1.0" ?>
+<timetable station="Rehau">
+	<s id="3443926822272557877-2612180540-6">
+		<tl f="D" t="p" o="A9" c="ag" n="84690"/>
+		<ar pt="2612180559" pp="2" l="RB96" fb="RB96" ppth="Selb Stadt|Selb Nord|Erkersreuth|Selb-Plößberg|Schönwald(Oberfr)"/>
+		<dp pt="2612180600" pp="2" l="RB96" fb="RB96" ppth="Wurlitz|Oberkotzau|Hof Hbf"/>
+	</s>
+	<s id="7266588676197785349-2612180616-3">
+		<tl f="D" t="p" o="A9" c="ag" n="84691"/>
+		<ar pt="2612180632" pp="1" l="RB96" fb="RB96" ppth="Hof Hbf|Oberkotzau"/>
+		<dp pt="2612180632" pp="1" l="RB96" fb="RB96" ppth="Schönwald(Oberfr)|Selb-Plößberg|Erkersreuth|Selb Nord|Selb Stadt"/>
+	</s>
+	<s id="7977308896319231036-2612180633-4">
+		<tl f="D" t="p" o="A9" c="ag" n="20870"/>
+		<ar pt="2612180659" pp="2" l="RB95" fb="RB95" wings="-5717974565347823742-2612180636" ppth="As(CZ)|Selb-Plößberg|Schönwald(Oberfr)"/>
+		<dp pt="2612180700" pp="2" l="RB95" fb="RB95" wings="-5717974565347823742-2612180636" ppth="Wurlitz|Oberkotzau|Hof Hbf"/>
+		<tra t="v" id="3918690237990656056" ref-to="-5717974565347823742-2612180636" s="a" o="p"/>
+	</s>
+	<s id="-5717974565347823742-2612180636-6">
+		<tl f="D" t="p" o="A9" c="ag" n="84670"/>
+		<ar pt="2612180659" pp="2" l="RB96" fb="RB96" ppth="Selb Stadt|Selb Nord|Erkersreuth|Selb-Plößberg|Schönwald(Oberfr)"/>
+		<dp pt="2612180700" pp="2" l="RB96" fb="RB96" ppth="Wurlitz|Oberkotzau|Hof Hbf"/>
+		<tra t="v" id="3918690237990656056" ref-from="7977308896319231036-2612180633" s="a" o="p"/>
+	</s>
+	<s id="-2548165878880701772-2612180641-4">
+		<tl f="D" t="p" o="A9" c="ag" n="84673"/>
+		<ar pt="2612180656" pp="1" l="RB96" fb="RB96" ppth="Hof Hbf|Oberkotzau|Wurlitz"/>
+		<dp pt="2612180701" pp="1" l="RB96" fb="RB96" ppth="Schönwald(Oberfr)|Selb-Plößberg|Erkersreuth|Selb Nord|Selb Stadt"/>
+	</s>
+</timetable>

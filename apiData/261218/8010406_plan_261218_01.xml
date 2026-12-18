@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<timetable station="Berlin Zoologischer Garten">
+	<s id="-4159983225951688493-2612171836-14">
+		<tl f="F" t="p" o="80" c="ICE" n="790"/>
+		<ar pt="2612180116" pp="1" fb="ICE 790" ppth="Stuttgart Hbf|Heidelberg Hbf|Weinheim(Bergstr)Hbf|Bensheim|Darmstadt Hbf|Frankfurt(Main)Süd|Fulda|Kassel-Wilhelmshöhe|Göttingen|Hildesheim Hbf|Braunschweig Hbf|Magdeburg Hbf|Potsdam Hbf"/>
+		<dp pt="2612180118" pp="1" fb="ICE 790" hi="1" ppth="Berlin Hbf|Berlin Ostbahnhof"/>
+	</s>
+	<s id="-2451771813568964797-2612171944-10">
+		<tl f="F" t="p" o="80" c="ICE" n="957"/>
+		<ar pt="2612180120" pp="2" fb="ICE 957" ppth="Köln Hbf|Wuppertal Hbf|Hagen Hbf|Hamm(Westf)Hbf|Bielefeld Hbf|Hannover Hbf|Braunschweig Hbf|Magdeburg Hbf|Potsdam Hbf"/>
+		<dp pt="2612180122" pp="2" fb="ICE 957" hi="1" ppth="Berlin Hbf|Berlin Ostbahnhof"/>
+		<tra t="v" id="-7614791339762289801" ref-from="3778695356863398992-2612171950" s="a" o="p"/>
+	</s>
+	<s id="3778695356863398992-2612171950-13">
+		<tl f="F" t="p" o="80" c="ICE" n="947"/>
+		<ar pt="2612180120" pp="2" fb="ICE 947" wings="-2451771813568964797-2612171944" ppth="Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf|Essen Hbf|Bochum Hbf|Dortmund Hbf|Hamm(Westf)Hbf|Bielefeld Hbf|Hannover Hbf|Braunschweig Hbf|Magdeburg Hbf|Potsdam Hbf"/>
+		<dp pt="2612180122" pp="2" fb="ICE 947" hi="1" wings="-2451771813568964797-2612171944" ppth="Berlin Hbf|Berlin Ostbahnhof"/>
+		<tra t="v" id="-7614791339762289801" ref-to="-2451771813568964797-2612171944" s="a" o="p"/>
+	</s>
+</timetable>

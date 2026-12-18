@@ -1,0 +1,30 @@
+<?xml version="1.0" ?>
+<timetable station="Mannheim Hbf">
+	<s id="8016523767626847908-2612171936-9">
+		<tl t="p" o="81" c="NJ" n="468"/>
+		<ar pt="2612180311" pp="5" fb="NJ 468" hi="1" ppth="Wien Hbf|Wien Meidling|St.Pölten Hbf|Linz/Donau Hbf|Salzburg Hbf|Freilassing|Rosenheim|München Ost"/>
+		<dp pt="2612180321" pp="5" fb="NJ 468" hi="1" ppth="Mainz Hbf|Koblenz Hbf|Bonn Hbf|Köln Hbf|Aachen Hbf|Verviers Central|Liège-Guillemins|Bruxelles-Nord|Bruxelles Midi"/>
+	</s>
+	<s id="-5851721557238592488-2612172101-14">
+		<tl t="p" o="84" c="NJ" n="403"/>
+		<ar pt="2612180335" pp="5" fb="NJ 403" wings="5256880171624586244-2612172101" ppth="Amsterdam Centraal|Utrecht Centraal|Arnhem Centraal|Emmerich|Oberhausen Hbf|Duisburg Hbf|Düsseldorf Hbf|Köln Hbf|Bonn Hbf|Koblenz Hbf|Mainz Hbf|Frankfurt(M) Flughafen Fernbf|Frankfurt(Main)Hbf"/>
+		<dp pt="2612180337" pp="5" fb="NJ 403" wings="5256880171624586244-2612172101" ppth="Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="-3649600396340681320" ref-to="5256880171624586244-2612172101" s="a" o="p"/>
+	</s>
+	<s id="5256880171624586244-2612172101-14">
+		<tl f="F" t="p" o="84" c="IC" n="60403"/>
+		<ar pt="2612180335" pp="5" fb="IC 60403" ppth="Amsterdam Centraal|Utrecht Centraal|Arnhem Centraal|Emmerich|Oberhausen Hbf|Duisburg Hbf|Düsseldorf Hbf|Köln Hbf|Bonn Hbf|Koblenz Hbf|Mainz Hbf|Frankfurt(M) Flughafen Fernbf|Frankfurt(Main)Hbf"/>
+		<dp pt="2612180337" pp="5" fb="IC 60403" ppth="Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="-3649600396340681320" ref-from="-5851721557238592488-2612172101" s="a" o="p"/>
+	</s>
+	<s id="-7363861252398759561-2612172118-11">
+		<tl f="F" t="p" o="80" c="ICE" n="699"/>
+		<ar pt="2612180332" pp="4" fb="ICE 699" ppth="Berlin Gesundbrunnen|Berlin Hbf|Berlin Südkreuz|Lutherstadt Wittenberg Hbf|Bitterfeld|Leipzig Hbf|Erfurt Hbf|Eisenach Hbf|Frankfurt(Main)Hbf|Frankfurt(M) Flughafen Fernbf"/>
+		<dp pt="2612180335" pp="4" fb="ICE 699" ppth="Heidelberg Hbf|Stuttgart Hbf|Ulm Hbf|Günzburg|Augsburg Hbf|München-Pasing|München Hbf"/>
+	</s>
+	<s id="2686007473625185344-2612180017-8">
+		<tl f="F" t="p" o="80" c="ICE" n="618"/>
+		<ar pt="2612180355" pp="2" fb="ICE 618" ppth="München Hbf|München-Pasing|Augsburg Hbf|Günzburg|Ulm Hbf|Stuttgart Hbf|Heidelberg Hbf"/>
+		<dp pt="2612180401" pp="2" fb="ICE 618" ppth="Frankfurt(Main)Hbf|Frankfurt(M) Flughafen Fernbf|Siegburg/Bonn|Köln Hbf|Düsseldorf Hbf|Duisburg Hbf|Essen Hbf|Bochum Hbf|Dortmund Hbf|Münster(Westf)Hbf|Osnabrück Hbf|Bremen Hbf|Hamburg-Harburg|Hamburg Hbf|Hamburg Dammtor|Hamburg-Altona"/>
+	</s>
+</timetable>

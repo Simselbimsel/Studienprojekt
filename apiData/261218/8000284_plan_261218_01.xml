@@ -1,0 +1,70 @@
+<?xml version="1.0" ?>
+<timetable station="Nürnberg Hbf">
+	<s id="-7547304040443208216-2612171810-9">
+		<tl t="p" o="81" c="NJ" n="490"/>
+		<ar pt="2612180057" pp="5" fb="NJ 490" ppth="Wien Hbf|Wien Meidling|St.Pölten Hbf|Linz/Donau Hbf|Wels Hbf|Salzburg Hbf|Freilassing|München Ost"/>
+		<dp pt="2612180142" pp="4" fb="NJ 490" wings="-8677182982400525824-2612172101" ppth="Würzburg Hbf|Kassel-Wilhelmshöhe|Göttingen|Hannover Hbf|Hamburg-Harburg|Hamburg Hbf|Hamburg Dammtor|Hamburg-Altona"/>
+		<tra t="v" id="-95477379003582115" ref-from="-6813803786124510421-2612171810" s="a" o="p" jt="s"/>
+		<tra t="v" id="6452420726282575381" ref-to="-8677182982400525824-2612172101" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-6813803786124510421-2612171810-9">
+		<tl t="p" o="81" c="NJ" n="40490"/>
+		<ar pt="2612180057" pp="5" fb="NJ 40490" wings="-7547304040443208216-2612171810" ppth="Wien Hbf|Wien Meidling|St.Pölten Hbf|Linz/Donau Hbf|Wels Hbf|Salzburg Hbf|Freilassing|München Ost"/>
+		<dp pt="2612180138" pp="5" fb="NJ 40490" wings="3272146161175325165-2612172101" ppth="Würzburg Hbf|Frankfurt(Main)Süd|Frankfurt(M) Flughafen Fernbf|Mainz Hbf|Koblenz Hbf|Bonn Hbf|Köln Hbf|Düsseldorf Hbf|Duisburg Hbf|Oberhausen Hbf|Arnhem Centraal|Utrecht Centraal|Amsterdam Centraal"/>
+		<tra t="v" id="-7184180029507950410" ref-to="3272146161175325165-2612172101" s="a" o="p" jt="j"/>
+		<tra t="v" id="-95477379003582115" ref-to="-7547304040443208216-2612171810" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-8677182982400525824-2612172101-8">
+		<tl t="p" o="81" c="NJ" n="40420"/>
+		<ar pt="2612180042" pp="4" fb="NJ 40420" wings="3272146161175325165-2612172101" ppth="Innsbruck Hbf|Jenbach|Wörgl Hbf|Kufstein|Rosenheim|München Hbf|Ingolstadt Hbf"/>
+		<dp pt="2612180142" pp="4" fb="NJ 40420" ppth="Würzburg Hbf|Kassel-Wilhelmshöhe|Göttingen|Hannover Hbf|Hamburg-Harburg|Hamburg Hbf|Hamburg Dammtor|Hamburg-Altona"/>
+		<tra t="v" id="-768906992386856297" ref-to="3272146161175325165-2612172101" s="a" o="p" jt="s"/>
+		<tra t="v" id="6452420726282575381" ref-from="-7547304040443208216-2612171810" s="a" o="p" jt="j"/>
+	</s>
+	<s id="3272146161175325165-2612172101-8">
+		<tl t="p" o="81" c="NJ" n="420"/>
+		<ar pt="2612180042" pp="4" fb="NJ 420" ppth="Innsbruck Hbf|Jenbach|Wörgl Hbf|Kufstein|Rosenheim|München Hbf|Ingolstadt Hbf"/>
+		<dp pt="2612180138" pp="5" fb="NJ 420" ppth="Würzburg Hbf|Frankfurt(Main)Süd|Frankfurt(M) Flughafen Fernbf|Mainz Hbf|Koblenz Hbf|Bonn Hbf|Köln Hbf|Düsseldorf Hbf|Duisburg Hbf|Oberhausen Hbf|Arnhem Centraal|Utrecht Centraal|Amsterdam Centraal"/>
+		<tra t="v" id="-7184180029507950410" ref-from="-6813803786124510421-2612171810" s="a" o="p" jt="j"/>
+		<tra t="v" id="-768906992386856297" ref-from="-8677182982400525824-2612172101" s="a" o="p" jt="s"/>
+	</s>
+	<s id="6316654833825615194-2612172359-3">
+		<tl f="F" t="p" o="80" c="ICE" n="906"/>
+		<ar pt="2612180103" pp="6" fb="ICE 906" ppth="München Hbf|Ingolstadt Hbf"/>
+		<dp pt="2612180124" pp="6" fb="ICE 906" ppth="Erlangen|Bamberg|Lichtenfels|Saalfeld(Saale)|Jena-Göschwitz|Jena Paradies|Naumburg(Saale)Hbf|Leipzig Hbf|Bitterfeld|Lutherstadt Wittenberg Hbf|Berlin Südkreuz|Berlin Hbf|Berlin Gesundbrunnen"/>
+	</s>
+	<s id="5533849064061247591-2612180012-8">
+		<tl f="N" t="p" o="800759" c="RE" n="3590"/>
+		<ar pt="2612180117" pp="19" l="RE40" fb="RE40" ppth="Schwandorf|Amberg|Sulzbach-Rosenberg|Neukirchen(b Sulzb)|Etzelwang|Hartmannshof|Hersbruck(r Pegnitz)"/>
+	</s>
+	<s id="4378426683047269806-2612180013-15">
+		<tl f="N" t="p" o="800720" c="RB" n="58554"/>
+		<ar pt="2612180107" pp="17" l="RB30" fb="RB30" ppth="Neuhaus(Pegnitz)|Velden(b Hersbruck)|Rupprechtstegen|Vorra(Pegnitz)|Hohenstadt(Mittelfr)|Hersbruck(r Pegnitz)|Reichenschwand|Neunkirchen a Sand|Lauf(rechts Pegnitz)|Ludwigshöhe|Rückersdorf(Mfr)|Behringersdorf|Nürnberg-Erlenstegen|Nürnberg Ost"/>
+	</s>
+	<s id="8658734135444710955-2612180033-12">
+		<tl f="S" t="p" o="800721" c="S" n="39222"/>
+		<ar pt="2612180057" pp="1" l="S1" fb="S1" ppth="Lauf(links Pegnitz)|Lauf West|Röthenbach-Seespitze|Röthenbach-Steinberg|Röthenbach(Pegnitz)|Schwaig|Nürnberg-Laufamholz|Nürnberg-Rehhof|Nürnberg-Mögeldorf|Nürnberg Ostring|Nürnberg-Dürrenhof"/>
+		<dp pt="2612180101" pp="1" l="S1" fb="S1" ppth="Nürnberg-Steinbühl|Nürnberg Rothenburger Str.|Fürth(Bay)Hbf|Fürth-Klinikum|Vach|Eltersdorf|Erlangen-Bruck|Erlangen Paul-Gossen-Straße|Erlangen|Bubenreuth|Baiersdorf|Kersbach|Forchheim(Oberfr)|Forchheim Nord|Eggolsheim|Buttenheim|Hirschaid|Strullendorf|Bamberg"/>
+	</s>
+	<s id="-1301879245208535606-2612180035-10">
+		<tl f="S" t="p" o="800721" c="S" n="39225"/>
+		<ar pt="2612180101" pp="3" l="S1" fb="S1" ppth="Erlangen|Erlangen Paul-Gossen-Straße|Erlangen-Bruck|Eltersdorf|Vach|Fürth-Klinikum|Fürth(Bay)Hbf|Nürnberg Rothenburger Str.|Nürnberg-Steinbühl"/>
+		<dp pt="2612180113" pp="3" l="S1" fb="S1" ppth="Nürnberg-Dürrenhof|Nürnberg Ostring|Nürnberg-Mögeldorf|Nürnberg-Rehhof|Nürnberg-Laufamholz|Schwaig|Röthenbach(Pegnitz)|Röthenbach-Steinberg|Röthenbach-Seespitze|Lauf West|Lauf(links Pegnitz)|Ottensoos|Henfenfeld|Hersbruck(l Pegnitz)|Happurg|Pommelsbrunn|Hartmannshof"/>
+	</s>
+	<s id="5350149810253390753-2612180037-15">
+		<tl f="S" t="p" o="800721" c="S" n="39392"/>
+		<ar pt="2612180116" pp="2" l="S3" fb="S3" ppth="Neumarkt(Oberpf)|Pölling|Postbauer-Heng|Oberferrieden|Burgthann|Mimberg|Ochenbruck|Feucht Ost|Feucht|Fischbach(Nürnberg)|Nürnberg Frankenstadion|Nürnberg-Dutzendteich|Nürnberg-Gleißhammer|Nürnberg-Dürrenhof"/>
+	</s>
+	<s id="-705365186539468406-2612180103-1">
+		<tl f="N" t="p" o="800720" c="RB" n="58567"/>
+		<dp pt="2612180103" pp="20" l="RB30" fb="RB30" ppth="Nürnberg Ost|Nürnberg-Erlenstegen|Behringersdorf|Rückersdorf(Mfr)|Ludwigshöhe|Lauf(rechts Pegnitz)|Neunkirchen a Sand|Reichenschwand|Hersbruck(r Pegnitz)"/>
+	</s>
+	<s id="4271244772063134211-2612180106-1">
+		<tl f="S" t="p" o="800721" c="S" n="39494"/>
+		<dp pt="2612180106" pp="22" l="S4" fb="S4" ppth="Nürnberg-Schweinau|Nürnberg-Stein|Unterasbach|Oberasbach|Anwanden|Roßtal|Roßtal Wegbrücke|Raitersaich|Heilsbronn|Petersaurach Nord|Wicklesgreuth|Sachsen(b Ansbach)|Ansbach"/>
+	</s>
+	<s id="-3877125257487207607-2612180111-1">
+		<tl f="S" t="p" o="800721" c="S" n="39686"/>
+		<dp pt="2612180111" pp="1" l="S2" fb="S2" ppth="Nürnberg-Steinbühl|Nürnberg-Sandreuth|Nürnberg-Eibach|Nürnberg-Reichelsdorf|Reichelsdorfer Keller|Katzwang|Schwabach-Limbach|Schwabach|Rednitzhembach|Büchenbach|Roth"/>
+	</s>
+</timetable>

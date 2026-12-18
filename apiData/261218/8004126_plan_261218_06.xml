@@ -1,0 +1,31 @@
+<?xml version="1.0" ?>
+<timetable station="Münchberg">
+	<s id="5279203304047722651-2612180603-1">
+		<tl f="D" t="p" o="A9" c="ag" n="84484"/>
+		<dp pt="2612180603" pp="1" l="RB98" fb="RB98" ppth="Unfriedsdorf|Hildbrandsgrün|Wüstenselbitz|Helmbrechts"/>
+	</s>
+	<s id="3584672018488164932-2612180610-6">
+		<tl f="D" t="p" o="A9" c="ag" n="84492"/>
+		<ar pt="2612180638" pp="2" l="RB98" fb="RB98" ppth="Hof Hbf|Oberkotzau|Schwarzenbach(Saale)|Förbau|Seulbitz"/>
+	</s>
+	<s id="-9075294670504619912-2612180614-1">
+		<tl f="D" t="p" o="A9" c="ag" n="84486"/>
+		<dp pt="2612180614" pp="2" l="RB24" fb="RB24" ppth="Stammbach|Marktschorgast|Neuenmarkt-Wirsberg|Ludwigschorgast|Untersteinach(b Stadtsteinach)|Kulmbach|Mainleus|Mainroth|Burgkunstadt|Hochstadt-Marktzeuln|Lichtenfels"/>
+	</s>
+	<s id="2514645872861108074-2612180624-5">
+		<tl f="D" t="p" o="A9" c="ag" n="84487"/>
+		<ar pt="2612180639" pp="1" l="RB98" fb="RB98" ppth="Helmbrechts|Wüstenselbitz|Hildbrandsgrün|Unfriedsdorf"/>
+	</s>
+	<s id="8703126243214021133-2612180628-3">
+		<tl f="N" t="p" o="800759" c="RE" n="3002"/>
+		<ar pt="2612180646" pp="2" l="RE35" fb="RE35" ppth="Hof Hbf|Oberkotzau"/>
+		<dp pt="2612180647" pp="2" l="RE35" fb="RE35" ppth="Stammbach|Marktschorgast|Neuenmarkt-Wirsberg|Untersteinach(b Stadtsteinach)|Kulmbach|Burgkunstadt|Lichtenfels|Bad Staffelstein|Bamberg"/>
+		<tra t="v" id="-7380885711674849767" ref-from="-502797504838066665-2612180628" s="a" o="p"/>
+	</s>
+	<s id="-502797504838066665-2612180628-3">
+		<tl f="N" t="p" o="800759" c="RE" n="3024"/>
+		<ar pt="2612180646" pp="2" l="RE30" fb="RE30" wings="8703126243214021133-2612180628" ppth="Hof Hbf|Oberkotzau"/>
+		<dp pt="2612180647" pp="2" l="RE30" fb="RE30" wings="8703126243214021133-2612180628" ppth="Stammbach|Marktschorgast|Trebgast|Bayreuth Hbf|Creußen(Oberfr)|Pegnitz|Neuhaus(Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="-7380885711674849767" ref-to="8703126243214021133-2612180628" s="a" o="p"/>
+	</s>
+</timetable>

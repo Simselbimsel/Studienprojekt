@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<timetable station="Düsseldorf Hbf">
+	<s id="-7077376547267783966-2612180216-26">
+		<tl f="S" t="p" o="800354" c="S" n="31846"/>
+		<ar pt="2612180330" pp="12" l="S8" fb="S8" tra="-7633535604911587683-2612180335-1" ppth="Hagen Hbf|Hagen-Wehringhausen|Hagen-Heubing|Hagen-Westerbauer|Gevelsberg-Knapp|Gevelsberg Hbf|Gevelsberg-Kipp|Gevelsberg West|Schwelm|Schwelm West|Wuppertal-Langerfeld|Wuppertal-Oberbarmen|Wuppertal-Barmen|Wuppertal-Unterbarmen|Wuppertal Hbf|Wuppertal-Steinbeck|Wuppertal-Zoologischer Garten|Wuppertal-Sonnborn|Wuppertal-Vohwinkel|Haan-Gruiten|Hochdahl-Millrath|Hochdahl|Erkrath|Düsseldorf-Gerresheim|Düsseldorf-Flingern"/>
+		<tra t="d" id="-6047126752048368174" ref-to="-7633535604911587683-2612180335-1" s="a" o="p"/>
+	</s>
+	<s id="-8214317746230822278-2612180245-7">
+		<tl t="p" o="NXRE" c="NX" n="26848"/>
+		<ar pt="2612180351" pp="16" l="RE1" fb="RE1" ppth="Dortmund Hbf|Bochum Hbf|Essen Hbf|Mülheim(Ruhr)Hbf|Duisburg Hbf|Düsseldorf Flughafen"/>
+		<dp pt="2612180353" pp="16" l="RE1" fb="RE1" ppth="Düsseldorf-Benrath|Leverkusen Mitte|Köln-Mülheim|Köln Messe/Deutz|Köln Hbf"/>
+	</s>
+	<s id="-3079301701839661973-2612180305-3">
+		<tl t="p" o="NX" c="Bus" n="6102"/>
+		<ar pt="2612180353" pp="" l="RE6" fb="Bus RE6" ppth="Duisburg Hbf|Düsseldorf Flughafen"/>
+	</s>
+	<s id="-9089370834468156186-2612180312-1">
+		<tl t="p" o="NXRE" c="NX" n="89746"/>
+		<dp pt="2612180312" pp="4" l="RE6" fb="RE6" ppth="Düsseldorf-Bilk|Neuss Hbf|Dormagen|Köln Hbf|Köln Messe/Deutz|Köln/Bonn Flughafen"/>
+	</s>
+	<s id="-7633535604911587683-2612180335-1">
+		<tl f="S" t="p" o="800354" c="S" n="30800"/>
+		<dp pt="2612180335" pp="12" l="S8" fb="S8" tra="-7077376547267783966-2612180216-26" ppth="Düsseldorf Flughafen Terminal"/>
+		<tra t="d" id="-6047126752048368174" ref-from="-7077376547267783966-2612180216-26" s="a" o="p"/>
+	</s>
+</timetable>

@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<timetable station="Ludwigschorgast">
+	<s id="7320749766922862228-2612180505-7">
+		<tl f="D" t="p" o="A9" c="ag" n="84596"/>
+		<ar pt="2612180530" pp="1" l="RB24" fb="RB24" ppth="Bayreuth Hbf|Bindlach|Ramsenthal|Harsdorf|Trebgast|Neuenmarkt-Wirsberg"/>
+		<dp pt="2612180530" pp="1" l="RB24" fb="RB24" ppth="Untersteinach(b Stadtsteinach)|Kulmbach|Mainleus|Mainroth|Burgkunstadt|Hochstadt-Marktzeuln|Lichtenfels"/>
+	</s>
+	<s id="2499978935609177400-2612180513-3">
+		<tl f="D" t="p" o="A9" c="ag" n="84587"/>
+		<ar pt="2612180520" pp="2" l="RB24" fb="RB24" wings="-2945598116874263224-2612180513" ppth="Kulmbach|Untersteinach(b Stadtsteinach)"/>
+		<dp pt="2612180520" pp="2" l="RB24" fb="RB24" wings="-2945598116874263224-2612180513" ppth="Neuenmarkt-Wirsberg|Trebgast|Harsdorf|Ramsenthal|Bindlach|Bayreuth Hbf"/>
+		<tra t="v" id="4995511605491678433" ref-to="-2945598116874263224-2612180513" s="a" o="p"/>
+	</s>
+	<s id="-2945598116874263224-2612180513-3">
+		<tl f="D" t="p" o="A9" c="ag" n="84485"/>
+		<ar pt="2612180520" pp="2" l="RB99" fb="RB99" ppth="Kulmbach|Untersteinach(b Stadtsteinach)"/>
+		<dp pt="2612180520" pp="2" l="RB99" fb="RB99" ppth="Neuenmarkt-Wirsberg|Marktschorgast|Stammbach|Münchberg|Förbau|Schwarzenbach(Saale)|Oberkotzau|Hof Hbf"/>
+		<tra t="v" id="4995511605491678433" ref-from="2499978935609177400-2612180513" s="a" o="p"/>
+	</s>
+	<s id="1997057931397266023-2612180515-9">
+		<tl f="D" t="p" o="A9" c="ag" n="84589"/>
+		<ar pt="2612180546" pp="2" l="RB24" fb="RB24" ppth="Lichtenfels|Michelau(Oberfr)|Hochstadt-Marktzeuln|Burgkunstadt|Mainroth|Mainleus|Kulmbach|Untersteinach(b Stadtsteinach)"/>
+		<dp pt="2612180546" pp="2" l="RB24" fb="RB24" ppth="Neuenmarkt-Wirsberg|Trebgast|Harsdorf|Ramsenthal|Bindlach|Bayreuth Hbf"/>
+	</s>
+</timetable>
