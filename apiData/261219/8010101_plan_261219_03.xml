@@ -1,0 +1,37 @@
+<?xml version="1.0" ?>
+<timetable station="Erfurt Hbf">
+	<s id="-2013143189240068330-2612181959-9">
+		<tl f="F" t="p" o="85NZ" c="IC" n="60409"/>
+		<ar pt="2612190319" pp="" fb="IC 60409" hi="1" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg|Karlsruhe Hbf|Darmstadt Hbf|Fulda"/>
+		<dp pt="2612190321" pp="" fb="IC 60409" hi="1" ppth="Halle(Saale)Hbf|Lutherstadt Wittenberg Hbf|Berlin Südkreuz|Berlin Hbf"/>
+		<tra t="v" id="-7296849019632457713" ref-from="5981134875112714787-2612181959" s="a" o="p"/>
+	</s>
+	<s id="-32974304396741632-2612181959-9">
+		<tl t="p" o="85NZ" c="NJ" n="409"/>
+		<ar pt="2612190319" pp="" fb="NJ 409" hi="1" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg|Karlsruhe Hbf|Darmstadt Hbf|Fulda"/>
+		<dp pt="2612190321" pp="" fb="NJ 409" hi="1" ppth="Halle(Saale)Hbf|Lutherstadt Wittenberg Hbf|Berlin Südkreuz|Berlin Hbf"/>
+		<tra t="v" id="-4393235111644698537" ref-from="5981134875112714787-2612181959" s="a" o="p"/>
+		<tra t="v" id="3950885405940104829" ref-from="5981134875112714787-2612181959" s="a" o="p"/>
+	</s>
+	<s id="5981134875112714787-2612181959-9">
+		<tl f="F" t="p" o="85" c="EC" n="459"/>
+		<ar pt="2612190319" pp="10" fb="EC 459" hi="1" wings="-2013143189240068330-2612181959|-786457326928828122-2612181959|-32974304396741632-2612181959" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg|Karlsruhe Hbf|Darmstadt Hbf|Fulda"/>
+		<dp pt="2612190321" pp="10" fb="EC 459" hi="1" wings="-2013143189240068330-2612181959|-786457326928828122-2612181959|-32974304396741632-2612181959" ppth="Halle(Saale)Hbf|Leipzig Messe|Riesa|Dresden-Neustadt|Dresden Hbf|Bad Schandau|Decin hl.n.|Usti nad Labem hl.n.|Praha-Holesovice|Praha hl.n."/>
+		<tra t="v" id="-7296849019632457713" ref-to="-2013143189240068330-2612181959" s="a" o="p"/>
+		<tra t="v" id="-4393235111644698537" ref-to="-32974304396741632-2612181959" s="a" o="p"/>
+		<tra t="v" id="-1346812756245830523" ref-to="-786457326928828122-2612181959" s="a" o="p"/>
+		<tra t="v" id="-625549677944283891" ref-to="-786457326928828122-2612181959" s="a" o="p"/>
+		<tra t="v" id="3950885405940104829" ref-to="-32974304396741632-2612181959" s="a" o="p"/>
+	</s>
+	<s id="-786457326928828122-2612181959-9">
+		<tl f="F" t="p" o="85NZ" c="EN" n="40459"/>
+		<ar pt="2612190319" pp="10" fb="EN 40459" hi="1" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg|Karlsruhe Hbf|Darmstadt Hbf|Fulda"/>
+		<dp pt="2612190321" pp="10" fb="EN 40459" hi="1" ppth="Halle(Saale)Hbf|Leipzig Messe|Riesa|Dresden-Neustadt|Dresden Hbf|Bad Schandau|Decin hl.n.|Usti nad Labem hl.n.|Praha-Holesovice|Praha hl.n."/>
+		<tra t="v" id="-1346812756245830523" ref-from="5981134875112714787-2612181959" s="a" o="p"/>
+		<tra t="v" id="-625549677944283891" ref-from="5981134875112714787-2612181959" s="a" o="p"/>
+	</s>
+	<s id="2013570773497176139-2612190307-1">
+		<tl f="D" t="p" o="EB" c="EB" n="80919"/>
+		<dp pt="2612190307" pp="10" l="RB21" fb="RB21" ppth="Vieselbach|Hopfgarten(Weimar)|Weimar|Oberweimar|Mellingen(Thür)|Großschwabhausen|Jena West|Jena-Göschwitz"/>
+	</s>
+</timetable>
