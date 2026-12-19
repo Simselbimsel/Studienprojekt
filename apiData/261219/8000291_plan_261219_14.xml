@@ -1,0 +1,57 @@
+<?xml version="1.0" ?>
+<timetable station="Oldenburg(Oldb)Hbf">
+	<s id="-4024876283071378009-2612191239-10">
+		<tl f="N" t="p" o="800295" c="RE" n="4423"/>
+		<ar pt="2612191424" pp="1" l="RE1" fb="RE1" ppth="Norddeich Mole|Norddeich|Norden|Marienhafe|Emden Hbf|Leer(Ostfriesl)|Augustfehn|Westerstede-Ocholt|Bad Zwischenahn"/>
+		<dp pt="2612191435" pp="1" l="RE1" fb="RE1" ppth="Hude|Delmenhorst|Bremen Hbf|Bremen-Mahndorf|Achim|Verden(Aller)|Dörverden|Eystrup|Nienburg(Weser)"/>
+	</s>
+	<s id="-4025593279192233060-2612191301-12">
+		<tl f="D" t="p" o="N1" c="NWB" n="75319"/>
+		<ar pt="2612191429" pp="8" l="RE18" fb="RE18" ppth="Osnabrück Hbf|Osnabrück Altstadt|Bramsche|Bersenbrück|Quakenbrück|Essen(Oldb)|Cloppenburg|Ahlhorn|Großenkneten|Huntlosen|Sandkrug"/>
+		<dp pt="2612191436" pp="8" l="RE18" fb="RE18" ppth="Rastede|Jaderberg|Varel(Oldb)|Sande|Wilhelmshaven"/>
+	</s>
+	<s id="1414782036546226549-2612191331-10">
+		<tl f="D" t="p" o="N1" c="NWB" n="83366"/>
+		<ar pt="2612191409" pp="7" l="RS3" fb="RS3" ppth="Bremen Hbf|Bremen Neustadt|Heidkrug|Delmenhorst|Hoykenkamp|Schierbrok|Bookholzberg|Hude|Wüsting"/>
+		<dp pt="2612191411" pp="7" l="RS3" fb="RS3" ppth="Rastede|Jaderberg|Varel(Oldb)|Sande|Wilhelmshaven"/>
+	</s>
+	<s id="-5167111809132954833-2612191340-6">
+		<tl f="N" t="p" o="800295" c="RE" n="22928"/>
+		<ar pt="2612191421" pp="4" l="RE1" fb="RE1" ppth="Wilhelmshaven|Sande|Varel(Oldb)|Jaderberg|Rastede"/>
+	</s>
+	<s id="-2063438234814372497-2612191345-3">
+		<tl f="D" t="p" o="N1" c="NWB" n="83333"/>
+		<ar pt="2612191357" pp="3" l="RS30" fb="RS30" ppth="Bad Zwischenahn|Oldenburg-Wechloy"/>
+		<dp pt="2612191405" pp="3" l="RS30" fb="RS30" ppth="Hude|Delmenhorst|Bremen Hbf"/>
+	</s>
+	<s id="-2865689425149155018-2612191353-4">
+		<tl f="N" t="p" o="NZ" c="RE" n="52430"/>
+		<ar pt="2612191423" pp="7" l="IC56" fb="RE IC56" wings="1761633740721121999-2612191353" ppth="Bremen Hbf|Delmenhorst|Hude"/>
+		<dp pt="2612191433" pp="7" l="IC56" fb="RE IC56" wings="1761633740721121999-2612191353" ppth="Bad Zwischenahn|Westerstede-Ocholt|Augustfehn|Leer(Ostfriesl)|Emden Hbf"/>
+		<tra t="v" id="3659517789790740872" ref-to="1761633740721121999-2612191353" s="a" o="p"/>
+	</s>
+	<s id="1761633740721121999-2612191353-4">
+		<tl f="F" t="p" o="80" c="IC" n="2430"/>
+		<ar pt="2612191423" pp="7" fb="IC 2430" ppth="Bremen Hbf|Delmenhorst|Hude"/>
+		<dp pt="2612191433" pp="7" fb="IC 2430" ppth="Bad Zwischenahn|Westerstede-Ocholt|Augustfehn|Leer(Ostfriesl)|Emden Hbf"/>
+		<tra t="v" id="3659517789790740872" ref-from="-2865689425149155018-2612191353" s="a" o="p"/>
+	</s>
+	<s id="1504581385498380232-2612191426-4">
+		<tl f="D" t="p" o="N1" c="NWB" n="83332"/>
+		<ar pt="2612191454" pp="7" l="RS30" fb="RS30" ppth="Bremen Hbf|Delmenhorst|Hude"/>
+		<dp pt="2612191459" pp="7" l="RS30" fb="RS30" ppth="Oldenburg-Wechloy|Bad Zwischenahn"/>
+	</s>
+	<s id="1584981979059161946-2612191429-1">
+		<tl f="D" t="p" o="N1" c="NWB" n="75318"/>
+		<dp pt="2612191429" pp="3" l="RE18" fb="RE18" ppth="Sandkrug|Huntlosen|Großenkneten|Ahlhorn|Cloppenburg|Essen(Oldb)|Quakenbrück|Bersenbrück|Bramsche|Osnabrück Altstadt|Osnabrück Hbf"/>
+	</s>
+	<s id="1975248802804556778-2612191445-3">
+		<tl f="D" t="p" o="N1" c="NWB" n="83335"/>
+		<ar pt="2612191457" pp="3" l="RS30" fb="RS30" ppth="Bad Zwischenahn|Oldenburg-Wechloy"/>
+		<dp pt="2612191505" pp="3" l="RS30" fb="RS30" ppth="Hude|Delmenhorst|Bremen Hbf"/>
+	</s>
+	<s id="6696502240236503127-2612191449-1">
+		<tl f="D" t="p" o="N1" c="NWB" n="83371"/>
+		<dp pt="2612191449" pp="4" l="RS3" fb="RS3" ppth="Wüsting|Hude|Bookholzberg|Schierbrok|Hoykenkamp|Delmenhorst|Heidkrug|Bremen Neustadt|Bremen Hbf"/>
+	</s>
+</timetable>
