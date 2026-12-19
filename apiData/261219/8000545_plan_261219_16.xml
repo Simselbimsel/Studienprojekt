@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<timetable station="Althegnenberg">
+	<s id="-700228498551974745-2612191520-18">
+		<tl t="p" o="GYRB" c="ARV" n="57063"/>
+		<ar pt="2612191629" pp="4" l="RB87" fb="RB87" wings="1084578797986814986-2612191530" ppth="Donauwörth|Bäumenheim|Mertingen Bahnhof|Nordendorf|Westendorf|Meitingen|Herbertshofen|Langweid(Lech)|Gablingen|Gersthofen|Augsburg-Oberhausen|Augsburg Hbf|Augsburg Haunstetterstraße|Augsburg-Hochzoll|Kissing|Mering-St Afra|Mering"/>
+		<dp pt="2612191630" pp="4" l="RB87" fb="RB87" wings="1084578797986814986-2612191530" ppth="Haspelmoor|Mammendorf|München-Pasing|München Hbf"/>
+		<tra t="v" id="-3834000266673876555" ref-to="1084578797986814986-2612191530" s="a" o="p"/>
+	</s>
+	<s id="1084578797986814986-2612191530-14">
+		<tl t="p" o="GYRB" c="ARV" n="57163"/>
+		<ar pt="2612191629" pp="4" l="RB86" fb="RB86" ppth="Dinkelscherben|Kutzenhausen|Gessertshausen|Diedorf(Schwab)|Westheim(Schwab)|Neusäß|Augsburg-Oberhausen|Augsburg Hbf|Augsburg Haunstetterstraße|Augsburg-Hochzoll|Kissing|Mering-St Afra|Mering"/>
+		<dp pt="2612191630" pp="4" l="RB86" fb="RB86" ppth="Haspelmoor|Mammendorf|München-Pasing|München Hbf"/>
+		<tra t="v" id="-3834000266673876555" ref-from="-700228498551974745-2612191520" s="a" o="p"/>
+	</s>
+	<s id="8552452396972314354-2612191555-5">
+		<tl t="p" o="GYRB" c="ARV" n="57052"/>
+		<ar pt="2612191624" pp="3" l="RB86" fb="RB86" ppth="München Hbf|München-Pasing|Mammendorf|Haspelmoor"/>
+		<dp pt="2612191625" pp="3" l="RB86" fb="RB86" ppth="Mering|Mering-St Afra|Kissing|Augsburg-Hochzoll|Augsburg Haunstetterstraße|Augsburg Hbf|Augsburg-Oberhausen|Neusäß|Westheim(Schwab)|Diedorf(Schwab)|Gessertshausen|Kutzenhausen|Dinkelscherben"/>
+		<tra t="v" id="-3435362550729304939" ref-from="-6246508065362350961-2612191555" s="a" o="p"/>
+	</s>
+	<s id="-6246508065362350961-2612191555-5">
+		<tl t="p" o="GYRB" c="ARV" n="57152"/>
+		<ar pt="2612191624" pp="3" l="RB87" fb="RB87" wings="8552452396972314354-2612191555" ppth="München Hbf|München-Pasing|Mammendorf|Haspelmoor"/>
+		<dp pt="2612191625" pp="3" l="RB87" fb="RB87" wings="8552452396972314354-2612191555" ppth="Mering|Mering-St Afra|Kissing|Augsburg-Hochzoll|Augsburg Haunstetterstraße|Augsburg Hbf|Augsburg-Oberhausen|Gersthofen|Gablingen|Langweid(Lech)|Herbertshofen|Meitingen|Westendorf|Nordendorf|Mertingen Bahnhof|Bäumenheim|Donauwörth"/>
+		<tra t="v" id="-3435362550729304939" ref-to="8552452396972314354-2612191555" s="a" o="p"/>
+	</s>
+</timetable>
