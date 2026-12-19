@@ -1,0 +1,39 @@
+<?xml version="1.0" ?>
+<timetable station="Oldenburg(Oldb)Hbf">
+	<s id="1221649411598224077-2612192131-10">
+		<tl f="D" t="p" o="N1" c="NWB" n="83382"/>
+		<ar pt="2612192209" pp="7" l="RS3" fb="RS3" ppth="Bremen Hbf|Bremen Neustadt|Heidkrug|Delmenhorst|Hoykenkamp|Schierbrok|Bookholzberg|Hude|Wüsting"/>
+	</s>
+	<s id="-4203295484807697234-2612192140-6">
+		<tl f="N" t="p" o="800295" c="RE" n="22936"/>
+		<ar pt="2612192221" pp="4" l="RE1" fb="RE1" ppth="Wilhelmshaven|Sande|Varel(Oldb)|Jaderberg|Rastede"/>
+	</s>
+	<s id="-284686805979059546-2612192145-3">
+		<tl f="D" t="p" o="N1" c="NWB" n="83385"/>
+		<ar pt="2612192157" pp="3" l="RS3" fb="RS3" ppth="Bad Zwischenahn|Oldenburg-Wechloy"/>
+		<dp pt="2612192205" pp="3" l="RS3" fb="RS3" ppth="Wüsting|Hude|Bookholzberg|Schierbrok|Hoykenkamp|Delmenhorst|Heidkrug|Bremen Neustadt|Bremen Hbf"/>
+	</s>
+	<s id="-2736870804300410308-2612192153-4">
+		<tl f="F" t="p" o="80" c="IC" n="2032"/>
+		<ar pt="2612192223" pp="8" fb="IC 2032" wings="8551164134503836777-2612192153" ppth="Bremen Hbf|Delmenhorst|Hude"/>
+		<tra t="v" id="2389315706003975038" ref-to="8551164134503836777-2612192153" s="a" o="p" jt="s"/>
+	</s>
+	<s id="8551164134503836777-2612192153-4">
+		<tl f="N" t="p" o="NZ" c="RE" n="52032"/>
+		<ar pt="2612192223" pp="8" l="IC56" fb="RE IC56" ppth="Bremen Hbf|Delmenhorst|Hude"/>
+		<tra t="v" id="2389315706003975038" ref-from="-2736870804300410308-2612192153" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-3970959984872744390-2612192236-1">
+		<tl f="D" t="p" o="N1" c="NWB" n="27755"/>
+		<dp pt="2612192236" pp="7" l="RE18" fb="RE18" ppth="Rastede|Jaderberg|Varel(Oldb)|Sande|Wilhelmshaven"/>
+	</s>
+	<s id="8133677848871379809-2612192245-3">
+		<tl f="D" t="p" o="N1" c="NWB" n="83387"/>
+		<ar pt="2612192257" pp="3" l="RS3" fb="RS3" ppth="Bad Zwischenahn|Oldenburg-Wechloy"/>
+		<dp pt="2612192305" pp="3" l="RS3" fb="RS3" ppth="Wüsting|Hude|Bookholzberg|Schierbrok|Hoykenkamp|Delmenhorst|Heidkrug|Bremen Neustadt|Bremen Hbf"/>
+	</s>
+	<s id="504084804254920426-2612192258-1">
+		<tl f="D" t="p" o="N1" c="NWB" n="28284"/>
+		<dp pt="2612192258" pp="8" l="RS3" fb="RS3" ppth="Oldenburg-Wechloy|Bad Zwischenahn"/>
+	</s>
+</timetable>
