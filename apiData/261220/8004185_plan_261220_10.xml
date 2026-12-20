@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+<timetable station="Murnau">
+	<s id="6800946211839570293-2612200913-4">
+		<tl f="N" t="p" o="800790" c="RE" n="4695"/>
+		<ar pt="2612201001" pp="3" l="RE61" fb="RE61" ppth="München Hbf Gl.27-36|München-Pasing|Weilheim(Oberbay)"/>
+		<dp pt="2612201002" pp="3" l="RE61" fb="RE61" ppth="Garmisch-Partenkirchen|Klais|Mittenwald"/>
+	</s>
+	<s id="5871190491964474442-2612200836-10">
+		<tl f="N" t="p" o="800790" c="RB" n="5531"/>
+		<ar pt="2612201031" pp="1" l="RB60" fb="RB60" wings="-1888436610413160144-2612200838" pde="Pfronten-Steinach" ppth="Ehrwald Zugspitzbahn|Griesen(Oberbay)|Untergrainau|Garmisch-Partenkirchen Hausberg|Garmisch-Partenkirchen|Farchant|Oberau|Eschenlohe|Ohlstadt"/>
+		<dp pt="2612201032" pp="1" l="RB60" fb="RB60" wings="-1888436610413160144-2612200838" ppth="Uffing a Staffelsee|Huglfing|Weilheim(Oberbay)|Tutzing|München-Pasing|München Hbf Gl.27-36"/>
+		<tra t="v" id="6239781579357667218" ref-to="-1888436610413160144-2612200838" s="a" o="p"/>
+	</s>
+	<s id="-96487719403363661-2612200932-7">
+		<tl f="N" t="p" o="800790" c="RB" n="5415"/>
+		<ar pt="2612201027" pp="3" l="RB6" fb="RB6" wings="-5755604572146794014-2612200932" ppth="München Hbf Gl.27-36|München-Pasing|Tutzing|Weilheim(Oberbay)|Huglfing|Uffing a Staffelsee"/>
+		<dp pt="2612201028" pp="3" l="RB6" fb="RB6" wings="-5755604572146794014-2612200932" pde="Seefeld in Tirol" ppth="Ohlstadt|Eschenlohe|Oberau|Farchant|Garmisch-Partenkirchen|Klais|Mittenwald"/>
+		<tra t="v" id="3411356566671227289" ref-to="-5755604572146794014-2612200932" s="a" o="p"/>
+	</s>
+	<s id="-5755604572146794014-2612200932-7">
+		<tl f="N" t="p" o="800790" c="RB" n="5538"/>
+		<ar pt="2612201027" pp="3" l="RB60" fb="RB60" ppth="München Hbf Gl.27-36|München-Pasing|Tutzing|Weilheim(Oberbay)|Huglfing|Uffing a Staffelsee"/>
+		<dp pt="2612201028" pp="3" l="RB60" fb="RB60" pde="Pfronten-Steinach" ppth="Ohlstadt|Eschenlohe|Oberau|Farchant|Garmisch-Partenkirchen|Garmisch-Partenkirchen Hausberg|Untergrainau|Ehrwald Zugspitzbahn"/>
+		<tra t="v" id="3411356566671227289" ref-from="-96487719403363661-2612200932" s="a" o="p"/>
+	</s>
+	<s id="-1888436610413160144-2612200838-8">
+		<tl f="N" t="p" o="81" c="RB" n="5408"/>
+		<ar pt="2612201031" pp="1" l="RB6" fb="RB6" pde="Innsbruck Hbf" ppth="Mittenwald|Klais|Garmisch-Partenkirchen|Farchant|Oberau|Eschenlohe|Ohlstadt"/>
+		<dp pt="2612201032" pp="1" l="RB6" fb="RB6" ppth="Uffing a Staffelsee|Huglfing|Weilheim(Oberbay)|Tutzing|München-Pasing|München Hbf Gl.27-36"/>
+		<tra t="v" id="6239781579357667218" ref-from="5871190491964474442-2612200836" s="a" o="p"/>
+	</s>
+	<s id="-4864919920202154894-2612200938-10">
+		<tl f="N" t="p" o="800790" c="RB" n="59562"/>
+		<ar pt="2612201019" pp="4" l="RB63" fb="RB63" ppth="Oberammergau|Unterammergau|Altenau(Bay)|Saulgrub|Bad Kohlgrub Kurhaus|Bad Kohlgrub|Grafenaschau|Seeleiten-Berggeist|Murnau Ort"/>
+	</s>
+	<s id="4066036792500673571-2612201042-1">
+		<tl f="N" t="p" o="800790" c="RB" n="59565"/>
+		<dp pt="2612201042" pp="4" l="RB63" fb="RB63" ppth="Murnau Ort|Seeleiten-Berggeist|Grafenaschau|Bad Kohlgrub|Bad Kohlgrub Kurhaus|Saulgrub|Altenau(Bay)|Unterammergau|Oberammergau"/>
+	</s>
+</timetable>
