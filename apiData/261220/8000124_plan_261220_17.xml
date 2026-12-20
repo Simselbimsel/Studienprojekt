@@ -1,0 +1,73 @@
+<?xml version="1.0" ?>
+<timetable station="Gießen">
+	<s id="-5671177276196671500-2612201533-16">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="29364"/>
+		<ar pt="2612201716" pp="11" l="RB45" fb="RB45" ppth="Fulda|Oberbimbach|Großenlüder|Bad Salzschlirf|Angersbach|Lauterbach(Hess)Nord|Alsfeld(Oberhess)|Zell-Romrod|Ehringshausen(Oberhess)|Burg-u. Nieder Gemünden|Mücke(Hess)|Grünberg(Oberhess)|Reiskirchen(Kr Gi)|Großen Buseck|Gießen Licher Str"/>
+	</s>
+	<s id="-7908451041935798366-2612201617-4">
+		<tl f="N" t="p" o="8005MW" c="RE" n="4164"/>
+		<ar pt="2612201701" pp="2" l="RE30" fb="RE30" ppth="Frankfurt(Main)Hbf|Frankfurt(Main)West|Friedberg(Hess)"/>
+		<dp pt="2612201703" pp="2" l="RE30" fb="RE30" ppth="Marburg(Lahn)|Kirchhain(Bz Kassel)|Stadtallendorf|Neustadt(Kr Marburg)|Treysa|Borken(Hess)|Wabern(Bz Kassel)|Kassel-Wilhelmshöhe|Kassel Hbf"/>
+	</s>
+	<s id="-1716941409066824588-2612201623-18">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="29425"/>
+		<ar pt="2612201738" pp="14" l="RB45" fb="RB45" ppth="Limburg(Lahn)|Eschhofen|Kerkerbach|Runkel|Villmar|Arfurt(Lahn)|Aumenau|Fürfurt|Gräveneck|Weilburg|Löhnberg|Stockhausen(Lahn)|Leun/Braunfels|Solms|Albshausen|Wetzlar|Dutenhofen(Wetzlar)"/>
+	</s>
+	<s id="7909079333769130460-2612201623-10">
+		<tl f="N" t="p" o="8005MW" c="RE" n="4167"/>
+		<ar pt="2612201754" pp="3" l="RE30" fb="RE30" ppth="Kassel Hbf|Kassel-Wilhelmshöhe|Wabern(Bz Kassel)|Borken(Hess)|Treysa|Neustadt(Kr Marburg)|Stadtallendorf|Kirchhain(Bz Kassel)|Marburg(Lahn)"/>
+		<dp pt="2612201756" pp="3" l="RE30" fb="RE30" ppth="Friedberg(Hess)|Frankfurt(Main)West|Frankfurt(Main)Hbf"/>
+	</s>
+	<s id="-5502356108974793175-2612201631-13">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="24757"/>
+		<ar pt="2612201715" pp="4" l="RB41" fb="RB41" ppth="Kirchhain(Bz Kassel)|Anzefahr|Bürgeln|Cölbe|Marburg(Lahn)|Marburg Süd|Niederweimar|Niederwalgern|Fronhausen(Lahn)|Friedelhausen|Lollar|Gießen Oswaldsgarten"/>
+		<dp pt="2612201724" pp="4" l="RB41" fb="RB41" ppth="Butzbach|Bad Nauheim|Friedberg(Hess)|Frankfurt(Main)West|Frankfurt(Main)Hbf"/>
+		<tra t="v" id="7318734840511350051" ref-from="5306372721005468402-2612201635" s="a" o="p" jt="j"/>
+	</s>
+	<s id="7141612223323842473-2612201633-11">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="24624"/>
+		<ar pt="2612201726" pp="3" l="RB37" fb="RB37" ppth="Frankfurt(Main)Hbf|Frankfurt(Main)West|Bad Vilbel|Friedberg(Hess)|Bad Nauheim|Ostheim(b Butzbach)|Butzbach|Kirch Göns|Lang Göns|Großen Linden"/>
+	</s>
+	<s id="5306372721005468402-2612201635-13">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="24863"/>
+		<ar pt="2612201719" pp="4" l="RB42" fb="RB42" ppth="Dillenburg|Niederscheld(Dillkr)Süd|Burg(Dillkr) Nord|Herborn(Dillkr)|Sinn|Edingen(Wetzlar)|Katzenfurt|Ehringshausen(Kr Wetzlar)|Werdorf|Aßlar|Wetzlar|Dutenhofen(Wetzlar)"/>
+		<dp pt="2612201724" pp="4" l="RB42" fb="RB42" wings="-5502356108974793175-2612201631" ppth="Butzbach|Bad Nauheim|Friedberg(Hess)|Frankfurt(Main)West|Frankfurt(Main)Hbf"/>
+		<tra t="v" id="7318734840511350051" ref-to="-5502356108974793175-2612201631" s="a" o="p" jt="j"/>
+	</s>
+	<s id="5625943838381171905-2612201648-5">
+		<tl f="D" t="p" o="K4RE" c="HLB" n="15049"/>
+		<ar pt="2612201752" pp="9" l="RE24" fb="RE24" ppth="Limburg(Lahn)|Eschhofen|Weilburg|Wetzlar"/>
+	</s>
+	<s id="-3071718677524291185-2612201649-6">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="24722"/>
+		<ar pt="2612201734" pp="1" l="RB41" fb="RB41" wings="7856882880449772440-2612201649" ppth="Frankfurt(Main)Hbf|Frankfurt(Main)West|Friedberg(Hess)|Bad Nauheim|Butzbach"/>
+		<dp pt="2612201739" pp="1" l="RB41" fb="RB41" ppth="Gießen Oswaldsgarten|Lollar|Friedelhausen|Fronhausen(Lahn)|Niederwalgern|Niederweimar|Marburg Süd|Marburg(Lahn)"/>
+		<tra t="v" id="-6293907432010448613" ref-to="7856882880449772440-2612201649" s="a" o="p" jt="s"/>
+	</s>
+	<s id="7856882880449772440-2612201649-6">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="24822"/>
+		<ar pt="2612201734" pp="1" l="RB42" fb="RB42" ppth="Frankfurt(Main)Hbf|Frankfurt(Main)West|Friedberg(Hess)|Bad Nauheim|Butzbach"/>
+		<dp pt="2612201740" pp="1" l="RB42" fb="RB42" ppth="Dutenhofen(Wetzlar)|Wetzlar|Aßlar|Werdorf|Ehringshausen(Kr Wetzlar)|Katzenfurt|Edingen(Wetzlar)|Sinn|Herborn(Dillkr)|Burg(Dillkr) Nord|Niederscheld(Dillkr)Süd|Dillenburg|Sechshelden|Haiger|Rodenbach(Dillkr)|Dillbrecht|Wilnsdorf-Rudersdorf|Siegen Hbf"/>
+		<tra t="v" id="-6293907432010448613" ref-from="-3071718677524291185-2612201649" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-949307121113219105-2612201708-1">
+		<tl f="D" t="p" o="K4RE" c="HLB" n="15146"/>
+		<dp pt="2612201708" pp="9" l="RE99" fb="RE99" ppth="Wetzlar|Herborn(Dillkr)|Dillenburg|Haiger|Siegen Hbf"/>
+	</s>
+	<s id="-1570284826843732692-2612201713-1">
+		<tl f="N" t="p" o="801526" c="RE" n="4290"/>
+		<dp pt="2612201713" pp="13" l="RE25" fb="RE25" ppth="Wetzlar|Weilburg|Limburg(Lahn)|Diez|Nassau(Lahn)|Bad Ems|Niederlahnstein|Koblenz Hbf"/>
+	</s>
+	<s id="2557336053423942917-2612201724-1">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="29428"/>
+		<dp pt="2612201724" pp="14" l="RB45" fb="RB45" ppth="Dutenhofen(Wetzlar)|Wetzlar|Albshausen|Solms|Leun/Braunfels|Stockhausen(Lahn)|Löhnberg|Weilburg|Gräveneck|Fürfurt|Aumenau|Arfurt(Lahn)|Villmar|Runkel|Kerkerbach|Eschhofen|Limburg(Lahn)"/>
+	</s>
+	<s id="-615957388986033030-2612201732-1">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="24627"/>
+		<dp pt="2612201732" pp="5" l="RB37" fb="RB37" ppth="Großen Linden|Lang Göns|Kirch Göns|Butzbach|Ostheim(b Butzbach)|Bad Nauheim|Friedberg(Hess)|Bad Vilbel|Frankfurt(Main)West|Frankfurt(Main)Hbf"/>
+	</s>
+	<s id="-3508726093576426994-2612201747-1">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="29365"/>
+		<dp pt="2612201747" pp="11" l="RB45" fb="RB45" ppth="Gießen Licher Str|Großen Buseck|Reiskirchen(Kr Gi)|Grünberg(Oberhess)|Mücke(Hess)|Burg-u. Nieder Gemünden|Ehringshausen(Oberhess)|Zell-Romrod|Alsfeld(Oberhess)|Lauterbach(Hess)Nord|Angersbach|Bad Salzschlirf|Großenlüder|Oberbimbach|Fulda"/>
+	</s>
+</timetable>

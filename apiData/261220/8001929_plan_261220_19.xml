@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<timetable station="Etzelwang">
+	<s id="-3612502831869137896-2612201835-8">
+		<tl f="N" t="p" o="800759" c="RE" n="3580"/>
+		<ar pt="2612201946" pp="1" l="RE40" fb="RE40" wings="-3901756409816523251-2612201856" ppth="Regensburg Hbf|Regenstauf|Maxhütte-Haidhof|Schwandorf|Amberg|Sulzbach-Rosenberg|Neukirchen(b Sulzb)"/>
+		<dp pt="2612201947" pp="1" l="RE40" fb="RE40" wings="-3901756409816523251-2612201856" ppth="Hartmannshof|Hersbruck(r Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="6492096708873069208" ref-to="-3901756409816523251-2612201856" s="a" o="p"/>
+	</s>
+	<s id="-7789350235750578344-2612201843-4">
+		<tl f="N" t="p" o="800759" c="RE" n="3479"/>
+		<ar pt="2612201910" pp="2" l="RE41" fb="RE41" wings="7851193203785452127-2612201843" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)|Hartmannshof"/>
+		<dp pt="2612201911" pp="2" l="RE41" fb="RE41" wings="7851193203785452127-2612201843" ppth="Neukirchen(b Sulzb)|Vilseck|Freihung|Weiherhammer|Weiden(Oberpf)|Altenstadt(Waldnaab)|Neustadt(Waldnaab)"/>
+		<tra t="v" id="7495726009391147903" ref-to="7851193203785452127-2612201843" s="a" o="p"/>
+	</s>
+	<s id="7851193203785452127-2612201843-4">
+		<tl f="N" t="p" o="800759" c="RE" n="3579"/>
+		<ar pt="2612201910" pp="2" l="RE40" fb="RE40" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)|Hartmannshof"/>
+		<dp pt="2612201911" pp="2" l="RE40" fb="RE40" ppth="Neukirchen(b Sulzb)|Sulzbach-Rosenberg|Amberg|Schwandorf|Maxhütte-Haidhof|Regenstauf|Regensburg Hbf"/>
+		<tra t="v" id="7495726009391147903" ref-from="-7789350235750578344-2612201843" s="a" o="p"/>
+	</s>
+	<s id="-3901756409816523251-2612201856-8">
+		<tl f="N" t="p" o="800759" c="RE" n="3480"/>
+		<ar pt="2612201946" pp="1" l="RE41" fb="RE41" ppth="Neustadt(Waldnaab)|Altenstadt(Waldnaab)|Weiden(Oberpf)|Weiherhammer|Freihung|Vilseck|Neukirchen(b Sulzb)"/>
+		<dp pt="2612201947" pp="1" l="RE41" fb="RE41" ppth="Hartmannshof|Hersbruck(r Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="6492096708873069208" ref-from="-3612502831869137896-2612201835" s="a" o="p"/>
+	</s>
+</timetable>

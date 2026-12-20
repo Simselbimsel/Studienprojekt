@@ -1,0 +1,30 @@
+<?xml version="1.0" ?>
+<timetable station="Ebenhausen(Unterfr)">
+	<s id="2240262727277908840-2612201701-12">
+		<tl f="D" t="p" o="EB" c="EB" n="80755"/>
+		<ar pt="2612201818" pp="3" l="RB40" fb="RB40" ppth="Meiningen|Untermaßfeld|Grimmenthal|Wölfershausen|Bibra|Rentwertshausen|Mellrichstadt Bf|Bad Neustadt(Saale)|Burglauer|Münnerstadt|Rottershausen"/>
+		<dp pt="2612201825" pp="3" l="RB40" fb="RB40" ppth="Poppenhausen|Schweinfurt Hbf|Schweinfurt Mitte|Schweinfurt Stadt"/>
+	</s>
+	<s id="-4430290121058106168-2612201801-3">
+		<tl f="N" t="p" o="8004NT" c="RE" n="3782"/>
+		<ar pt="2612201838" pp="3" l="RE57" fb="RE57" ppth="Würzburg Hbf|Schweinfurt Hbf"/>
+		<dp pt="2612201843" pp="3" l="RE57" fb="RE57" ppth="Oerlenbach|Bad Kissingen"/>
+		<tra t="v" id="-8939928708504896170" ref-from="-2984975484195949033-2612201801" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-2984975484195949033-2612201801-3">
+		<tl f="N" t="p" o="8004NT" c="RE" n="3762"/>
+		<ar pt="2612201838" pp="3" l="RE7" fb="RE7" wings="-4430290121058106168-2612201801" ppth="Würzburg Hbf|Schweinfurt Hbf"/>
+		<dp pt="2612201840" pp="3" l="RE7" fb="RE7" ppth="Münnerstadt|Bad Neustadt(Saale)|Mellrichstadt Bf|Grimmenthal|Suhl|Zella-Mehlis|Plaue(Thür)|Arnstadt Hbf|Neudietendorf|Erfurt Hbf"/>
+		<tra t="v" id="-8939928708504896170" ref-to="-4430290121058106168-2612201801" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-2871733183982115090-2612201802-6">
+		<tl f="D" t="p" o="EB" c="EB" n="80694"/>
+		<ar pt="2612201824" pp="4" l="RB50" fb="RB50" ppth="Schweinfurt Stadt|Schweinfurt Mitte|Schweinfurt Hbf|Oberwerrn|Poppenhausen"/>
+		<dp pt="2612201825" pp="4" l="RB50" fb="RB50" ppth="Oerlenbach|Bad Kissingen|Euerdorf|Elfershausen-Trimberg|Westheim-Langendorf|Hammelburg Ost|Hammelburg|Diebach|Morlesau|Weickersgrüben|Michelaubrück|Gräfendorf|Wolfsmünster|Kleingemünden|Gemünden(Main)"/>
+	</s>
+	<s id="6589533752770825692-2612201813-3">
+		<tl f="D" t="p" o="EB" c="EB" n="80697"/>
+		<ar pt="2612201822" pp="3" l="RB50" fb="RB50" ppth="Bad Kissingen|Oerlenbach"/>
+		<dp pt="2612201825" pp="3" l="RB50" fb="RB50" ppth="Poppenhausen|Schweinfurt Hbf|Schweinfurt Mitte|Schweinfurt Stadt"/>
+	</s>
+</timetable>

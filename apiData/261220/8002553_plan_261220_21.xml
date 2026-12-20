@@ -1,0 +1,41 @@
+<?xml version="1.0" ?>
+<timetable station="Hamburg-Altona">
+	<s id="6630813453323651225-2612201058-24">
+		<tl f="F" t="p" o="81" c="ICE" n="1284"/>
+		<ar pt="2612202116" pp="5" fb="ICE 1284" ppth="Schwarzach-St.Veit|Zell am See|Maishofen-Saalbach|Saalfelden|Hochfilzen|Fieberbrunn|St. Johann in Tirol|Kitzbühel|Kitzbühel Hahnenkamm|Kirchberg in Tirol|Hopfgarten im Brixental|Wörgl Hbf|Kufstein|Rosenheim|München Ost|München Hbf|Augsburg Hbf|Donauwörth|Ansbach|Würzburg Hbf|Kassel-Wilhelmshöhe|Hannover Hbf|Hamburg Hbf"/>
+	</s>
+	<s id="-8705107722613527627-2612201059-28">
+		<tl f="F" t="p" o="85" c="ICE" n="106"/>
+		<ar pt="2612202134" pp="6" fb="ICE 106" ppth="Interlaken Ost|Interlaken West|Spiez|Thun|Bern|Olten|Liestal|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg|Baden-Baden|Karlsruhe Hbf|Mannheim Hbf|Frankfurt(M) Flughafen Fernbf|Köln Hbf|Düsseldorf Hbf|Duisburg Hbf|Essen Hbf|Bochum Hbf|Dortmund Hbf|Münster(Westf)Hbf|Osnabrück Hbf|Bremen Hbf|Hamburg-Harburg|Hamburg Hbf|Hamburg Dammtor"/>
+	</s>
+	<s id="-1588936129122896413-2612201456-14">
+		<tl f="F" t="p" o="80" c="ICE" n="504"/>
+		<ar pt="2612202140" pp="8" fb="ICE 504" ppth="München Hbf|Nürnberg Hbf|Erlangen|Bamberg|Erfurt Hbf|Leipzig Hbf|Bitterfeld|Lutherstadt Wittenberg Hbf|Berlin Südkreuz|Berlin Hbf|Berlin-Spandau|Hamburg Hbf|Hamburg Dammtor"/>
+	</s>
+	<s id="-717529801066867442-2612201802-14">
+		<tl f="N" t="p" o="8002B5" c="RE" n="11035"/>
+		<ar pt="2612202123" pp="9" l="RE6" fb="RE6" ppth="Westerland(Sylt)|Keitum|Morsum|Klanxbüll|Niebüll|Langenhorn(Schlesw)|Bredstedt|Husum|Friedrichstadt|Lunden|Heide(Holst)|Itzehoe|Elmshorn"/>
+	</s>
+	<s id="-736790402597759507-2612201858-8">
+		<tl f="F" t="p" o="80" c="ICE" n="1902"/>
+		<ar pt="2612202124" pp="5" fb="ICE 1902" ppth="Berlin Südkreuz|Berlin Hbf|Berlin-Spandau|Ludwigslust|Büchen|Hamburg-Bergedorf|Hamburg Hbf"/>
+	</s>
+	<s id="6823747613993486289-2612202131-1">
+		<tl f="N" t="p" o="8002B5" c="RE" n="11034"/>
+		<dp pt="2612202131" pp="8" l="RE6" fb="RE6" ppth="Elmshorn|Itzehoe|Heide(Holst)|Lunden|Friedrichstadt|Husum|Bredstedt|Langenhorn(Schlesw)|Niebüll|Klanxbüll|Morsum|Keitum|Westerland(Sylt)"/>
+	</s>
+	<s id="-2167438544370822717-2612202136-1">
+		<tl f="F" t="p" o="80" c="ICE" n="809"/>
+		<dp pt="2612202136" pp="12" fb="ICE 809" ppth="Hamburg Hbf|Büchen|Ludwigslust|Wittenberge|Berlin-Spandau|Berlin Hbf|Berlin Südkreuz"/>
+	</s>
+	<s id="-1983721842456414002-2612202156-1">
+		<tl f="F" t="p" o="80" c="IC" n="60471"/>
+		<dp pt="2612202156" pp="9" fb="IC 60471" wings="-521217330813819261-2612202156" ppth="Hamburg Dammtor|Hamburg Hbf|Hamburg-Harburg|Hannover Hbf|Göttingen|Kassel-Wilhelmshöhe|Frankfurt(Main)West|Mannheim Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="-1337999112696460116" ref-to="-521217330813819261-2612202156" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-521217330813819261-2612202156-1">
+		<tl t="p" o="81" c="NJ" n="471"/>
+		<dp pt="2612202156" pp="9" fb="NJ 471" ppth="Hamburg Dammtor|Hamburg Hbf|Hamburg-Harburg|Hannover Hbf|Göttingen|Kassel-Wilhelmshöhe|Frankfurt(Main)West|Mannheim Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="-1337999112696460116" ref-from="-1983721842456414002-2612202156" s="a" o="p" jt="j"/>
+	</s>
+</timetable>

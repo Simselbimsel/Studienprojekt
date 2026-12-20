@@ -1,0 +1,45 @@
+<?xml version="1.0" ?>
+<timetable station="Kaufbeuren">
+	<s id="2386737452403175536-2612201443-11">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3297"/>
+		<ar pt="2612201641" pp="2" l="RE7" fb="RE7" ppth="Lindau-Reutin|Lindau-Insel|Hergatz|Heimenkirch|Röthenbach(Allgäu)|Oberstaufen|Immenstadt|Kempten(Allgäu)Hbf|Günzach|Biessenhofen"/>
+		<dp pt="2612201642" pp="2" l="RE7" fb="RE7" ppth="Buchloe|Augsburg Hbf"/>
+	</s>
+	<s id="-1861888190061620882-2612201520-11">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62769"/>
+		<ar pt="2612201615" pp="2" l="RB77" fb="RB77" ppth="Füssen|Weizern-Hopferau|Seeg|Lengenwang|Leuterschach|Marktoberdorf Schule|Marktoberdorf|Marktoberdorf Nord|Ebenhofen|Biessenhofen"/>
+		<dp pt="2612201616" pp="2" l="RB77" fb="RB77" ppth="Buchloe|Schwabmünchen|Bobingen|Inningen|Augsburg Messe|Augsburg Morellstr.|Augsburg Hbf"/>
+	</s>
+	<s id="-364806897170301005-2612201520-9">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3399"/>
+		<ar pt="2612201641" pp="2" l="RE17" fb="RE17" ppth="Oberstdorf|Fischen|Sonthofen|Blaichach(Allgäu)|Immenstadt|Kempten(Allgäu)Hbf|Günzach|Biessenhofen"/>
+		<dp pt="2612201642" pp="2" l="RE17" fb="RE17" ppth="Buchloe|Augsburg Hbf"/>
+	</s>
+	<s id="-2724305338568615002-2612201520-6">
+		<tl f="N" t="p" o="8007D5" c="RE" n="7888"/>
+		<ar pt="2612201620" pp="3" l="RE76" fb="RE76" ppth="München Hbf Gl.27-36|München-Pasing|Geltendorf|Kaufering|Buchloe"/>
+		<dp pt="2612201621" pp="3" l="RE76" fb="RE76" ppth="Biessenhofen|Günzach|Kempten(Allgäu)Hbf|Immenstadt|Blaichach(Allgäu)|Sonthofen|Fischen|Oberstdorf"/>
+		<tra t="v" id="2124696219013276116" ref-from="3039410843321569878-2612201520" s="a" o="p"/>
+	</s>
+	<s id="3039410843321569878-2612201520-6">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3888"/>
+		<ar pt="2612201620" pp="3" l="RE70" fb="RE70" wings="-2724305338568615002-2612201520" ppth="München Hbf Gl.27-36|München-Pasing|Geltendorf|Kaufering|Buchloe"/>
+		<dp pt="2612201621" pp="3" l="RE70" fb="RE70" wings="-2724305338568615002-2612201520" ppth="Biessenhofen|Günzach|Kempten(Allgäu)Hbf|Immenstadt|Oberstaufen|Röthenbach(Allgäu)|Heimenkirch|Hergatz|Lindau-Insel|Lindau-Reutin"/>
+		<tra t="v" id="2124696219013276116" ref-to="-2724305338568615002-2612201520" s="a" o="p"/>
+	</s>
+	<s id="-146036729769649304-2612201537-2">
+		<tl f="N" t="p" o="8007D4" c="RE" n="57425"/>
+		<ar pt="2612201605" pp="2" l="RE79" fb="RE79" ppth="Kempten(Allgäu)Hbf"/>
+		<dp pt="2612201606" pp="2" l="RE79" fb="RE79" ppth="Buchloe"/>
+	</s>
+	<s id="3094018636307367859-2612201545-8">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62748"/>
+		<ar pt="2612201643" pp="3" l="RB77" fb="RB77" ppth="Augsburg Hbf|Augsburg Morellstr.|Augsburg Messe|Inningen|Bobingen|Schwabmünchen|Buchloe"/>
+		<dp pt="2612201645" pp="3" l="RB77" fb="RB77" ppth="Biessenhofen|Ebenhofen|Marktoberdorf Nord|Marktoberdorf|Marktoberdorf Schule|Leuterschach|Lengenwang|Seeg|Weizern-Hopferau|Füssen"/>
+	</s>
+	<s id="-2071957391307115634-2612201608-5">
+		<tl f="N" t="p" o="8007D4" c="RE" n="57422"/>
+		<ar pt="2612201650" pp="3" l="RE79" fb="RE79" ppth="Augsburg Hbf|Bobingen|Schwabmünchen|Buchloe"/>
+		<dp pt="2612201651" pp="3" l="RE79" fb="RE79" ppth="Kempten(Allgäu)Hbf"/>
+	</s>
+</timetable>
