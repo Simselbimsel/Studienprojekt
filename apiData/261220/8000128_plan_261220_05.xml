@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<timetable station="Göttingen">
+	<s id="1003446772902483359-2612192059-13">
+		<tl t="p" o="85" c="NJ" n="470"/>
+		<ar pt="2612200459" pp="4" fb="NJ 470" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg|Baden-Baden|Karlsruhe Hbf|Bruchsal|Heidelberg Hbf|Darmstadt Hbf|Frankfurt(Main)West|Kassel-Wilhelmshöhe"/>
+		<dp pt="2612200501" pp="4" fb="NJ 470" ppth="Hannover Hbf|Hamburg-Harburg|Hamburg Hbf|Hamburg Dammtor|Hamburg-Altona"/>
+		<tra t="v" id="23965807662567160" ref-from="214969237117189702-2612192059" s="a" o="p"/>
+	</s>
+	<s id="214969237117189702-2612192059-13">
+		<tl f="F" t="p" o="85NZ" c="IC" n="60470"/>
+		<ar pt="2612200459" pp="4" fb="IC 60470" wings="1003446772902483359-2612192059" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg|Baden-Baden|Karlsruhe Hbf|Bruchsal|Heidelberg Hbf|Darmstadt Hbf|Frankfurt(Main)West|Kassel-Wilhelmshöhe"/>
+		<dp pt="2612200501" pp="4" fb="IC 60470" wings="1003446772902483359-2612192059" ppth="Hannover Hbf|Hamburg-Harburg|Hamburg Hbf|Hamburg Dammtor|Hamburg-Altona"/>
+		<tra t="v" id="23965807662567160" ref-to="1003446772902483359-2612192059" s="a" o="p"/>
+	</s>
+	<s id="-826101767140680734-2612200459-3">
+		<tl f="F" t="p" o="80" c="ICE" n="791"/>
+		<ar pt="2612200550" pp="10" fb="ICE 791" ppth="Braunschweig Hbf|Hildesheim Hbf"/>
+		<dp pt="2612200552" pp="10" fb="ICE 791" ppth="Kassel-Wilhelmshöhe|Fulda|Frankfurt(Main)Süd|Darmstadt Hbf|Bensheim|Weinheim(Bergstr)Hbf|Heidelberg Hbf|Stuttgart Hbf"/>
+	</s>
+	<s id="-8569664126473958515-2612200508-1">
+		<tl f="N" t="p" o="800248" c="RE" n="82812"/>
+		<dp pt="2612200508" pp="6" l="RE2" fb="RE2" ppth="Nörten-Hardenberg|Northeim(Han)|Einbeck-Salzderhelden|Kreiensen|Freden(Leine)|Alfeld(Leine)|Banteln|Elze(Han)|Nordstemmen|Sarstedt|Hannover Hbf|Langenhagen Mitte|Isernhagen|Großburgwedel|Celle|Eschede|Unterlüß|Suderburg|Uelzen"/>
+	</s>
+</timetable>
