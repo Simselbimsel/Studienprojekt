@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<timetable station="Stammbach">
+	<s id="-2945598116874263224-2612210513-6">
+		<tl f="D" t="p" o="A9" c="ag" n="84485"/>
+		<ar pt="2612210546" pp="1" l="RB99" fb="RB99" ppth="Kulmbach|Untersteinach(b Stadtsteinach)|Ludwigschorgast|Neuenmarkt-Wirsberg|Marktschorgast"/>
+		<dp pt="2612210546" pp="1" l="RB99" fb="RB99" ppth="Münchberg|Förbau|Schwarzenbach(Saale)|Oberkotzau|Hof Hbf"/>
+	</s>
+	<s id="3817219827812833484-2612210522-5">
+		<tl f="N" t="p" o="800759" c="RE" n="3000"/>
+		<ar pt="2612210549" pp="3" l="RE35" fb="RE35" ppth="Hof Hbf|Oberkotzau|Schwarzenbach(Saale)|Münchberg"/>
+		<dp pt="2612210550" pp="3" l="RE35" fb="RE35" ppth="Marktschorgast|Neuenmarkt-Wirsberg|Untersteinach(b Stadtsteinach)|Kulmbach|Mainleus|Burgkunstadt|Lichtenfels|Bad Staffelstein|Ebensfeld|Zapfendorf|Ebing|Bamberg"/>
+		<tra t="v" id="8445957579540084967" ref-from="1740105012741538559-2612210522" s="a" o="p"/>
+	</s>
+	<s id="1740105012741538559-2612210522-5">
+		<tl f="N" t="p" o="800759" c="RE" n="3020"/>
+		<ar pt="2612210549" pp="3" l="RE30" fb="RE30" wings="3817219827812833484-2612210522" ppth="Hof Hbf|Oberkotzau|Schwarzenbach(Saale)|Münchberg"/>
+		<dp pt="2612210550" pp="3" l="RE30" fb="RE30" wings="3817219827812833484-2612210522" ppth="Marktschorgast|Trebgast|Bindlach|Bayreuth Hbf|Creußen(Oberfr)|Pegnitz|Neuhaus(Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="8445957579540084967" ref-to="3817219827812833484-2612210522" s="a" o="p"/>
+	</s>
+</timetable>

@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<timetable station="Erfurt Hbf">
+	<s id="6920528767594072536-2612201831-11">
+		<tl f="F" t="p" o="54" c="EN" n="40458"/>
+		<ar pt="2612210101" pp="" fb="EN 40458" hi="1" wings="-8572647521164952896-2612201831" ppth="Praha hl.n.|Praha-Holesovice|Usti nad Labem hl.n.|Decin hl.n.|Bad Schandau|Dresden Hbf|Dresden-Neustadt|Riesa|Leipzig Messe|Halle(Saale)Hbf"/>
+		<dp pt="2612210103" pp="" fb="EN 40458" hi="1" wings="-8572647521164952896-2612201831" ppth="Fulda|Darmstadt Hbf|Heidelberg Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="-4181514141802047793" ref-to="-8572647521164952896-2612201831" s="a" o="p"/>
+	</s>
+	<s id="-8572647521164952896-2612201831-11">
+		<tl f="F" t="p" o="54" c="EC" n="458"/>
+		<ar pt="2612210101" pp="9" fb="EC 458" ppth="Praha hl.n.|Praha-Holesovice|Usti nad Labem hl.n.|Decin hl.n.|Bad Schandau|Dresden Hbf|Dresden-Neustadt|Riesa|Leipzig Messe|Halle(Saale)Hbf"/>
+		<dp pt="2612210103" pp="9" fb="EC 458" hi="1" ppth="Fulda|Darmstadt Hbf|Heidelberg Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="-4181514141802047793" ref-from="6920528767594072536-2612201831" s="a" o="p"/>
+	</s>
+	<s id="7506180915462800781-2612202051-6">
+		<tl f="F" t="p" o="80" c="IC" n="60408"/>
+		<ar pt="2612210101" pp="9" fb="IC 60408" wings="5331894847185138451-2612202051" ppth="Berlin Hbf|Berlin Südkreuz|Lutherstadt Wittenberg Hbf|Bitterfeld|Halle(Saale)Hbf"/>
+		<dp pt="2612210103" pp="9" fb="IC 60408" wings="5331894847185138451-2612202051" ppth="Fulda|Darmstadt Hbf|Heidelberg Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="4291555261510421493" ref-to="5331894847185138451-2612202051" s="a" o="p"/>
+	</s>
+	<s id="5331894847185138451-2612202051-6">
+		<tl t="p" o="81" c="NJ" n="408"/>
+		<ar pt="2612210101" pp="9" fb="NJ 408" hi="1" ppth="Berlin Hbf|Berlin Südkreuz|Lutherstadt Wittenberg Hbf|Bitterfeld|Halle(Saale)Hbf"/>
+		<dp pt="2612210103" pp="9" fb="NJ 408" hi="1" ppth="Fulda|Darmstadt Hbf|Heidelberg Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="4291555261510421493" ref-from="7506180915462800781-2612202051" s="a" o="p"/>
+	</s>
+</timetable>

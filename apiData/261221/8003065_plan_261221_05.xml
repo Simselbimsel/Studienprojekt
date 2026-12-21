@@ -1,0 +1,59 @@
+<?xml version="1.0" ?>
+<timetable station="Immenstadt">
+	<s id="5801987700011174948-2612210409-6">
+		<tl f="N" t="p" o="8007D4" c="RB" n="57632"/>
+		<ar pt="2612210505" pp="2" l="RB94" fb="RB94" ppth="Lindau-Insel|Hergatz|Heimenkirch|Röthenbach(Allgäu)|Oberstaufen"/>
+		<dp pt="2612210507" pp="2" l="RB94" fb="RB94" ppth="Martinszell(Allgäu)|Kempten(Allgäu)Hbf"/>
+	</s>
+	<s id="-5735491851253009069-2612210435-7">
+		<tl f="N" t="p" o="8007D4" c="RE" n="57640"/>
+		<ar pt="2612210503" pp="3" l="RE75" fb="RE75" ppth="Oberstdorf|Langenwang(Schwab)|Fischen|Altstädten(Allgäu)|Sonthofen|Blaichach(Allgäu)"/>
+		<dp pt="2612210527" pp="3" l="RE75" fb="RE75" ppth="Martinszell(Allgäu)|Kempten(Allgäu)Hbf|Kempten(Allgäu)Ost|Dietmannsried|Bad Grönenbach|Memmingen"/>
+	</s>
+	<s id="-3882710277179286277-2612210440-7">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3281"/>
+		<ar pt="2612210545" pp="3" l="RE7" fb="RE7" ppth="Lindau-Reutin|Lindau-Insel|Hergatz|Heimenkirch|Röthenbach(Allgäu)|Oberstaufen"/>
+		<dp pt="2612210548" pp="3" l="RE7" fb="RE7" ppth="Martinszell(Allgäu)|Kempten(Allgäu)Hbf|Günzach|Biessenhofen|Kaufbeuren|Buchloe|Schwabmünchen|Bobingen|Augsburg Hbf"/>
+	</s>
+	<s id="-4901500888641311815-2612210448-3">
+		<tl f="N" t="p" o="8007D4" c="RB" n="57623"/>
+		<ar pt="2612210505" pp="1" l="RE75" fb="RE75" wings="5696456976156028962-2612210448" tra="3178399493918162062-2612210448-1" ppth="Kempten(Allgäu)Hbf|Martinszell(Allgäu)"/>
+		<tra t="v" id="-5019080390874612421" ref-to="5696456976156028962-2612210448" s="a" o="p" jt="s"/>
+	</s>
+	<s id="3178399493918162062-2612210448-1">
+		<tl f="N" t="p" o="8007D4" c="RE" n="57623"/>
+		<dp pt="2612210520" pp="1" l="RE75" fb="RE75" tra="-4901500888641311815-2612210448-3" ppth="Blaichach(Allgäu)|Sonthofen|Altstädten(Allgäu)|Fischen|Langenwang(Schwab)|Oberstdorf"/>
+	</s>
+	<s id="5696456976156028962-2612210448-3">
+		<tl f="N" t="p" o="8007D4" c="RB" n="57621"/>
+		<ar pt="2612210505" pp="1" l="RB94" fb="RB94" ppth="Kempten(Allgäu)Hbf|Martinszell(Allgäu)"/>
+		<dp pt="2612210508" pp="1" l="RB94" fb="RB94" ppth="Oberstaufen|Röthenbach(Allgäu)|Heimenkirch|Hergatz"/>
+		<tra t="v" id="-5019080390874612421" ref-from="-4901500888641311815-2612210448" s="a" o="p" jt="s"/>
+	</s>
+	<s id="8066445185693541290-2612210512-7">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3381"/>
+		<ar pt="2612210540" pp="3" l="RE17" fb="RE17" ppth="Oberstdorf|Langenwang(Schwab)|Fischen|Altstädten(Allgäu)|Sonthofen|Blaichach(Allgäu)"/>
+		<dp pt="2612210548" pp="3" l="RE17" fb="RE17" ppth="Martinszell(Allgäu)|Kempten(Allgäu)Hbf|Günzach|Biessenhofen|Kaufbeuren|Buchloe|Schwabmünchen|Bobingen|Augsburg Hbf"/>
+	</s>
+	<s id="-4901500888641311815-2612210448-3">
+		<tl f="N" t="p" o="8007D4" c="RB" n="57623"/>
+		<ar pt="2612210505" pp="1" l="RE75" fb="RE75" wings="5696456976156028962-2612210448" tra="3178399493918162062-2612210448-1" ppth="Kempten(Allgäu)Hbf|Martinszell(Allgäu)"/>
+		<tra t="v" id="-5019080390874612421" ref-to="5696456976156028962-2612210448" s="a" o="p" jt="s"/>
+	</s>
+	<s id="3178399493918162062-2612210448-1">
+		<tl f="N" t="p" o="8007D4" c="RE" n="57623"/>
+		<dp pt="2612210520" pp="1" l="RE75" fb="RE75" tra="-4901500888641311815-2612210448-3" ppth="Blaichach(Allgäu)|Sonthofen|Altstädten(Allgäu)|Fischen|Langenwang(Schwab)|Oberstdorf"/>
+	</s>
+	<s id="2864010974812025525-2612210534-2">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57654"/>
+		<ar pt="2612210547" pp="1" l="RE17" fb="RE17" ppth="Kempten(Allgäu)Hbf"/>
+		<dp pt="2612210612" pp="1" l="RE17" fb="RE17" ppth="Blaichach(Allgäu)|Sonthofen|Altstädten(Allgäu)|Fischen|Langenwang(Schwab)|Oberstdorf"/>
+		<tra t="v" id="-1274739394600794118" ref-from="7370107826741808384-2612210534" s="a" o="p" jt="s"/>
+	</s>
+	<s id="7370107826741808384-2612210534-2">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57644"/>
+		<ar pt="2612210547" pp="1" l="RE7" fb="RE7" wings="2864010974812025525-2612210534" ppth="Kempten(Allgäu)Hbf"/>
+		<dp pt="2612210549" pp="1" l="RE7" fb="RE7" ppth="Oberstaufen|Röthenbach(Allgäu)|Heimenkirch|Hergatz|Lindau-Insel|Lindau-Reutin"/>
+		<tra t="v" id="-1274739394600794118" ref-to="2864010974812025525-2612210534" s="a" o="p" jt="s"/>
+	</s>
+</timetable>
