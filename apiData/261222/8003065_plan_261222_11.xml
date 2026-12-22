@@ -1,0 +1,35 @@
+<?xml version="1.0" ?>
+<timetable station="Immenstadt">
+	<s id="394735758768713958-2612220920-10">
+		<tl f="N" t="p" o="8007D5" c="RE" n="7876"/>
+		<ar pt="2612221104" pp="1" l="RE76" fb="RE76" ppth="München Hbf Gl.27-36|München-Pasing|Geltendorf|Kaufering|Buchloe|Kaufbeuren|Biessenhofen|Günzach|Kempten(Allgäu)Hbf"/>
+		<dp pt="2612221112" pp="1" l="RE76" fb="RE76" ppth="Blaichach(Allgäu)|Sonthofen|Altstädten(Allgäu)|Fischen|Langenwang(Schwab)|Oberstdorf"/>
+	</s>
+	<s id="689466246808380640-2612220920-10">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3876"/>
+		<ar pt="2612221104" pp="1" l="RE70" fb="RE70" ppth="München Hbf Gl.27-36|München-Pasing|Geltendorf|Kaufering|Buchloe|Kaufbeuren|Biessenhofen|Günzach|Kempten(Allgäu)Hbf"/>
+		<dp pt="2612221106" pp="1" l="RE70" fb="RE70" ppth="Oberstaufen|Röthenbach(Allgäu)|Heimenkirch|Hergatz|Lindau-Insel|Lindau-Reutin"/>
+	</s>
+	<s id="3456302405545750130-2612221017-7">
+		<tl f="N" t="p" o="8007D4" c="RE" n="3695"/>
+		<ar pt="2612221145" pp="2" l="RE75" fb="RE75" ppth="Ulm Hbf|Illertissen|Memmingen|Dietmannsried|Kempten(Allgäu)Hbf|Martinszell(Allgäu)"/>
+		<dp pt="2612221151" pp="2" l="RE75" fb="RE75" ppth="Blaichach(Allgäu)|Sonthofen|Altstädten(Allgäu)|Fischen|Langenwang(Schwab)|Oberstdorf"/>
+	</s>
+	<s id="2777991751757239930-2612221041-7">
+		<tl f="N" t="p" o="8007D4" c="RE" n="3688"/>
+		<ar pt="2612221110" pp="2" l="RE75" fb="RE75" ppth="Oberstdorf|Langenwang(Schwab)|Fischen|Altstädten(Allgäu)|Sonthofen|Blaichach(Allgäu)"/>
+		<dp pt="2612221116" pp="2" l="RE75" fb="RE75" ppth="Martinszell(Allgäu)|Kempten(Allgäu)Hbf|Kempten(Allgäu)Ost|Dietmannsried|Bad Grönenbach|Memmingen|Illertissen|Ulm Hbf"/>
+	</s>
+	<s id="-6824535405539281740-2612221043-7">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3291"/>
+		<ar pt="2612221155" pp="3" l="RE7" fb="RE7" ppth="Lindau-Reutin|Lindau-Insel|Hergatz|Heimenkirch|Röthenbach(Allgäu)|Oberstaufen"/>
+		<dp pt="2612221158" pp="3" l="RE7" fb="RE7" ppth="Kempten(Allgäu)Hbf|Günzach|Biessenhofen|Kaufbeuren|Buchloe|Augsburg Hbf"/>
+		<tra t="v" id="-1020007573999191542" ref-from="-5650541065160975586-2612221120" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-5650541065160975586-2612221120-5">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3391"/>
+		<ar pt="2612221150" pp="3" l="RE17" fb="RE17" ppth="Oberstdorf|Fischen|Sonthofen|Blaichach(Allgäu)"/>
+		<dp pt="2612221158" pp="3" l="RE17" fb="RE17" wings="-6824535405539281740-2612221043" ppth="Kempten(Allgäu)Hbf|Günzach|Biessenhofen|Kaufbeuren|Buchloe|Augsburg Hbf"/>
+		<tra t="v" id="-1020007573999191542" ref-to="-6824535405539281740-2612221043" s="a" o="p" jt="j"/>
+	</s>
+</timetable>

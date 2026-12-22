@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<timetable station="Günzach">
+	<s id="-4899981940216791453-2612221341-9">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3885"/>
+		<ar pt="2612221523" pp="3" l="RE70" fb="RE70" wings="-3558280718584643643-2612221420" ppth="Lindau-Reutin|Lindau-Insel|Hergatz|Heimenkirch|Röthenbach(Allgäu)|Oberstaufen|Immenstadt|Kempten(Allgäu)Hbf"/>
+		<dp pt="2612221524" pp="3" l="RE70" fb="RE70" wings="-3558280718584643643-2612221420" ppth="Biessenhofen|Kaufbeuren|Buchloe|Kaufering|Geltendorf|München-Pasing|München Hbf Gl.27-36"/>
+		<tra t="v" id="-782976364077816536" ref-to="-3558280718584643643-2612221420" s="a" o="p"/>
+	</s>
+	<s id="-3558280718584643643-2612221420-9">
+		<tl f="N" t="p" o="8007D5" c="RE" n="7885"/>
+		<ar pt="2612221523" pp="3" l="RE76" fb="RE76" ppth="Oberstdorf|Langenwang(Schwab)|Fischen|Altstädten(Allgäu)|Sonthofen|Blaichach(Allgäu)|Immenstadt|Kempten(Allgäu)Hbf"/>
+		<dp pt="2612221524" pp="3" l="RE76" fb="RE76" ppth="Biessenhofen|Kaufbeuren|Buchloe|Kaufering|Geltendorf|München-Pasing|München Hbf Gl.27-36"/>
+		<tra t="v" id="-782976364077816536" ref-from="-4899981940216791453-2612221341" s="a" o="p"/>
+	</s>
+	<s id="-121802777706676192-2612221440-5">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3394"/>
+		<ar pt="2612221537" pp="1" l="RE17" fb="RE17" ppth="Augsburg Hbf|Buchloe|Kaufbeuren|Biessenhofen"/>
+		<dp pt="2612221538" pp="1" l="RE17" fb="RE17" ppth="Kempten(Allgäu)Hbf|Immenstadt|Blaichach(Allgäu)|Sonthofen|Fischen|Oberstdorf"/>
+		<tra t="v" id="1432817898224925081" ref-from="-256173246627519075-2612221440" s="a" o="p"/>
+	</s>
+	<s id="-256173246627519075-2612221440-5">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3294"/>
+		<ar pt="2612221537" pp="1" l="RE7" fb="RE7" wings="-121802777706676192-2612221440" ppth="Augsburg Hbf|Buchloe|Kaufbeuren|Biessenhofen"/>
+		<dp pt="2612221538" pp="1" l="RE7" fb="RE7" wings="-121802777706676192-2612221440" ppth="Kempten(Allgäu)Hbf|Immenstadt|Oberstaufen|Röthenbach(Allgäu)|Heimenkirch|Hergatz|Lindau-Insel|Lindau-Reutin"/>
+		<tra t="v" id="1432817898224925081" ref-to="-121802777706676192-2612221440" s="a" o="p"/>
+	</s>
+</timetable>

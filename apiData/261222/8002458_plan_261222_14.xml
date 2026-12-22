@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<timetable station="Günzach">
+	<s id="-480274609949992266-2612221243-9">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3293"/>
+		<ar pt="2612221423" pp="3" l="RE7" fb="RE7" wings="1730071302655976809-2612221323" ppth="Lindau-Reutin|Lindau-Insel|Hergatz|Heimenkirch|Röthenbach(Allgäu)|Oberstaufen|Immenstadt|Kempten(Allgäu)Hbf"/>
+		<dp pt="2612221424" pp="3" l="RE7" fb="RE7" wings="1730071302655976809-2612221323" ppth="Biessenhofen|Kaufbeuren|Buchloe|Augsburg Hbf"/>
+		<tra t="v" id="-8111590954185192126" ref-to="1730071302655976809-2612221323" s="a" o="p"/>
+	</s>
+	<s id="-6026276707351943498-2612221320-8">
+		<tl f="N" t="p" o="8007D5" c="RE" n="7884"/>
+		<ar pt="2612221437" pp="1" l="RE76" fb="RE76" wings="6118234295354833031-2612221320" ppth="München Hbf Gl.27-36|München-Pasing|Geltendorf|Kaufering|Buchloe|Kaufbeuren|Biessenhofen"/>
+		<dp pt="2612221438" pp="1" l="RE76" fb="RE76" wings="6118234295354833031-2612221320" ppth="Kempten(Allgäu)Hbf|Immenstadt|Blaichach(Allgäu)|Sonthofen|Fischen|Oberstdorf"/>
+		<tra t="v" id="-4649106241580346117" ref-to="6118234295354833031-2612221320" s="a" o="p"/>
+	</s>
+	<s id="6118234295354833031-2612221320-8">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3884"/>
+		<ar pt="2612221437" pp="1" l="RE70" fb="RE70" ppth="München Hbf Gl.27-36|München-Pasing|Geltendorf|Kaufering|Buchloe|Kaufbeuren|Biessenhofen"/>
+		<dp pt="2612221438" pp="1" l="RE70" fb="RE70" ppth="Kempten(Allgäu)Hbf|Immenstadt|Oberstaufen|Röthenbach(Allgäu)|Heimenkirch|Hergatz|Lindau-Insel|Lindau-Reutin"/>
+		<tra t="v" id="-4649106241580346117" ref-from="-6026276707351943498-2612221320" s="a" o="p"/>
+	</s>
+	<s id="1730071302655976809-2612221323-7">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3393"/>
+		<ar pt="2612221423" pp="3" l="RE17" fb="RE17" ppth="Oberstdorf|Fischen|Sonthofen|Blaichach(Allgäu)|Immenstadt|Kempten(Allgäu)Hbf"/>
+		<dp pt="2612221424" pp="3" l="RE17" fb="RE17" ppth="Biessenhofen|Kaufbeuren|Buchloe|Augsburg Hbf"/>
+		<tra t="v" id="-8111590954185192126" ref-from="-480274609949992266-2612221243" s="a" o="p"/>
+	</s>
+</timetable>

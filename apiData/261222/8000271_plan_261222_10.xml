@@ -1,0 +1,66 @@
+<?xml version="1.0" ?>
+<timetable station="Neumünster">
+	<s id="-6419309424315977275-2612220830-19">
+		<tl f="D" t="p" o="O0" c="NBE" n="83805"/>
+		<ar pt="2612221025" pp="6" l="RB63" fb="RB63" ppth="Büsum|Reinsbüttel|Süderdeich|Wesselburen|Jarrenwisch|Tiebensee|Heide(Holst)|Nordhastedt|Albersdorf|Beldorf|Hademarschen|Gokels|Beringstedt|Osterstedt|Hohenwestedt|Aukrug|Wasbek|Neumünster Stadtwald"/>
+	</s>
+	<s id="-4415847325211632291-2612220908-6">
+		<tl f="N" t="p" o="800201" c="RE" n="11210"/>
+		<ar pt="2612221002" pp="3" l="RE70" fb="RE70" ppth="Hamburg Hbf|Hamburg Dammtor|Elmshorn|Wrist|Brokstedt"/>
+		<dp pt="2612221003" pp="3" l="RE70" fb="RE70" ppth="Bordesholm|Kiel Hbf"/>
+	</s>
+	<s id="1029958765483496065-2612220917-8">
+		<tl f="N" t="p" o="800201" c="RE" n="11165"/>
+		<ar pt="2612221024" pp="5" l="RE7" fb="RE7" ppth="Flensburg|Tarp|Jübek|Schleswig|Owschlag|Rendsburg|Nortorf"/>
+		<dp pt="2612221031" pp="5" l="RE7" fb="RE7" ppth="Elmshorn|Hamburg Dammtor|Hamburg Hbf"/>
+		<tra t="v" id="3966375200248773621" ref-from="-4022866577318711827-2612221004" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-2662139063051323817-2612220918-21">
+		<tl f="D" t="p" o="A0" c="AKN" n="82441"/>
+		<ar pt="2612221023" pp="1" l="A2" fb="A2" ppth="Norderstedt Mitte|Moorbekhalle|Friedrichsgabe|Quickborner Straße|Haslohfurth|Meeschensee|Ulzburg Süd|Henstedt-Ulzburg|Kaltenkirchen Süd|Kaltenkirchen(Holst)|Holstentherme|Dodenhof|Nützen|Lentföhrden|Bad Bramstedt Kurhaus|Bad Bramstedt|Wiemersdorf|Großenaspe|Boostedt|Neumünster Süd AKN"/>
+	</s>
+	<s id="-7016564262635208866-2612220937-10">
+		<tl f="D" t="p" o="O0" c="NBE" n="82170"/>
+		<ar pt="2612221026" pp="2" l="RB82" fb="RB82" ppth="Bad Oldesloe|Fresenburg|Wakendorf|Altengörs|Bad Segeberg|Fahrenkrug|Wahlstedt|Rickling|Neumünster Süd AKN"/>
+	</s>
+	<s id="6390486665370493113-2612220942-4">
+		<tl f="N" t="p" o="800201" c="RE" n="11260"/>
+		<ar pt="2612221028" pp="3" l="RE7" fb="RE7" wings="-4192826010866141409-2612220942" ppth="Hamburg Hbf|Hamburg Dammtor|Elmshorn"/>
+		<dp pt="2612221030" pp="3" l="RE7" fb="RE7" ppth="Einfeld|Bordesholm|Flintbek|Kiel Hbf"/>
+		<tra t="v" id="-5651747603339054661" ref-to="-4192826010866141409-2612220942" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-4192826010866141409-2612220942-4">
+		<tl f="N" t="p" o="800201" c="RE" n="11160"/>
+		<ar pt="2612221028" pp="3" l="RE7" fb="RE7" ppth="Hamburg Hbf|Hamburg Dammtor|Elmshorn"/>
+		<dp pt="2612221033" pp="3" l="RE7" fb="RE7" ppth="Nortorf|Rendsburg|Owschlag|Schleswig|Jübek|Tarp|Flensburg"/>
+		<tra t="v" id="-5651747603339054661" ref-from="6390486665370493113-2612220942" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-4022866577318711827-2612221004-5">
+		<tl f="N" t="p" o="800201" c="RE" n="11265"/>
+		<ar pt="2612221027" pp="5" l="RE7" fb="RE7" ppth="Kiel Hbf|Flintbek|Bordesholm|Einfeld"/>
+		<dp pt="2612221031" pp="5" l="RE7" fb="RE7" wings="1029958765483496065-2612220917" ppth="Elmshorn|Hamburg Dammtor|Hamburg Hbf"/>
+		<tra t="v" id="3966375200248773621" ref-to="1029958765483496065-2612220917" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-1062800799355544814-2612221018-2">
+		<tl f="F" t="p" o="80" c="ICE" n="1179"/>
+		<ar pt="2612221034" pp="4" fb="ICE 1179" ppth="Kiel Hbf"/>
+		<dp pt="2612221036" pp="4" fb="ICE 1179" ppth="Hamburg Hbf|Celle|Hannover Hbf|Göttingen|Kassel-Wilhelmshöhe|Frankfurt(Main)Hbf|Mannheim Hbf|Stuttgart Hbf"/>
+	</s>
+	<s id="5722549817942679564-2612221033-1">
+		<tl f="D" t="p" o="A0" c="AKN" n="82442"/>
+		<dp pt="2612221033" pp="1" l="A2" fb="A2" ppth="Neumünster Süd AKN|Boostedt|Großenaspe|Wiemersdorf|Bad Bramstedt|Bad Bramstedt Kurhaus|Lentföhrden|Nützen|Dodenhof|Holstentherme|Kaltenkirchen(Holst)|Kaltenkirchen Süd|Henstedt-Ulzburg|Ulzburg Süd|Meeschensee|Haslohfurth|Quickborner Straße|Friedrichsgabe|Moorbekhalle|Norderstedt Mitte"/>
+	</s>
+	<s id="-1108972736309396333-2612221035-1">
+		<tl f="D" t="p" o="O0" c="NBE" n="83776"/>
+		<dp pt="2612221035" pp="6" l="RB63" fb="RB63" ppth="Neumünster Stadtwald|Wasbek|Aukrug|Hohenwestedt"/>
+	</s>
+	<s id="3185201277162848974-2612221036-1">
+		<tl f="D" t="p" o="O0" c="NBE" n="82175"/>
+		<dp pt="2612221036" pp="2" l="RB82" fb="RB82" ppth="Neumünster Süd AKN|Rickling|Wahlstedt|Fahrenkrug|Bad Segeberg|Altengörs|Wakendorf|Fresenburg|Bad Oldesloe"/>
+	</s>
+	<s id="-537957746364217611-2612221037-3">
+		<tl f="N" t="p" o="800201" c="RE" n="11215"/>
+		<ar pt="2612221054" pp="4" l="RE70" fb="RE70" ppth="Kiel Hbf|Bordesholm"/>
+		<dp pt="2612221056" pp="4" l="RE70" fb="RE70" ppth="Brokstedt|Wrist|Elmshorn|Hamburg Dammtor|Hamburg Hbf"/>
+	</s>
+</timetable>

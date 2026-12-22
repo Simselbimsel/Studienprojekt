@@ -1,0 +1,30 @@
+<?xml version="1.0" ?>
+<timetable station="Burgkunstadt">
+	<s id="-4252287878753465642-2612221205-13">
+		<tl f="N" t="p" o="800759" c="RE" n="3439"/>
+		<ar pt="2612221344" pp="1" l="RE38" fb="RE38" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)|Pegnitz|Creußen(Oberfr)|Bayreuth Hbf|Bindlach|Ramsenthal|Harsdorf|Trebgast|Neuenmarkt-Wirsberg|Untersteinach(b Stadtsteinach)|Kulmbach"/>
+		<dp pt="2612221345" pp="1" l="RE38" fb="RE38" ppth="Lichtenfels|Bamberg"/>
+	</s>
+	<s id="889467300839887871-2612221237-12">
+		<tl f="D" t="p" o="A9" c="ag" n="84614"/>
+		<ar pt="2612221329" pp="1" l="RB24" fb="RB24" ppth="Bayreuth Hbf|Bindlach|Ramsenthal|Harsdorf|Trebgast|Neuenmarkt-Wirsberg|Ludwigschorgast|Untersteinach(b Stadtsteinach)|Kulmbach|Mainleus|Mainroth"/>
+		<dp pt="2612221330" pp="1" l="RB24" fb="RB24" ppth="Hochstadt-Marktzeuln|Lichtenfels"/>
+	</s>
+	<s id="-6299363620418801085-2612221246-4">
+		<tl f="N" t="p" o="800759" c="RE" n="3007"/>
+		<ar pt="2612221317" pp="2" l="RE35" fb="RE35" ppth="Bamberg|Lichtenfels|Hochstadt-Marktzeuln"/>
+		<dp pt="2612221318" pp="2" l="RE35" fb="RE35" ppth="Kulmbach|Neuenmarkt-Wirsberg|Marktschorgast|Stammbach|Münchberg|Schwarzenbach(Saale)|Hof Hbf"/>
+		<tra t="v" id="3263649958214211917" ref-from="-4553508409263647744-2612221308" s="a" o="p"/>
+	</s>
+	<s id="-4232125756279327353-2612221308-8">
+		<tl f="D" t="p" o="A9" c="ag" n="84605"/>
+		<ar pt="2612221346" pp="2" l="RB24" fb="RB24" ppth="Coburg|Creidlitz|Grub am Forst|Ebersdorf(b Coburg)|Schney|Lichtenfels|Hochstadt-Marktzeuln"/>
+		<dp pt="2612221347" pp="2" l="RB24" fb="RB24" ppth="Mainroth|Mainleus|Kulmbach|Untersteinach(b Stadtsteinach)|Ludwigschorgast|Neuenmarkt-Wirsberg|Trebgast|Harsdorf|Ramsenthal|Bindlach|Bayreuth Hbf"/>
+	</s>
+	<s id="-4553508409263647744-2612221308-3">
+		<tl f="N" t="p" o="800759" c="RE" n="3406"/>
+		<ar pt="2612221317" pp="2" l="RE32" fb="RE32" wings="-6299363620418801085-2612221246" ppth="Lichtenfels|Hochstadt-Marktzeuln"/>
+		<dp pt="2612221318" pp="2" l="RE32" fb="RE32" wings="-6299363620418801085-2612221246" ppth="Kulmbach|Neuenmarkt-Wirsberg|Bayreuth Hbf|Pegnitz|Hersbruck(r Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="3263649958214211917" ref-to="-6299363620418801085-2612221246" s="a" o="p"/>
+	</s>
+</timetable>
