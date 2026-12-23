@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<timetable station="Kulmbach">
+	<s id="-2559147222160614988-2612222005-9">
+		<tl f="N" t="p" o="800759" c="RE" n="3447"/>
+		<ar pt="2612222135" pp="3" l="RE38" fb="RE38" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)|Pegnitz|Creußen(Oberfr)|Bayreuth Hbf|Trebgast|Neuenmarkt-Wirsberg|Untersteinach(b Stadtsteinach)"/>
+		<dp pt="2612222136" pp="3" l="RE38" fb="RE38" ppth="Burgkunstadt|Lichtenfels"/>
+	</s>
+	<s id="3441672008704418755-2612222037-9">
+		<tl f="D" t="p" o="A9" c="ag" n="79871"/>
+		<ar pt="2612222109" pp="3" l="RB24" fb="RB24" ppth="Bayreuth Hbf|Bindlach|Ramsenthal|Harsdorf|Trebgast|Neuenmarkt-Wirsberg|Ludwigschorgast|Untersteinach(b Stadtsteinach)"/>
+		<dp pt="2612222110" pp="3" l="RB24" fb="RB24" ppth="Mainleus|Mainroth|Burgkunstadt|Hochstadt-Marktzeuln|Michelau(Oberfr)|Lichtenfels"/>
+	</s>
+	<s id="-5552172421126229727-2612222047-5">
+		<tl f="N" t="p" o="800759" c="RE" n="3015"/>
+		<ar pt="2612222128" pp="2" l="RE35" fb="RE35" wings="6726543921498471097-2612222108" ppth="Bamberg|Lichtenfels|Hochstadt-Marktzeuln|Burgkunstadt"/>
+		<dp pt="2612222129" pp="2" l="RE35" fb="RE35" wings="6726543921498471097-2612222108" ppth="Untersteinach(b Stadtsteinach)|Neuenmarkt-Wirsberg|Marktschorgast|Stammbach|Münchberg|Förbau|Schwarzenbach(Saale)|Oberkotzau|Hof Hbf"/>
+		<tra t="v" id="-6034584966714379914" ref-to="6726543921498471097-2612222108" s="a" o="p"/>
+	</s>
+	<s id="6726543921498471097-2612222108-4">
+		<tl f="N" t="p" o="800759" c="RE" n="3414"/>
+		<ar pt="2612222128" pp="2" l="RE32" fb="RE32" ppth="Lichtenfels|Hochstadt-Marktzeuln|Burgkunstadt"/>
+		<dp pt="2612222129" pp="2" l="RE32" fb="RE32" ppth="Untersteinach(b Stadtsteinach)|Neuenmarkt-Wirsberg|Trebgast|Bindlach|Bayreuth Hbf"/>
+		<tra t="v" id="-6034584966714379914" ref-from="-5552172421126229727-2612222047" s="a" o="p"/>
+	</s>
+</timetable>

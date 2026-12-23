@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<timetable station="Oberkotzau">
+	<s id="3711774217855707302-2612222137-12">
+		<tl f="N" t="p" o="800759" c="RE" n="3037"/>
+		<ar pt="2612222333" pp="4" l="RE30" fb="RE30" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)|Neuhaus(Pegnitz)|Pegnitz|Creußen(Oberfr)|Bayreuth Hbf|Neuenmarkt-Wirsberg|Marktschorgast|Stammbach|Münchberg|Schwarzenbach(Saale)"/>
+		<dp pt="2612222334" pp="4" l="RE30" fb="RE30" ppth="Hof Hbf"/>
+	</s>
+	<s id="-7301189144442702446-2612222230-6">
+		<tl f="D" t="p" o="A9" c="ag" n="20886"/>
+		<ar pt="2612222310" pp="2" l="RB95" fb="RB95" wings="8511488941326220811-2612222234" ppth="As(CZ)|Selb-Plößberg|Schönwald(Oberfr)|Rehau|Wurlitz"/>
+		<dp pt="2612222310" pp="2" l="RB95" fb="RB95" wings="8511488941326220811-2612222234" ppth="Hof Hbf"/>
+		<tra t="v" id="-9500199852274249" ref-to="8511488941326220811-2612222234" s="a" o="p"/>
+	</s>
+	<s id="8511488941326220811-2612222234-8">
+		<tl f="D" t="p" o="A9" c="ag" n="84686"/>
+		<ar pt="2612222310" pp="2" l="RB96" fb="RB96" ppth="Selb Stadt|Selb Nord|Erkersreuth|Selb-Plößberg|Schönwald(Oberfr)|Rehau|Wurlitz"/>
+		<dp pt="2612222310" pp="2" l="RB96" fb="RB96" ppth="Hof Hbf"/>
+		<tra t="v" id="-9500199852274249" ref-from="-7301189144442702446-2612222230" s="a" o="p"/>
+	</s>
+	<s id="5626689954296846819-2612222308-7">
+		<tl f="D" t="p" o="A9" c="ag" n="79679"/>
+		<ar pt="2612222338" pp="3" l="RB97" fb="RB97" ppth="Marktredwitz|Wunsiedel-Holenbrunn|Röslau|Marktleuthen|Kirchenlamitz Ost|Martinlamitz"/>
+		<dp pt="2612222339" pp="3" l="RB97" fb="RB97" ppth="Hof Hbf"/>
+	</s>
+</timetable>

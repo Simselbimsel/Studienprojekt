@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<timetable station="Poppenhausen">
+	<s id="2494658066483092128-2612222211-17">
+		<tl f="D" t="p" o="EB" c="EB" n="80705"/>
+		<ar pt="2612222332" pp="1" l="RB50" fb="RB50" ppth="Gemünden(Main)|Kleingemünden|Wolfsmünster|Gräfendorf|Michelaubrück|Weickersgrüben|Morlesau|Diebach|Hammelburg|Hammelburg Ost|Westheim-Langendorf|Elfershausen-Trimberg|Euerdorf|Bad Kissingen|Oerlenbach|Ebenhausen(Unterfr)"/>
+		<dp pt="2612222332" pp="1" l="RB50" fb="RB50" ppth="Oberwerrn|Schweinfurt Hbf"/>
+		<tra t="v" id="-5382502732766389737" ref-from="-3960112851417613991-2612222239" s="a" o="p"/>
+	</s>
+	<s id="-3960112851417613991-2612222239-11">
+		<tl f="D" t="p" o="EB" c="EB" n="80763"/>
+		<ar pt="2612222332" pp="1" l="RB40" fb="RB40" wings="2494658066483092128-2612222211" ppth="Grimmenthal|Wölfershausen|Bibra|Rentwertshausen|Mellrichstadt Bf|Bad Neustadt(Saale)|Burglauer|Münnerstadt|Rottershausen|Ebenhausen(Unterfr)"/>
+		<dp pt="2612222332" pp="1" l="RB40" fb="RB40" wings="2494658066483092128-2612222211" ppth="Oberwerrn|Schweinfurt Hbf"/>
+		<tra t="v" id="-5382502732766389737" ref-to="2494658066483092128-2612222211" s="a" o="p"/>
+	</s>
+	<s id="-4308194344089473191-2612222351-3">
+		<tl f="D" t="p" o="EB" c="EB" n="80704"/>
+		<ar pt="2612222359" pp="1" l="RB50" fb="RB50" wings="-8914746939770403373-2612222351" ppth="Schweinfurt Hbf|Oberwerrn"/>
+		<dp pt="2612230000" pp="1" l="RB50" fb="RB50" wings="-8914746939770403373-2612222351" ppth="Ebenhausen(Unterfr)|Oerlenbach|Bad Kissingen"/>
+		<tra t="v" id="3115225055722154278" ref-to="-8914746939770403373-2612222351" s="a" o="p"/>
+	</s>
+	<s id="-8914746939770403373-2612222351-3">
+		<tl f="D" t="p" o="EB" c="EB" n="80762"/>
+		<ar pt="2612222359" pp="1" l="RB40" fb="RB40" ppth="Schweinfurt Hbf|Oberwerrn"/>
+		<dp pt="2612230000" pp="1" l="RB40" fb="RB40" ppth="Ebenhausen(Unterfr)|Rottershausen|Münnerstadt|Burglauer|Bad Neustadt(Saale)"/>
+		<tra t="v" id="3115225055722154278" ref-from="-4308194344089473191-2612222351" s="a" o="p"/>
+	</s>
+</timetable>

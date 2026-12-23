@@ -1,0 +1,35 @@
+<?xml version="1.0" ?>
+<timetable station="Oberkotzau">
+	<s id="7953488159518694961-2612222019-14">
+		<tl f="D" t="p" o="A9" c="ag" n="84577"/>
+		<ar pt="2612222136" pp="3" l="RB39" fb="RB39" ppth="Bayreuth Hbf|Stockau|Kirchenlaibach|Haidenaab-Göppmannsbühl|Immenreuth|Neusorg|Waldershof|Marktredwitz|Wunsiedel-Holenbrunn|Röslau|Marktleuthen|Kirchenlamitz Ost|Martinlamitz"/>
+		<dp pt="2612222136" pp="3" l="RB39" fb="RB39" ppth="Hof Hbf"/>
+	</s>
+	<s id="6418453926374330984-2612222030-9">
+		<tl f="D" t="p" o="A9" c="ag" n="84531"/>
+		<ar pt="2612222104" pp="4" l="RB98" fb="RB98" ppth="Helmbrechts|Wüstenselbitz|Hildbrandsgrün|Unfriedsdorf|Münchberg|Seulbitz|Förbau|Schwarzenbach(Saale)"/>
+		<dp pt="2612222104" pp="4" l="RB98" fb="RB98" ppth="Hof Hbf"/>
+	</s>
+	<s id="2801000693024132210-2612222038-8">
+		<tl f="D" t="p" o="A9" c="ag" n="55606"/>
+		<ar pt="2612222110" pp="2" l="RB96" fb="RB96" ppth="Selb Stadt|Selb Nord|Erkersreuth|Selb-Plößberg|Schönwald(Oberfr)|Rehau|Wurlitz"/>
+		<dp pt="2612222110" pp="2" l="RB96" fb="RB96" ppth="Hof Hbf"/>
+	</s>
+	<s id="-7889807399516154407-2612222054-2">
+		<tl f="D" t="p" o="A9" c="ag" n="84582"/>
+		<ar pt="2612222059" pp="5" l="RB39" fb="RB39" ppth="Hof Hbf"/>
+		<dp pt="2612222100" pp="5" l="RB39" fb="RB39" ppth="Martinlamitz|Kirchenlamitz Ost|Marktleuthen|Röslau|Wunsiedel-Holenbrunn|Marktredwitz"/>
+	</s>
+	<s id="-7887122826423373726-2612222144-2">
+		<tl f="D" t="p" o="A9" c="ag" n="20887"/>
+		<ar pt="2612222150" pp="2" l="RB95" fb="RB95" wings="6336070904237921890-2612222144" ppth="Hof Hbf"/>
+		<dp pt="2612222150" pp="2" l="RB95" fb="RB95" wings="6336070904237921890-2612222144" ppth="Wurlitz|Rehau|Schönwald(Oberfr)|Selb-Plößberg|As(CZ)"/>
+		<tra t="v" id="3170390509748020020" ref-to="6336070904237921890-2612222144" s="a" o="p"/>
+	</s>
+	<s id="6336070904237921890-2612222144-2">
+		<tl f="D" t="p" o="A9" c="ag" n="84687"/>
+		<ar pt="2612222150" pp="2" l="RB96" fb="RB96" ppth="Hof Hbf"/>
+		<dp pt="2612222150" pp="2" l="RB96" fb="RB96" ppth="Wurlitz|Rehau|Schönwald(Oberfr)|Selb-Plößberg|Erkersreuth|Selb Nord|Selb Stadt"/>
+		<tra t="v" id="3170390509748020020" ref-from="-7887122826423373726-2612222144" s="a" o="p"/>
+	</s>
+</timetable>

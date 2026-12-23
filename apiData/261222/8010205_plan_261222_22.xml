@@ -1,0 +1,77 @@
+<?xml version="1.0" ?>
+<timetable station="Leipzig Hbf">
+	<s id="3675320541711482357-2612221506-23">
+		<tl f="F" t="p" o="80" c="IC" n="2163"/>
+		<ar pt="2612222208" pp="9" fb="IC 2163" ppth="Karlsruhe Hbf|Pforzheim Hbf|Mühlacker|Vaihingen(Enz)|Stuttgart Hbf|Schwäbisch Gmünd|Aalen Hbf|Ellwangen|Crailsheim|Ansbach|Nürnberg Hbf|Erlangen|Bamberg|Lichtenfels|Kronach|Ludwigsstadt|Saalfeld(Saale)|Rudolstadt(Thür)|Jena-Göschwitz|Jena Paradies|Naumburg(Saale)Hbf|Weißenfels"/>
+	</s>
+	<s id="-5251979787845317603-2612221826-10">
+		<tl f="F" t="p" o="80" c="ICE" n="1657"/>
+		<ar pt="2612222230" pp="15" fb="ICE 1657" ppth="Wiesbaden Hbf|Mainz Hbf|Frankfurt(M) Flughafen Fernbf|Frankfurt(Main)Hbf|Fulda|Bad Hersfeld|Eisenach Hbf|Gotha|Erfurt Hbf"/>
+		<dp pt="2612222240" pp="15" fb="ICE 1657" ppth="Riesa|Dresden-Neustadt|Dresden Hbf"/>
+	</s>
+	<s id="-8089168651820062068-2612221837-28">
+		<tl f="N" t="p" o="800166" c="RE" n="18380"/>
+		<ar pt="2612222201" pp="10" l="RE10" fb="RE10" wings="6137495959787905462-2612221932" ppth="Frankfurt(Oder)|Kraftwerk Finkenheerd|Finkenheerd|Wiesenau|Ziltendorf|Eisenhüttenstadt|Neuzelle|Wellmitz|Coschen|Guben|Kerkwitz|Jänschwalde Ost|Jänschwalde|Peitz Ost|Teichland|Cottbus-Willmersdorf Nord|Cottbus-Merzdorf|Cottbus-Sandow|Cottbus Hbf|Calau(Nl)|Finsterwalde(Niederlausitz)|Doberlug-Kirchhain|Falkenberg(Elster)|Beilrode|Torgau|Eilenburg|Taucha(Leipzig)"/>
+		<tra t="v" id="-8289016068995086593" ref-to="6137495959787905462-2612221932" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-9062453103731034880-2612221856-6">
+		<tl f="F" t="p" o="80" c="ICE" n="500"/>
+		<ar pt="2612222204" pp="11" fb="ICE 500" ppth="München Hbf|Nürnberg Hbf|Erlangen|Bamberg|Erfurt Hbf"/>
+		<dp pt="2612222213" pp="11" fb="ICE 500" ppth="Bitterfeld|Lutherstadt Wittenberg Hbf|Berlin Südkreuz|Berlin Hbf"/>
+	</s>
+	<s id="6137495959787905462-2612221932-15">
+		<tl f="N" t="p" o="800166" c="RE" n="18194"/>
+		<ar pt="2612222201" pp="10" l="RE11" fb="RE11" ppth="Hoyerswerda|Schwarzkollm|Lauta(Nl)|Hosena|Ruhland|Lauchhammer|Plessa|Elsterwerda-Biehla|Bad Liebenwerda|Falkenberg(Elster)|Beilrode|Torgau|Eilenburg|Taucha(Leipzig)"/>
+		<tra t="v" id="-8289016068995086593" ref-from="-8089168651820062068-2612221837" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-7781757982743882615-2612222111-18">
+		<tl f="N" t="p" o="8004A9" c="RE" n="16135"/>
+		<ar pt="2612222245" pp="17" l="RE13" fb="RE13" ppth="Magdeburg Hbf|Magdeburg-Neustadt|Biederitz|Gommern|Zerbst/Anhalt|Rodleben|Roßlau(Elbe)|Dessau Hbf|Dessau Süd|Marke|Raguhn|Jeßnitz(Anh)|Wolfen(Bitterfeld)|Greppin|Bitterfeld|Delitzsch unt Bf|Leipzig Messe"/>
+	</s>
+	<s id="-7363861252398759561-2612222117-6">
+		<tl f="F" t="p" o="80" c="ICE" n="699"/>
+		<ar pt="2612222250" pp="14" fb="ICE 699" ppth="Berlin Gesundbrunnen|Berlin Hbf|Berlin Südkreuz|Lutherstadt Wittenberg Hbf|Bitterfeld"/>
+		<dp pt="2612222258" pp="14" fb="ICE 699" ppth="Erfurt Hbf|Eisenach Hbf|Frankfurt(Main)Hbf|Frankfurt(M) Flughafen Fernbf|Mannheim Hbf|Heidelberg Hbf|Stuttgart Hbf|Ulm Hbf|Günzburg|Augsburg Hbf|München-Pasing|München Hbf"/>
+	</s>
+	<s id="-1037914935858453634-2612222118-17">
+		<tl f="N" t="p" o="800456" c="RE" n="16534"/>
+		<ar pt="2612222250" pp="21" l="RE50" fb="RE50" ppth="Dresden Hbf|Dresden Mitte|Dresden-Neustadt|Coswig(b Dresden)|Weinböhla Hp|Niederau|Priestewitz|Nünchritz|Glaubitz(Riesa)|Riesa|Oschatz|Dahlen(Sachs)|Kühren|Wurzen|Borsdorf(Sachs)|Leipzig-Engelsdorf"/>
+	</s>
+	<s id="3941353015392791873-2612222124-4">
+		<tl f="F" t="p" o="80" c="IC" n="2248"/>
+		<ar pt="2612222232" pp="16" fb="IC 2248" ppth="Dresden Hbf|Dresden-Neustadt|Riesa"/>
+	</s>
+	<s id="-3938238199334236899-2612222131-6">
+		<tl f="D" t="p" o="CXRE" c="MRB" n="74195"/>
+		<ar pt="2612222233" pp="23" l="RE6" fb="RE6" ppth="Chemnitz Hbf|Burgstädt|Narsdorf|Geithain|Bad Lausick"/>
+	</s>
+	<s id="3404346706995758670-2612222133-15">
+		<tl f="N" t="p" o="800413" c="RB" n="16694"/>
+		<ar pt="2612222223" pp="21" l="RB113" fb="RB113" ppth="Geithain|Tautenhain|Hopfgarten(Sachs)|Bad Lausick|Lauterbach-Steinbach|Otterwisch|Belgershain|Oberholz|Großpösna|Leipzig-Liebertwolkwitz|Leipzig-Holzhausen|Leipzig-Mölkau|Leipzig Werkstättenstraße|Leipzig-Paunsdorf"/>
+	</s>
+	<s id="-6485504841626405358-2612222202-14">
+		<tl f="S" t="p" o="800486" c="S" n="37669"/>
+		<ar pt="2612222252" pp="6" l="S6" fb="S6" ppth="Naumburg(Saale)Hbf|Leißling|Weißenfels|Großkorbetha|Bad Dürrenberg|Kötzschau|Großlehna|Markranstädt|Leipzig-Miltitz|Leipzig-Rückmarsdorf|Leipzig-Leutzsch|Leipzig-Möckern|Leipzig Coppiplatz"/>
+	</s>
+	<s id="-826263880321349516-2612222203-13">
+		<tl f="S" t="p" o="800486" c="S" n="37471"/>
+		<ar pt="2612222251" pp="12" l="S4" fb="S4" ppth="Torgau|Mockrehna|Doberschütz|Eilenburg Ost|Eilenburg|Jesewitz(Leipzig)|Pönitz(Leipzig)|Taucha(Leipzig)|Leipzig-Heiterblick|Leipzig-Thekla|Leipzig Mockauer Straße|Leipzig Nord"/>
+		<dp pt="2612222311" pp="12" l="S4" fb="S4" ppth="Leipzig-Sellerhausen|Leipzig-Paunsdorf|Leipzig-Engelsdorf|Borsdorf(Sachs)|Gerichshain|Machern(Sachs)|Altenbach|Bennewitz|Wurzen"/>
+	</s>
+	<s id="8496435950390075566-2612222207-1">
+		<tl f="N" t="p" o="800456" c="RE" n="16537"/>
+		<dp pt="2612222207" pp="21" l="RE50" fb="RE50" ppth="Leipzig-Engelsdorf|Borsdorf(Sachs)|Wurzen|Kühren|Dahlen(Sachs)|Oschatz|Riesa|Glaubitz(Riesa)|Nünchritz|Priestewitz|Niederau|Weinböhla Hp|Coswig(b Dresden)|Dresden-Neustadt|Dresden Mitte|Dresden Hbf"/>
+	</s>
+	<s id="-5529996030210626564-2612222208-1">
+		<tl f="N" t="p" o="800166" c="RE" n="18389"/>
+		<dp pt="2612222208" pp="10" l="RE10" fb="RE10" ppth="Taucha(Leipzig)|Eilenburg|Torgau|Beilrode|Rehfeld(Falkenberg)|Falkenberg(Elster)|Uebigau|Beutersitz|Schönborn(Doberl)|Doberlug-Kirchhain|Finsterwalde(Niederlausitz)|Gollmitz(Niederlausitz)|Calau(Nl)|Kolkwitz Süd|Cottbus Hbf"/>
+	</s>
+	<s id="-6329141232106724750-2612222221-1">
+		<tl f="D" t="p" o="CXRE" c="MRB" n="74194"/>
+		<dp pt="2612222221" pp="23" l="RE6" fb="RE6" ppth="Bad Lausick|Geithain|Narsdorf|Burgstädt|Chemnitz Hbf"/>
+	</s>
+	<s id="2945586422020236378-2612222232-1">
+		<tl f="N" t="p" o="800413" c="RB" n="16697"/>
+		<dp pt="2612222232" pp="22" l="RB113" fb="RB113" ppth="Leipzig-Paunsdorf|Leipzig Werkstättenstraße|Leipzig-Mölkau|Leipzig-Holzhausen|Leipzig-Liebertwolkwitz|Großpösna|Oberholz|Belgershain|Otterwisch|Lauterbach-Steinbach|Bad Lausick|Hopfgarten(Sachs)|Tautenhain|Geithain"/>
+	</s>
+</timetable>
