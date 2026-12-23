@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<timetable station="Würzburg Hbf">
+	<s id="6992012378128167215-2612222013-8">
+		<tl t="p" o="81" c="NJ" n="40491"/>
+		<ar pt="2612230128" pp="4" fb="NJ 40491" wings="-2044723357159653206-2612222013" ppth="Hamburg-Altona|Hamburg Dammtor|Hamburg Hbf|Hamburg-Harburg|Hannover Hbf|Göttingen|Kassel-Wilhelmshöhe"/>
+		<dp pt="2612230152" pp="4" fb="NJ 40491" wings="-2044723357159653206-2612222013" ppth="Nürnberg Hbf|Ingolstadt Hbf|München Hbf|Rosenheim|Kufstein|Wörgl Hbf|Jenbach|Innsbruck Hbf"/>
+		<tra t="v" id="-1073517626839664593" ref-to="-2044723357159653206-2612222013" s="a" o="p"/>
+	</s>
+	<s id="-2044723357159653206-2612222013-8">
+		<tl t="p" o="81" c="NJ" n="491"/>
+		<ar pt="2612230128" pp="4" fb="NJ 491" ppth="Hamburg-Altona|Hamburg Dammtor|Hamburg Hbf|Hamburg-Harburg|Hannover Hbf|Göttingen|Kassel-Wilhelmshöhe"/>
+		<dp pt="2612230152" pp="4" fb="NJ 491" ppth="Nürnberg Hbf|München Ost|Salzburg Hbf|Wels Hbf|Linz/Donau Hbf|St.Pölten Hbf|Wien Meidling|Wien Hbf"/>
+		<tra t="v" id="-1073517626839664593" ref-from="6992012378128167215-2612222013" s="a" o="p"/>
+	</s>
+	<s id="8209469800275406026-2612222259-4">
+		<tl f="F" t="p" o="80" c="ICE" n="1080"/>
+		<ar pt="2612230113" pp="6" fb="ICE 1080" ppth="München Hbf|Ingolstadt Hbf|Nürnberg Hbf"/>
+		<dp pt="2612230116" pp="6" fb="ICE 1080" ppth="Fulda|Göttingen|Hannover Hbf|Celle|Uelzen|Lüneburg|Hamburg-Harburg|Hamburg Hbf|Hamburg Dammtor|Hamburg-Altona"/>
+	</s>
+</timetable>

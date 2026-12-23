@@ -1,0 +1,30 @@
+<?xml version="1.0" ?>
+<timetable station="Langenbach(Oberbay)">
+	<s id="-2100766286820800776-2612230528-12">
+		<tl f="N" t="p" o="800767" c="RE" n="57905"/>
+		<ar pt="2612230632" pp="2" l="RE22" fb="RE22" ppth="Regensburg Hbf|Obertraubling|Köfering|Hagelstadt|Eggmühl|Neufahrn(Niederbay)|Ergoldsbach|Landshut(Bay)Hbf|Gündlkofen|Bruckberg|Moosburg"/>
+		<dp pt="2612230633" pp="2" l="RE22" fb="RE22" ppth="Marzling|Freising|München Flughafen Besucherpark|München Flughafen Terminal"/>
+	</s>
+	<s id="-275495532716852604-2612230524-3">
+		<tl f="N" t="p" o="800767" c="RB" n="59232"/>
+		<ar pt="2612230601" pp="1" l="RB33" fb="RB33" pde="München Hbf" ppth="Freising|Marzling"/>
+		<dp pt="2612230602" pp="1" l="RB33" fb="RB33" ppth="Moosburg|Bruckberg|Gündlkofen|Landshut(Bay)Hbf"/>
+	</s>
+	<s id="2746066356691079722-2612230604-4">
+		<tl f="N" t="p" o="800767" c="RE" n="59236"/>
+		<ar pt="2612230636" pp="1" l="RB33" fb="RB33" wings="8920586822398400685-2612230604" ppth="München Hbf|Freising|Marzling"/>
+		<dp pt="2612230637" pp="1" l="RB33" fb="RB33" wings="8920586822398400685-2612230604" pde="Regensburg Hbf" ppth="Moosburg|Bruckberg|Gündlkofen|Landshut(Bay)Hbf"/>
+		<tra t="v" id="-3534327158577623050" ref-to="8920586822398400685-2612230604" s="a" o="p"/>
+	</s>
+	<s id="8920586822398400685-2612230604-4">
+		<tl f="N" t="p" o="800767" c="RE" n="4056"/>
+		<ar pt="2612230636" pp="1" l="RE3" fb="RE3" ppth="München Hbf|Freising|Marzling"/>
+		<dp pt="2612230637" pp="1" l="RE3" fb="RE3" ppth="Moosburg|Bruckberg|Gündlkofen|Landshut(Bay)Hbf|Wörth(Isar)|Dingolfing|Landau(Isar)|Wallersdorf|Plattling|Osterhofen(Nby)|Vilshofen(Niederbay)|Passau Hbf"/>
+		<tra t="v" id="-3534327158577623050" ref-from="2746066356691079722-2612230604" s="a" o="p"/>
+	</s>
+	<s id="-2430053885669917200-2612230633-5">
+		<tl f="N" t="p" o="800767" c="RB" n="59237"/>
+		<ar pt="2612230654" pp="2" l="RB33" fb="RB33" ppth="Landshut(Bay)Hbf|Gündlkofen|Bruckberg|Moosburg"/>
+		<dp pt="2612230655" pp="2" l="RB33" fb="RB33" ppth="Marzling|Freising|Unterschleißheim|München-Feldmoching|München-Moosach|München Hbf"/>
+	</s>
+</timetable>

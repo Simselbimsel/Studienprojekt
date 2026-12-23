@@ -1,0 +1,30 @@
+<?xml version="1.0" ?>
+<timetable station="Kirchenlaibach">
+	<s id="-6566981908839807162-2612230429-8">
+		<tl f="N" t="p" o="800759" c="RE" n="4898"/>
+		<ar pt="2612230519" pp="2" l="RE31" fb="RE31" ppth="Hof Hbf|Oberkotzau|Marktredwitz|Waldershof|Neusorg|Immenreuth|Haidenaab-Göppmannsbühl"/>
+		<dp pt="2612230520" pp="2" l="RE31" fb="RE31" ppth="Schnabelwaid|Pegnitz|Neuhaus(Pegnitz)|Nürnberg Hbf"/>
+	</s>
+	<s id="-1766728241603685939-2612230449-4">
+		<tl f="D" t="p" o="A9" c="ag" n="84629"/>
+		<ar pt="2612230506" pp="3" l="RB34" fb="RB34" ppth="Bayreuth Hbf|Stockau|Seybothenreuth"/>
+		<dp pt="2612230506" pp="3" l="RB34" fb="RB34" ppth="Kemnath-Neustadt|Trabitz|Pressath|Schwarzenbach(b Pressath)|Weiden(Oberpf)"/>
+	</s>
+	<s id="-6011344279011324835-2612230458-4">
+		<tl f="D" t="p" o="A9" c="ag" n="84636"/>
+		<ar pt="2612230517" pp="3" l="RB34" fb="RB34" ppth="Pressath|Trabitz|Kemnath-Neustadt"/>
+		<dp pt="2612230523" pp="3" l="RB34" fb="RB34" ppth="Seybothenreuth|Stockau|Bayreuth Hbf"/>
+	</s>
+	<s id="-6514189690301927310-2612230541-4">
+		<tl f="D" t="p" o="A9" c="ag" n="84633"/>
+		<ar pt="2612230559" pp="5" l="RB34" fb="RB34" wings="-6337964604641326229-2612230541" ppth="Bayreuth Hbf|Stockau|Seybothenreuth"/>
+		<dp pt="2612230607" pp="5" l="RB34" fb="RB34" ppth="Kemnath-Neustadt|Trabitz|Pressath|Schwarzenbach(b Pressath)|Weiden(Oberpf)"/>
+		<tra t="v" id="6039985118716516348" ref-to="-6337964604641326229-2612230541" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-6337964604641326229-2612230541-4">
+		<tl f="D" t="p" o="A9" c="ag" n="84543"/>
+		<ar pt="2612230559" pp="5" l="RB39" fb="RB39" ppth="Bayreuth Hbf|Stockau|Seybothenreuth"/>
+		<dp pt="2612230603" pp="5" l="RB39" fb="RB39" ppth="Haidenaab-Göppmannsbühl|Immenreuth|Neusorg|Waldershof|Marktredwitz|Wunsiedel-Holenbrunn|Röslau|Marktleuthen|Kirchenlamitz Ost|Martinlamitz|Oberkotzau|Hof Hbf"/>
+		<tra t="v" id="6039985118716516348" ref-from="-6514189690301927310-2612230541" s="a" o="p" jt="s"/>
+	</s>
+</timetable>
