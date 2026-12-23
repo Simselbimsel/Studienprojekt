@@ -1,0 +1,87 @@
+<?xml version="1.0" ?>
+<timetable station="Braunschweig Hbf">
+	<s id="-4159983225951688493-2612231836-11">
+		<tl f="F" t="p" o="80" c="ICE" n="790"/>
+		<ar pt="2612232259" pp="7" fb="ICE 790" ppth="Stuttgart Hbf|Heidelberg Hbf|Weinheim(Bergstr)Hbf|Bensheim|Darmstadt Hbf|Frankfurt(Main)Süd|Fulda|Kassel-Wilhelmshöhe|Göttingen|Hildesheim Hbf"/>
+		<dp pt="2612232301" pp="7" fb="ICE 790" ppth="Magdeburg Hbf|Potsdam Hbf|Berlin Zoologischer Garten|Berlin Hbf|Berlin Ostbahnhof"/>
+	</s>
+	<s id="-2451771813568964797-2612231945-7">
+		<tl f="F" t="p" o="80" c="ICE" n="957"/>
+		<ar pt="2612232312" pp="7" fb="ICE 957" ppth="Köln Hbf|Wuppertal Hbf|Hagen Hbf|Hamm(Westf)Hbf|Bielefeld Hbf|Hannover Hbf"/>
+		<dp pt="2612232314" pp="7" fb="ICE 957" ppth="Magdeburg Hbf|Potsdam Hbf|Berlin Zoologischer Garten|Berlin Hbf|Berlin Ostbahnhof"/>
+	</s>
+	<s id="3778695356863398992-2612231950-10">
+		<tl f="F" t="p" o="80" c="ICE" n="947"/>
+		<ar pt="2612232312" pp="7" fb="ICE 947" ppth="Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf|Essen Hbf|Bochum Hbf|Dortmund Hbf|Hamm(Westf)Hbf|Bielefeld Hbf|Hannover Hbf"/>
+		<dp pt="2612232314" pp="7" fb="ICE 947" ppth="Magdeburg Hbf|Potsdam Hbf|Berlin Zoologischer Garten|Berlin Hbf|Berlin Ostbahnhof"/>
+	</s>
+	<s id="2998651517533835490-2612232038-25">
+		<tl f="D" t="p" o="W3" c="WFB" n="95789"/>
+		<ar pt="2612232347" pp="5" l="RE60" fb="RE60" ppth="Rheine|Hörstel|Ibbenbüren-Esch|Ibbenbüren|Ibbenbüren-Laggenbeck|Osnabrück Altstadt|Osnabrück Hbf|Melle|Bünde(Westf)|Kirchlengern|Löhne(Westf)|Bad Oeynhausen|Porta Westfalica|Minden(Westf)|Bückeburg|Stadthagen|Haste|Wunstorf|Hannover Hbf|Lehrte|Hämelerwald|Vöhrum|Peine|Vechelde"/>
+	</s>
+	<s id="3274549378971109328-2612232206-16">
+		<tl f="N" t="p" o="800489" c="RB" n="16436"/>
+		<ar pt="2612232315" pp="4b" l="RB40" fb="RB40" ppth="Magdeburg Hbf|Magdeburg-Sudenburg|Niederndodeleben|Wellen(Magdeburg)|Ochtmersleben|Dreileben-Drackenstedt|Ovelgünne|Eilsleben(b Magdeburg)|Wefensleben|Marienborn|Helmstedt|Frellstedt|Königslutter|Schandelah|Weddel(Braunschw)"/>
+	</s>
+	<s id="8128416888604096807-2612232208-17">
+		<tl f="D" t="p" o="X2" c="erx" n="83637"/>
+		<ar pt="2612232355" pp="1" l="RB47" fb="RB47" ppth="Uelzen|Stederdorf(Kr Uelzen)|Wieren|Bad Bodenteich|Wittingen|Knesebeck|Vorhop|Schönewörde|Wahrenholz|Triangel|Gifhorn Stadt|Gifhorn|Isenbüttel|Rötgesbüttel|Meine|Braunschweig-Gliesmarode"/>
+	</s>
+	<s id="-2710617917249169777-2612232234-4">
+		<tl f="N" t="p" o="8002A3" c="RB" n="14254"/>
+		<ar pt="2612232303" pp="3a" l="RB45" fb="RB45" ppth="Schöppenstedt|Dettum|Wolfenbüttel"/>
+	</s>
+	<s id="-7936571219077344884-2612232234-10">
+		<tl f="N" t="p" o="8002A3" c="RB" n="14338"/>
+		<ar pt="2612232350" pp="4a" l="RB46" fb="RB46" ppth="Herzberg(Harz)|Herzberg Schloß|Osterode am Harz Leege|Osterode am Harz Mitte|Gittelde/Bad Grund(Harz)|Münchehof(Harz)|Seesen|Salzgitter-Ringelheim|Salzgitter-Bad"/>
+	</s>
+	<s id="-3467855955126336410-2612232245-7">
+		<tl f="D" t="p" o="X2" c="erx" n="81588"/>
+		<ar pt="2612232335" pp="2" l="RB43" fb="RB43" ppth="Goslar|Oker|Vienenburg|Schladen(Harz)|Börßum|Wolfenbüttel"/>
+		<tra t="v" id="-7238391158214635713" ref-from="-1583601012487068670-2612232245" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-1583601012487068670-2612232245-6">
+		<tl f="D" t="p" o="X2" c="erx" n="81538"/>
+		<ar pt="2612232335" pp="2" l="RB42" fb="RB42" wings="-3467855955126336410-2612232245" ppth="Bad Harzburg|Vienenburg|Schladen(Harz)|Börßum|Wolfenbüttel"/>
+		<tra t="v" id="-7238391158214635713" ref-to="-3467855955126336410-2612232245" s="a" o="p" jt="s"/>
+	</s>
+	<s id="1685709864218984895-2612232247-4">
+		<tl t="p" o="R0" c="ENO" n="83586"/>
+		<ar pt="2612232307" pp="6" l="RE50" fb="RE50" ppth="Wolfsburg Hbf|Fallersleben|Weddel(Braunschw)"/>
+		<dp pt="2612232311" pp="6" l="RE50" fb="RE50" ppth="Lengede-Broistedt|Woltwiesche|Hoheneggelsen|Hildesheim Hbf"/>
+	</s>
+	<s id="-1794511816282847049-2612232303-1">
+		<tl f="D" t="p" o="X2" c="erx" n="83636"/>
+		<dp pt="2612232303" pp="2b" l="RB47" fb="RB47" ppth="Braunschweig-Gliesmarode|Meine|Rötgesbüttel|Isenbüttel|Gifhorn|Gifhorn Stadt|Triangel|Wahrenholz|Schönewörde|Vorhop|Knesebeck|Wittingen|Bad Bodenteich|Wieren|Stederdorf(Kr Uelzen)|Uelzen"/>
+	</s>
+	<s id="-5324933755662785438-2612232305-1">
+		<tl f="N" t="p" o="8002A3" c="RB" n="14337"/>
+		<dp pt="2612232305" pp="4a" l="RB46" fb="RB46" ppth="Salzgitter-Bad|Salzgitter-Ringelheim|Seesen|Bad Gandersheim|Kreiensen"/>
+	</s>
+	<s id="9028481123844373298-2612232315-5">
+		<tl f="N" t="p" o="8002A3" c="RB" n="14397"/>
+		<ar pt="2612232340" pp="3a" l="RB44" fb="RB44" ppth="Salzgitter-Lebenstedt|Salzgitter-Watenstedt|Salzgitter-Immendorf|Salzgitter-Thiede"/>
+	</s>
+	<s id="4731596700926155152-2612232317-1">
+		<tl f="D" t="p" o="W3" c="WFB" n="95790"/>
+		<dp pt="2612232317" pp="5" l="RE70" fb="RE70" ppth="Vechelde|Peine|Vöhrum|Hämelerwald|Lehrte|Hannover Hbf|Wunstorf|Haste|Stadthagen|Bückeburg|Minden(Westf)"/>
+	</s>
+	<s id="-3871534095569211524-2612232319-1">
+		<tl f="N" t="p" o="8002A3" c="RB" n="14396"/>
+		<dp pt="2612232319" pp="3a" l="RB44" fb="RB44" ppth="Salzgitter-Thiede|Salzgitter-Immendorf|Salzgitter-Watenstedt|Salzgitter-Lebenstedt"/>
+	</s>
+	<s id="8984990873688814997-2612232324-1">
+		<tl f="D" t="p" o="X2" c="erx" n="81537"/>
+		<dp pt="2612232324" pp="1" l="RB42" fb="RB42" wings="-1088955679650545870-2612232324" ppth="Wolfenbüttel|Börßum|Schladen(Harz)|Vienenburg|Bad Harzburg"/>
+		<tra t="v" id="580238006859305673" ref-to="-1088955679650545870-2612232324" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-1088955679650545870-2612232324-1">
+		<tl f="D" t="p" o="X2" c="erx" n="81587"/>
+		<dp pt="2612232324" pp="1" l="RB43" fb="RB43" ppth="Wolfenbüttel|Börßum|Schladen(Harz)|Vienenburg|Oker|Goslar"/>
+		<tra t="v" id="580238006859305673" ref-from="8984990873688814997-2612232324" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-7116609396192750762-2612232347-1">
+		<tl f="N" t="p" o="800489" c="RB" n="16445"/>
+		<dp pt="2612232347" pp="4b" l="RB40" fb="RB40" ppth="Weddel(Braunschw)|Schandelah|Königslutter|Frellstedt|Helmstedt"/>
+	</s>
+</timetable>

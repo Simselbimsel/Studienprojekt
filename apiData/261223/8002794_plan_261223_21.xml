@@ -1,0 +1,55 @@
+<?xml version="1.0" ?>
+<timetable station="Hersbruck(r Pegnitz)">
+	<s id="-3921464174190691896-2612232056-10">
+		<tl f="N" t="p" o="800759" c="RE" n="3484"/>
+		<ar pt="2612232158" pp="1" l="RE41" fb="RE41" ppth="Neustadt(Waldnaab)|Altenstadt(Waldnaab)|Weiden(Oberpf)|Weiherhammer|Freihung|Vilseck|Neukirchen(b Sulzb)|Etzelwang|Hartmannshof"/>
+		<dp pt="2612232159" pp="1" l="RE41" fb="RE41" ppth="Nürnberg Hbf"/>
+	</s>
+	<s id="3038293307256966488-2612232101-6">
+		<tl f="N" t="p" o="800720" c="RB" n="58548"/>
+		<ar pt="2612232120" pp="3" l="RB30" fb="RB30" ppth="Neuhaus(Pegnitz)|Velden(b Hersbruck)|Rupprechtstegen|Vorra(Pegnitz)|Hohenstadt(Mittelfr)"/>
+		<dp pt="2612232121" pp="3" l="RB30" fb="RB30" ppth="Reichenschwand|Neunkirchen a Sand|Lauf(rechts Pegnitz)|Ludwigshöhe|Rückersdorf(Mfr)|Behringersdorf|Nürnberg-Erlenstegen|Nürnberg Ost|Nürnberg Hbf"/>
+	</s>
+	<s id="7009706691066383749-2612232108-10">
+		<tl f="N" t="p" o="800720" c="RB" n="58561"/>
+		<ar pt="2612232138" pp="2" l="RB30" fb="RB30" ppth="Nürnberg Hbf|Nürnberg Ost|Nürnberg-Erlenstegen|Behringersdorf|Rückersdorf(Mfr)|Ludwigshöhe|Lauf(rechts Pegnitz)|Neunkirchen a Sand|Reichenschwand"/>
+		<dp pt="2612232139" pp="2" l="RB30" fb="RB30" ppth="Hohenstadt(Mittelfr)|Vorra(Pegnitz)|Rupprechtstegen|Velden(b Hersbruck)|Neuhaus(Pegnitz)"/>
+	</s>
+	<s id="-3065119898410683589-2612232108-7">
+		<tl f="N" t="p" o="800759" c="RE" n="3584"/>
+		<ar pt="2612232158" pp="1" l="RE40" fb="RE40" ppth="Schwandorf|Amberg|Sulzbach-Rosenberg|Neukirchen(b Sulzb)|Etzelwang|Hartmannshof"/>
+		<dp pt="2612232159" pp="1" l="RE40" fb="RE40" ppth="Nürnberg Hbf"/>
+	</s>
+	<s id="-7519164374339413328-2612232137-2">
+		<tl f="N" t="p" o="800759" c="RE" n="3585"/>
+		<ar pt="2612232152" pp="2" l="RE40" fb="RE40" ppth="Nürnberg Hbf"/>
+		<dp pt="2612232158" pp="2" l="RE40" fb="RE40" ppth="Hartmannshof|Etzelwang|Neukirchen(b Sulzb)|Sulzbach-Rosenberg|Amberg|Schwandorf"/>
+		<tra t="v" id="-8309987097742788256" ref-from="7181124730882432846-2612232137" s="a" o="p" jt="s"/>
+		<tra t="v" id="-4207861657969607969" ref-from="3711774217855707302-2612232137" s="a" o="p" jt="s"/>
+		<tra t="v" id="226488849799575342" ref-from="4056069895966543428-2612232137" s="a" o="p"/>
+	</s>
+	<s id="4056069895966543428-2612232137-2">
+		<tl f="N" t="p" o="800759" c="RE" n="3485"/>
+		<ar pt="2612232152" pp="2" l="RE41" fb="RE41" wings="-7519164374339413328-2612232137" ppth="Nürnberg Hbf"/>
+		<dp pt="2612232158" pp="2" l="RE41" fb="RE41" wings="-7519164374339413328-2612232137" ppth="Hartmannshof|Etzelwang|Neukirchen(b Sulzb)|Vilseck|Freihung|Weiherhammer|Weiden(Oberpf)|Altenstadt(Waldnaab)|Neustadt(Waldnaab)"/>
+		<tra t="v" id="-3540016458707198726" ref-from="7181124730882432846-2612232137" s="a" o="p" jt="s"/>
+		<tra t="v" id="226488849799575342" ref-to="-7519164374339413328-2612232137" s="a" o="p"/>
+		<tra t="v" id="6138012039781261209" ref-from="3711774217855707302-2612232137" s="a" o="p" jt="s"/>
+	</s>
+	<s id="7181124730882432846-2612232137-2">
+		<tl f="N" t="p" o="800759" c="RE" n="3837"/>
+		<ar pt="2612232152" pp="2" l="RE31" fb="RE31" wings="-7519164374339413328-2612232137|4056069895966543428-2612232137" ppth="Nürnberg Hbf"/>
+		<dp pt="2612232154" pp="2" l="RE31" fb="RE31" ppth="Neuhaus(Pegnitz)|Pegnitz|Kirchenlaibach|Haidenaab-Göppmannsbühl|Immenreuth|Neusorg|Waldershof|Marktredwitz"/>
+		<tra t="v" id="-8309987097742788256" ref-to="-7519164374339413328-2612232137" s="a" o="p" jt="s"/>
+		<tra t="v" id="-3540016458707198726" ref-to="4056069895966543428-2612232137" s="a" o="p" jt="s"/>
+		<tra t="v" id="-1769093520453564052" ref-from="3711774217855707302-2612232137" s="a" o="p"/>
+	</s>
+	<s id="3711774217855707302-2612232137-2">
+		<tl f="N" t="p" o="800759" c="RE" n="3037"/>
+		<ar pt="2612232152" pp="2" l="RE30" fb="RE30" wings="-7519164374339413328-2612232137|4056069895966543428-2612232137|7181124730882432846-2612232137" ppth="Nürnberg Hbf"/>
+		<dp pt="2612232154" pp="2" l="RE30" fb="RE30" wings="7181124730882432846-2612232137" ppth="Neuhaus(Pegnitz)|Pegnitz|Creußen(Oberfr)|Bayreuth Hbf|Neuenmarkt-Wirsberg|Marktschorgast|Stammbach|Münchberg|Schwarzenbach(Saale)|Oberkotzau|Hof Hbf"/>
+		<tra t="v" id="-4207861657969607969" ref-to="-7519164374339413328-2612232137" s="a" o="p" jt="s"/>
+		<tra t="v" id="-1769093520453564052" ref-to="7181124730882432846-2612232137" s="a" o="p"/>
+		<tra t="v" id="6138012039781261209" ref-to="4056069895966543428-2612232137" s="a" o="p" jt="s"/>
+	</s>
+</timetable>
