@@ -1,0 +1,35 @@
+<?xml version="1.0" ?>
+<timetable station="Oberkotzau">
+	<s id="3711774217855707302-2612242137-12">
+		<tl f="N" t="p" o="800759" c="RE" n="3037"/>
+		<ar pt="2612242333" pp="4" l="RE30" fb="RE30" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)|Neuhaus(Pegnitz)|Pegnitz|Creußen(Oberfr)|Bayreuth Hbf|Neuenmarkt-Wirsberg|Marktschorgast|Stammbach|Münchberg|Schwarzenbach(Saale)"/>
+		<dp pt="2612242334" pp="4" l="RE30" fb="RE30" ppth="Hof Hbf"/>
+	</s>
+	<s id="-7301189144442702446-2612242230-6">
+		<tl f="D" t="p" o="A9" c="ag" n="20886"/>
+		<ar pt="2612242310" pp="2" l="RB95" fb="RB95" wings="8511488941326220811-2612242234" ppth="As(CZ)|Selb-Plößberg|Schönwald(Oberfr)|Rehau|Wurlitz"/>
+		<dp pt="2612242310" pp="2" l="RB95" fb="RB95" wings="8511488941326220811-2612242234" ppth="Hof Hbf"/>
+		<tra t="v" id="3096455560043265595" ref-to="8511488941326220811-2612242234" s="a" o="p"/>
+	</s>
+	<s id="8511488941326220811-2612242234-8">
+		<tl f="D" t="p" o="A9" c="ag" n="84686"/>
+		<ar pt="2612242310" pp="2" l="RB96" fb="RB96" ppth="Selb Stadt|Selb Nord|Erkersreuth|Selb-Plößberg|Schönwald(Oberfr)|Rehau|Wurlitz"/>
+		<dp pt="2612242310" pp="2" l="RB96" fb="RB96" ppth="Hof Hbf"/>
+		<tra t="v" id="3096455560043265595" ref-from="-7301189144442702446-2612242230" s="a" o="p"/>
+	</s>
+	<s id="5626689954296846819-2612242308-7">
+		<tl f="D" t="p" o="A9" c="ag" n="79679"/>
+		<ar pt="2612242338" pp="3" l="RB97" fb="RB97" ppth="Marktredwitz|Wunsiedel-Holenbrunn|Röslau|Marktleuthen|Kirchenlamitz Ost|Martinlamitz"/>
+		<dp pt="2612242339" pp="3" l="RB97" fb="RB97" ppth="Hof Hbf|Hof-Neuhof|Köditz|Rothenbürg|Selbitz|Naila|Marxgrün|Höllenthal|Bad Steben"/>
+	</s>
+	<s id="980055814498944238-2612242344-2">
+		<tl f="D" t="p" o="A9" c="ag" n="55609"/>
+		<ar pt="2612242350" pp="2" l="RB96" fb="RB96" ppth="Hof Hbf"/>
+		<dp pt="2612242350" pp="2" l="RB96" fb="RB96" ppth="Wurlitz|Rehau|Schönwald(Oberfr)|Selb-Plößberg|Erkersreuth|Selb Nord|Selb Stadt"/>
+	</s>
+	<s id="-9158847694301226673-2612242350-2">
+		<tl f="D" t="p" o="A9" c="ag" n="84542"/>
+		<ar pt="2612242355" pp="5" l="RB98" fb="RB98" ppth="Hof Hbf"/>
+		<dp pt="2612242356" pp="5" l="RB98" fb="RB98" ppth="Schwarzenbach(Saale)|Förbau|Seulbitz|Münchberg"/>
+	</s>
+</timetable>
