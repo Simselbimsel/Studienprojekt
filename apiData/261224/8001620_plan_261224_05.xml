@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<timetable station="Ebenhausen(Unterfr)">
+	<s id="-5703740939195656459-2612240458-3">
+		<tl f="N" t="p" o="8004NT" c="RE" n="3771"/>
+		<ar pt="2612240508" pp="2" l="RE57" fb="RE57" ppth="Bad Kissingen|Oerlenbach"/>
+		<dp pt="2612240509" pp="2" l="RE57" fb="RE57" ppth="Poppenhausen|Oberwerrn|Schweinfurt Hbf"/>
+	</s>
+	<s id="-2367792659914053169-2612240530-2">
+		<tl f="N" t="p" o="8004NT" c="RE" n="3770"/>
+		<ar pt="2612240539" pp="4" l="RE57" fb="RE57" ppth="Schweinfurt Hbf"/>
+		<dp pt="2612240544" pp="4" l="RE57" fb="RE57" ppth="Oerlenbach|Bad Kissingen"/>
+		<tra t="v" id="6681424260215482144" ref-from="-5495180080901738783-2612240530" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-5495180080901738783-2612240530-2">
+		<tl f="N" t="p" o="8004NT" c="RE" n="3750"/>
+		<ar pt="2612240539" pp="4" l="RE7" fb="RE7" wings="-2367792659914053169-2612240530" ppth="Schweinfurt Hbf"/>
+		<dp pt="2612240541" pp="4" l="RE7" fb="RE7" ppth="Münnerstadt|Bad Neustadt(Saale)|Mellrichstadt Bf|Rentwertshausen|Grimmenthal|Suhl|Zella-Mehlis|Gräfenroda|Plaue(Thür)|Arnstadt Hbf|Neudietendorf|Erfurt Hbf"/>
+		<tra t="v" id="6681424260215482144" ref-to="-2367792659914053169-2612240530" s="a" o="p" jt="s"/>
+	</s>
+</timetable>

@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<timetable station="Burgkunstadt">
+	<s id="-1014592381127973184-2612240559-16">
+		<tl f="N" t="p" o="800759" c="RE" n="3403"/>
+		<ar pt="2612240745" pp="1" l="RE32" fb="RE32" ppth="Nürnberg Hbf|Lauf(rechts Pegnitz)|Hersbruck(r Pegnitz)|Neuhaus(Pegnitz)|Pegnitz|Schnabelwaid|Creußen(Oberfr)|Bayreuth Hbf|Bindlach|Harsdorf|Trebgast|Neuenmarkt-Wirsberg|Ludwigschorgast|Untersteinach(b Stadtsteinach)|Kulmbach"/>
+		<dp pt="2612240746" pp="1" l="RE32" fb="RE32" ppth="Lichtenfels|Bamberg"/>
+	</s>
+	<s id="3643530280569690631-2612240640-5">
+		<tl f="N" t="p" o="800759" c="RE" n="3001"/>
+		<ar pt="2612240710" pp="2" l="RE35" fb="RE35" ppth="Bamberg|Bad Staffelstein|Lichtenfels|Hochstadt-Marktzeuln"/>
+		<dp pt="2612240711" pp="2" l="RE35" fb="RE35" ppth="Mainleus|Kulmbach|Untersteinach(b Stadtsteinach)|Ludwigschorgast|Neuenmarkt-Wirsberg|Marktschorgast|Stammbach|Münchberg|Schwarzenbach(Saale)|Hof Hbf"/>
+		<tra t="v" id="8081560558239416838" ref-from="8294584516510842367-2612240640" s="a" o="p"/>
+	</s>
+	<s id="8294584516510842367-2612240640-5">
+		<tl f="N" t="p" o="800759" c="RE" n="3400"/>
+		<ar pt="2612240710" pp="2" l="RE38" fb="RE38" wings="3643530280569690631-2612240640" ppth="Bamberg|Bad Staffelstein|Lichtenfels|Hochstadt-Marktzeuln"/>
+		<dp pt="2612240711" pp="2" l="RE38" fb="RE38" wings="3643530280569690631-2612240640" ppth="Mainleus|Kulmbach|Untersteinach(b Stadtsteinach)|Ludwigschorgast|Neuenmarkt-Wirsberg|Trebgast|Harsdorf|Ramsenthal|Bindlach|Bayreuth Hbf|Pegnitz|Hersbruck(r Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="8081560558239416838" ref-to="3643530280569690631-2612240640" s="a" o="p"/>
+	</s>
+	<s id="8735155233388968545-2612240701-4">
+		<tl f="D" t="p" o="A9" c="ag" n="79877"/>
+		<ar pt="2612240713" pp="1" l="RB24" fb="RB24" ppth="Kulmbach|Mainleus|Mainroth"/>
+		<dp pt="2612240713" pp="1" l="RB24" fb="RB24" ppth="Hochstadt-Marktzeuln|Michelau(Oberfr)|Lichtenfels|Bad Staffelstein|Ebensfeld|Zapfendorf|Ebing|Breitengüßbach|Hallstadt(b Bamberg)|Bamberg"/>
+	</s>
+</timetable>

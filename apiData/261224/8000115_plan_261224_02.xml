@@ -1,0 +1,57 @@
+<?xml version="1.0" ?>
+<timetable station="Fulda">
+	<s id="6920528767594072536-2612231831-12">
+		<tl f="F" t="p" o="54" c="EN" n="40458"/>
+		<ar pt="2612240217" pp="4" fb="EN 40458" wings="-8572647521164952896-2612231831" ppth="Praha hl.n.|Praha-Holesovice|Usti nad Labem hl.n.|Decin hl.n.|Bad Schandau|Dresden Hbf|Dresden-Neustadt|Riesa|Leipzig Messe|Halle(Saale)Hbf|Erfurt Hbf"/>
+		<dp pt="2612240219" pp="4" fb="EN 40458" hi="1" wings="-8572647521164952896-2612231831" ppth="Darmstadt Hbf|Heidelberg Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="-1601017222414070439" ref-to="-8572647521164952896-2612231831" s="a" o="p"/>
+	</s>
+	<s id="-8572647521164952896-2612231831-12">
+		<tl f="F" t="p" o="54" c="EC" n="458"/>
+		<ar pt="2612240217" pp="4" fb="EC 458" ppth="Praha hl.n.|Praha-Holesovice|Usti nad Labem hl.n.|Decin hl.n.|Bad Schandau|Dresden Hbf|Dresden-Neustadt|Riesa|Leipzig Messe|Halle(Saale)Hbf|Erfurt Hbf"/>
+		<dp pt="2612240219" pp="4" fb="EC 458" hi="1" ppth="Darmstadt Hbf|Heidelberg Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="-1601017222414070439" ref-from="6920528767594072536-2612231831" s="a" o="p"/>
+	</s>
+	<s id="-2013143189240068330-2612231959-8">
+		<tl f="F" t="p" o="85NZ" c="IC" n="60409"/>
+		<ar pt="2612240204" pp="7" fb="IC 60409" hi="1" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg|Karlsruhe Hbf|Darmstadt Hbf"/>
+		<dp pt="2612240206" pp="7" fb="IC 60409" ppth="Erfurt Hbf|Halle(Saale)Hbf|Lutherstadt Wittenberg Hbf|Berlin Südkreuz|Berlin Hbf|Berlin-Lichtenberg"/>
+		<tra t="v" id="-7872039090269454371" ref-from="-786457326928828122-2612231959" s="a" o="p"/>
+		<tra t="v" id="-7408722502258557689" ref-from="5981134875112714787-2612231959" s="a" o="p"/>
+	</s>
+	<s id="-32974304396741632-2612231959-8">
+		<tl t="p" o="85NZ" c="NJ" n="409"/>
+		<ar pt="2612240204" pp="7" fb="NJ 409" hi="1" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg|Karlsruhe Hbf|Darmstadt Hbf"/>
+		<dp pt="2612240206" pp="7" fb="NJ 409" ppth="Erfurt Hbf|Halle(Saale)Hbf|Lutherstadt Wittenberg Hbf|Berlin Südkreuz|Berlin Hbf|Berlin-Lichtenberg"/>
+		<tra t="v" id="-906128512777868199" ref-from="-786457326928828122-2612231959" s="a" o="p"/>
+		<tra t="v" id="5774337776578512786" ref-from="5981134875112714787-2612231959" s="a" o="p"/>
+	</s>
+	<s id="5981134875112714787-2612231959-8">
+		<tl f="F" t="p" o="85" c="EC" n="459"/>
+		<ar pt="2612240204" pp="7" fb="EC 459" hi="1" wings="-2013143189240068330-2612231959|-786457326928828122-2612231959|-32974304396741632-2612231959" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg|Karlsruhe Hbf|Darmstadt Hbf"/>
+		<dp pt="2612240206" pp="7" fb="EC 459" wings="-2013143189240068330-2612231959|-786457326928828122-2612231959|-32974304396741632-2612231959" ppth="Erfurt Hbf|Halle(Saale)Hbf|Leipzig Messe|Riesa|Dresden-Neustadt|Dresden Hbf|Bad Schandau|Decin hl.n.|Usti nad Labem hl.n.|Praha-Holesovice|Praha hl.n."/>
+		<tra t="v" id="-7408722502258557689" ref-to="-2013143189240068330-2612231959" s="a" o="p"/>
+		<tra t="v" id="5774337776578512786" ref-to="-32974304396741632-2612231959" s="a" o="p"/>
+		<tra t="v" id="5867559893087534615" ref-to="-786457326928828122-2612231959" s="a" o="p"/>
+	</s>
+	<s id="-786457326928828122-2612231959-8">
+		<tl f="F" t="p" o="85NZ" c="EN" n="40459"/>
+		<ar pt="2612240204" pp="7" fb="EN 40459" hi="1" wings="-2013143189240068330-2612231959|-32974304396741632-2612231959" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg|Karlsruhe Hbf|Darmstadt Hbf"/>
+		<dp pt="2612240206" pp="7" fb="EN 40459" wings="-2013143189240068330-2612231959|-32974304396741632-2612231959" ppth="Erfurt Hbf|Halle(Saale)Hbf|Leipzig Messe|Riesa|Dresden-Neustadt|Dresden Hbf|Bad Schandau|Decin hl.n.|Usti nad Labem hl.n.|Praha-Holesovice|Praha hl.n."/>
+		<tra t="v" id="-7872039090269454371" ref-to="-2013143189240068330-2612231959" s="a" o="p"/>
+		<tra t="v" id="-906128512777868199" ref-to="-32974304396741632-2612231959" s="a" o="p"/>
+		<tra t="v" id="5867559893087534615" ref-from="5981134875112714787-2612231959" s="a" o="p"/>
+	</s>
+	<s id="7506180915462800781-2612232051-7">
+		<tl f="F" t="p" o="80" c="IC" n="60408"/>
+		<ar pt="2612240217" pp="4" fb="IC 60408" ppth="Berlin Hbf|Berlin Südkreuz|Lutherstadt Wittenberg Hbf|Bitterfeld|Halle(Saale)Hbf|Erfurt Hbf"/>
+		<dp pt="2612240219" pp="4" fb="IC 60408" hi="1" ppth="Darmstadt Hbf|Heidelberg Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="-870430113467663267" ref-from="5331894847185138451-2612232051" s="a" o="p"/>
+	</s>
+	<s id="5331894847185138451-2612232051-7">
+		<tl t="p" o="81" c="NJ" n="408"/>
+		<ar pt="2612240217" pp="4" fb="NJ 408" wings="7506180915462800781-2612232051" ppth="Berlin Hbf|Berlin Südkreuz|Lutherstadt Wittenberg Hbf|Bitterfeld|Halle(Saale)Hbf|Erfurt Hbf"/>
+		<dp pt="2612240219" pp="4" fb="NJ 408" hi="1" wings="7506180915462800781-2612232051" ppth="Darmstadt Hbf|Heidelberg Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="-870430113467663267" ref-to="7506180915462800781-2612232051" s="a" o="p"/>
+	</s>
+</timetable>

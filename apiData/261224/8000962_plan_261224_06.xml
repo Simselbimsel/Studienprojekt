@@ -1,0 +1,30 @@
+<?xml version="1.0" ?>
+<timetable station="Biessenhofen">
+	<s id="5374958171782438761-2612240518-10">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62725"/>
+		<ar pt="2612240607" pp="1" l="RB77" fb="RB77" ppth="Füssen|Weizern-Hopferau|Seeg|Lengenwang|Leuterschach|Marktoberdorf Schule|Marktoberdorf|Marktoberdorf Nord|Ebenhofen"/>
+		<dp pt="2612240607" pp="1" l="RB77" fb="RB77" ppth="Kaufbeuren|Buchloe|Schwabmünchen|Bobingen|Inningen|Augsburg Messe|Augsburg Morellstr.|Augsburg Hbf"/>
+	</s>
+	<s id="-7446243431180547778-2612240520-7">
+		<tl f="N" t="p" o="8007D5" c="RE" n="7872"/>
+		<ar pt="2612240625" pp="4" l="RE76" fb="RE76" wings="8509561769942909732-2612240520" ppth="München Hbf Gl.27-36|München-Pasing|Geltendorf|Kaufering|Buchloe|Kaufbeuren"/>
+		<dp pt="2612240626" pp="4" l="RE76" fb="RE76" wings="8509561769942909732-2612240520" ppth="Günzach|Kempten(Allgäu)Hbf|Martinszell(Allgäu)|Immenstadt|Blaichach(Allgäu)|Sonthofen|Altstädten(Allgäu)|Fischen|Langenwang(Schwab)|Oberstdorf"/>
+		<tra t="v" id="3649853008966856542" ref-to="8509561769942909732-2612240520" s="a" o="p"/>
+	</s>
+	<s id="8509561769942909732-2612240520-7">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3872"/>
+		<ar pt="2612240625" pp="4" l="RE70" fb="RE70" ppth="München Hbf Gl.27-36|München-Pasing|Geltendorf|Kaufering|Buchloe|Kaufbeuren"/>
+		<dp pt="2612240626" pp="4" l="RE70" fb="RE70" ppth="Günzach|Kempten(Allgäu)Hbf|Martinszell(Allgäu)|Immenstadt|Oberstaufen|Röthenbach(Allgäu)|Heimenkirch|Hergatz|Lindau-Insel|Lindau-Reutin"/>
+		<tra t="v" id="3649853008966856542" ref-from="-7446243431180547778-2612240520" s="a" o="p"/>
+	</s>
+	<s id="-2771208555222289246-2612240607-3">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3283"/>
+		<ar pt="2612240631" pp="3" l="RE7" fb="RE7" ppth="Kempten(Allgäu)Hbf|Günzach"/>
+		<dp pt="2612240631" pp="3" l="RE7" fb="RE7" ppth="Kaufbeuren|Buchloe|Schwabmünchen|Bobingen|Augsburg Hbf"/>
+	</s>
+	<s id="1464461256037999872-2612240615-2">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62716"/>
+		<ar pt="2612240620" pp="2" l="RB77" fb="RB77" ppth="Kaufbeuren"/>
+		<dp pt="2612240621" pp="2" l="RB77" fb="RB77" ppth="Ebenhofen|Marktoberdorf Nord|Marktoberdorf|Marktoberdorf Schule|Leuterschach|Lengenwang|Seeg|Weizern-Hopferau|Füssen"/>
+	</s>
+</timetable>
