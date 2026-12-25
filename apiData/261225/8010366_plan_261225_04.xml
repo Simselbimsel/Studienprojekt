@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<timetable station="Weimar">
+	<s id="6944970590022402109-2612250417-3">
+		<tl f="D" t="p" o="EB" c="EB" n="80920"/>
+		<ar pt="2612250438" pp="4" l="RB21" fb="RB21" ppth="Jena-Göschwitz|Jena West"/>
+		<dp pt="2612250439" pp="4" l="RB21" fb="RB21" ppth="Erfurt Hbf"/>
+	</s>
+	<s id="-7034382386382570262-2612250437-2">
+		<tl f="N" t="p" o="8004NT" c="RE" n="3949"/>
+		<ar pt="2612250449" pp="2" l="RE3" fb="RE3" ppth="Erfurt Hbf"/>
+		<dp pt="2612250450" pp="2" l="RE3" fb="RE3" ppth="Jena West|Jena-Göschwitz|Stadtroda|Hermsdorf-Klosterlausnitz|Gera Hbf|Gera Süd|Ronneburg(Thür)|Nöbdenitz|Schmölln(Thür)|Lehndorf(Altenburg)|Altenburg"/>
+		<tra t="v" id="-129789006738434823" ref-from="801723695635897641-2612250437" s="a" o="p"/>
+	</s>
+	<s id="801723695635897641-2612250437-2">
+		<tl f="N" t="p" o="8004NT" c="RE" n="3675"/>
+		<ar pt="2612250449" pp="2" l="RE3" fb="RE3" wings="-7034382386382570262-2612250437" ppth="Erfurt Hbf"/>
+		<dp pt="2612250450" pp="2" l="RE3" fb="RE3" wings="-7034382386382570262-2612250437" ppth="Jena West|Jena-Göschwitz|Stadtroda|Hermsdorf-Klosterlausnitz|Gera Hbf|Gera Süd|Ronneburg(Thür)|Nöbdenitz|Schmölln(Thür)|Gößnitz"/>
+		<tra t="v" id="-129789006738434823" ref-to="-7034382386382570262-2612250437" s="a" o="p"/>
+	</s>
+</timetable>

@@ -1,0 +1,29 @@
+<?xml version="1.0" ?>
+<timetable station="Erfurt Hbf">
+	<s id="6944970590022402109-2612250417-4">
+		<tl f="D" t="p" o="EB" c="EB" n="80920"/>
+		<ar pt="2612250453" pp="3a" l="RB21" fb="RB21" ppth="Jena-Göschwitz|Jena West|Weimar"/>
+	</s>
+	<s id="-6500172670767447687-2612250423-1">
+		<tl f="N" t="p" o="8004NT" c="RE" n="3672"/>
+		<dp pt="2612250423" pp="8" l="RE1" fb="RE1" ppth="Erfurt-Bischleben|Neudietendorf|Wandersleben|Seebergen|Gotha|Bad Langensalza|Mühlhausen(Thür)|Silberhausen|Leinefelde|Heilbad Heiligenstadt|Uder|Arenshausen|Göttingen"/>
+	</s>
+	<s id="-7034382386382570262-2612250437-1">
+		<tl f="N" t="p" o="8004NT" c="RE" n="3949"/>
+		<dp pt="2612250437" pp="8" l="RE3" fb="RE3" ppth="Weimar|Jena West|Jena-Göschwitz|Stadtroda|Hermsdorf-Klosterlausnitz|Gera Hbf|Gera Süd|Ronneburg(Thür)|Nöbdenitz|Schmölln(Thür)|Lehndorf(Altenburg)|Altenburg"/>
+		<tra t="v" id="-129789006738434823" ref-from="801723695635897641-2612250437" s="a" o="p" jt="j"/>
+	</s>
+	<s id="801723695635897641-2612250437-1">
+		<tl f="N" t="p" o="8004NT" c="RE" n="3675"/>
+		<dp pt="2612250437" pp="8" l="RE3" fb="RE3" wings="-7034382386382570262-2612250437" ppth="Weimar|Jena West|Jena-Göschwitz|Stadtroda|Hermsdorf-Klosterlausnitz|Gera Hbf|Gera Süd|Ronneburg(Thür)|Nöbdenitz|Schmölln(Thür)|Gößnitz"/>
+		<tra t="v" id="-129789006738434823" ref-to="-7034382386382570262-2612250437" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-5782733407343861085-2612250455-1">
+		<tl f="N" t="p" o="RSMD" c="RE" n="74838"/>
+		<dp pt="2612250455" pp="8" l="RE10" fb="RE10" ppth="Stotternheim|Großrudestedt|Sömmerda|Leubingen|Griefstedt|Heldrungen|Bretleben|Artern|Voigtstedt|Oberröblingen|Sangerhausen|Klostermansfeld|Hettstedt|Sandersleben(Anh)|Güsten|Staßfurt|Schönebeck(Elbe)|Magdeburg-Buckau|Magdeburg Hbf"/>
+	</s>
+	<s id="2309971623879642279-2612250458-1">
+		<tl f="D" t="p" o="AMRB" c="ABR" n="74605"/>
+		<dp pt="2612250458" pp="10" l="RB20" fb="RB20" ppth="Vieselbach|Hopfgarten(Weimar)|Weimar|Oßmannstedt|Apolda|Niedertrebra|Bad Sulza|Großheringen|Bad Kösen|Naumburg(Saale)Hbf"/>
+	</s>
+</timetable>
