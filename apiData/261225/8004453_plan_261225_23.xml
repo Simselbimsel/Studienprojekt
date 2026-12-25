@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<timetable station="Oberwerrn">
+	<s id="2494658066483092128-2612252211-18">
+		<tl f="D" t="p" o="EB" c="EB" n="80705"/>
+		<ar pt="2612252335" pp="1" l="RB50" fb="RB50" ppth="Gemünden(Main)|Kleingemünden|Wolfsmünster|Gräfendorf|Michelaubrück|Weickersgrüben|Morlesau|Diebach|Hammelburg|Hammelburg Ost|Westheim-Langendorf|Elfershausen-Trimberg|Euerdorf|Bad Kissingen|Oerlenbach|Ebenhausen(Unterfr)|Poppenhausen"/>
+		<dp pt="2612252335" pp="1" l="RB50" fb="RB50" ppth="Schweinfurt Hbf"/>
+		<tra t="v" id="2607096173690782951" ref-from="-3960112851417613991-2612252239" s="a" o="p"/>
+	</s>
+	<s id="-3960112851417613991-2612252239-12">
+		<tl f="D" t="p" o="EB" c="EB" n="80763"/>
+		<ar pt="2612252335" pp="1" l="RB40" fb="RB40" wings="2494658066483092128-2612252211" ppth="Grimmenthal|Wölfershausen|Bibra|Rentwertshausen|Mellrichstadt Bf|Bad Neustadt(Saale)|Burglauer|Münnerstadt|Rottershausen|Ebenhausen(Unterfr)|Poppenhausen"/>
+		<dp pt="2612252335" pp="1" l="RB40" fb="RB40" wings="2494658066483092128-2612252211" ppth="Schweinfurt Hbf"/>
+		<tra t="v" id="2607096173690782951" ref-to="2494658066483092128-2612252211" s="a" o="p"/>
+	</s>
+	<s id="-4308194344089473191-2612252351-2">
+		<tl f="D" t="p" o="EB" c="EB" n="80704"/>
+		<ar pt="2612252356" pp="1" l="RB50" fb="RB50" ppth="Schweinfurt Hbf"/>
+		<dp pt="2612252356" pp="1" l="RB50" fb="RB50" ppth="Poppenhausen|Ebenhausen(Unterfr)|Oerlenbach|Bad Kissingen"/>
+		<tra t="v" id="-395871859802946197" ref-from="-8914746939770403373-2612252351" s="a" o="p"/>
+	</s>
+	<s id="-8914746939770403373-2612252351-2">
+		<tl f="D" t="p" o="EB" c="EB" n="80762"/>
+		<ar pt="2612252356" pp="1" l="RB40" fb="RB40" wings="-4308194344089473191-2612252351" ppth="Schweinfurt Hbf"/>
+		<dp pt="2612252356" pp="1" l="RB40" fb="RB40" wings="-4308194344089473191-2612252351" ppth="Poppenhausen|Ebenhausen(Unterfr)|Rottershausen|Münnerstadt|Burglauer|Bad Neustadt(Saale)"/>
+		<tra t="v" id="-395871859802946197" ref-to="-4308194344089473191-2612252351" s="a" o="p"/>
+	</s>
+</timetable>

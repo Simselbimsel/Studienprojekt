@@ -1,0 +1,75 @@
+<?xml version="1.0" ?>
+<timetable station="Kassel-Wilhelmshöhe">
+	<s id="564182901988402459-2612251936-18">
+		<tl t="p" o="NXRE" c="NX" n="26733"/>
+		<ar pt="2612252256" pp="8" l="RE11" fb="RE11" ppth="Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf|Mülheim(Ruhr)Hbf|Essen Hbf|Wattenscheid|Bochum Hbf|Dortmund Hbf|Kamen|Hamm(Westf)Hbf|Soest|Lippstadt|Paderborn Hbf|Altenbeken|Willebadessen|Warburg(Westf)|Hofgeismar"/>
+	</s>
+	<s id="6992012378128167215-2612252013-7">
+		<tl t="p" o="81" c="NJ" n="40491"/>
+		<ar pt="2612252255" pp="2" fb="NJ 40491" wings="-2044723357159653206-2612252013" ppth="Hamburg-Altona|Hamburg Dammtor|Hamburg Hbf|Hamburg-Harburg|Hannover Hbf|Göttingen"/>
+		<dp pt="2612252257" pp="2" fb="NJ 40491" wings="-2044723357159653206-2612252013" ppth="Würzburg Hbf|Nürnberg Hbf|Ingolstadt Hbf|München Hbf|Rosenheim|Kufstein|Wörgl Hbf|Jenbach|Innsbruck Hbf"/>
+		<tra t="v" id="4064505977223008090" ref-to="-2044723357159653206-2612252013" s="a" o="p"/>
+	</s>
+	<s id="-2044723357159653206-2612252013-7">
+		<tl t="p" o="81" c="NJ" n="491"/>
+		<ar pt="2612252255" pp="2" fb="NJ 491" ppth="Hamburg-Altona|Hamburg Dammtor|Hamburg Hbf|Hamburg-Harburg|Hannover Hbf|Göttingen"/>
+		<dp pt="2612252257" pp="2" fb="NJ 491" ppth="Würzburg Hbf|Nürnberg Hbf|München Ost|Salzburg Hbf|Wels Hbf|Linz/Donau Hbf|St.Pölten Hbf|Wien Meidling|Wien Hbf"/>
+		<tra t="v" id="4064505977223008090" ref-from="6992012378128167215-2612252013" s="a" o="p"/>
+	</s>
+	<s id="-1325812765225207559-2612252017-21">
+		<tl f="N" t="p" o="8005MW" c="RE" n="4170"/>
+		<ar pt="2612252247" pp="9" l="RE30" fb="RE30" ppth="Frankfurt(Main)Hbf|Frankfurt(Main)West|Friedberg(Hess)|Gießen|Marburg(Lahn)|Kirchhain(Bz Kassel)|Stadtallendorf|Neustadt(Kr Marburg)|Schwalmstadt-Wiera|Treysa|Schlierbach(Schwalm-Eder-Kr.)|Zimmersrode|Borken(Hess)|Singlis|Wabern(Bz Kassel)|Felsberg-Gensungen|Felsberg-Altenbrunslar|Felsberg-Wolfershausen|Edermünde-Grifte|Baunatal-Guntershausen"/>
+		<dp pt="2612252248" pp="9" l="RE30" fb="RE30" ppth="Kassel Hbf"/>
+	</s>
+	<s id="-337882987164466694-2612252105-12">
+		<tl f="N" t="p" o="800523" c="RB" n="23034"/>
+		<ar pt="2612252221" pp="4" l="RB4" fb="RB4" ppth="Korbach Hbf|Twiste|Mengeringhausen|Bad Arolsen|Külte-Wetterburg|Volkmarsen|Ehringen|Wolfhagen|Zierenberg|Ahnatal-Weimar|Vellmar-Obervellmar"/>
+	</s>
+	<s id="4643363042718558097-2612252106-14">
+		<tl f="N" t="p" o="800523" c="RB" n="23134"/>
+		<ar pt="2612252209" pp="10" l="RB39" fb="RB39" ppth="Bad Wildungen|Wega|Mandern|Ungedanken|Fritzlar|Zennern|Wabern(Bz Kassel)|Felsberg-Gensungen|Felsberg-Altenbrunslar|Felsberg-Wolfershausen|Edermünde-Grifte|Baunatal-Guntershausen|Baunatal-Rengershausen"/>
+		<dp pt="2612252210" pp="10" l="RB39" fb="RB39" ppth="Kassel Hbf"/>
+	</s>
+	<s id="4929771273437247338-2612252122-23">
+		<tl f="D" t="p" o="N4" c="CAN" n="24244"/>
+		<ar pt="2612252253" pp="9" l="RB5" fb="RB5" ppth="Fulda|Hünfeld|Burghaun(Hünfeld)|Haunetal-Neukirchen|Bad Hersfeld|Ludwigsau-Friedlos|Bebra|Lispenhausen|Rotenburg a.d. Fulda|Heinebach|Altmorschen|Malsfeld-Beiseförth|Malsfeld|Melsungen|Melsungen Bartenwetzerbrücke|Melsungen-Schwarzenberg|Melsungen-Röhrenfurth|Körle|Guxhagen|Baunatal-Guntershausen|Baunatal-Rengershausen|Kassel-Oberzwehren"/>
+		<dp pt="2612252254" pp="9" l="RB5" fb="RB5" ppth="Kassel Hbf"/>
+	</s>
+	<s id="8151805268443530523-2612252124-5">
+		<tl f="D" t="p" o="N4RE" c="CAN" n="24290"/>
+		<ar pt="2612252211" pp="9" l="RE5" fb="RE5" ppth="Bad Hersfeld|Bebra|Rotenburg a.d. Fulda|Melsungen"/>
+		<dp pt="2612252213" pp="9" l="RE5" fb="RE5" ppth="Kassel Hbf"/>
+	</s>
+	<s id="-8339371053765200766-2612252203-1">
+		<tl t="p" o="NXRE" c="NX" n="26738"/>
+		<dp pt="2612252203" pp="8" l="RE11" fb="RE11" ppth="Hofgeismar|Warburg(Westf)|Willebadessen|Altenbeken|Paderborn Hbf|Lippstadt|Soest|Hamm(Westf)Hbf"/>
+	</s>
+	<s id="3740564631610606236-2612252205-10">
+		<tl f="D" t="p" o="H4" c="RT" n="20546"/>
+		<ar pt="2612252234" pp="9" l="5" fb="RT 5" ppth="Melsungen|Melsungen Bartenwetzerbrücke|Melsungen-Schwarzenberg|Melsungen-Röhrenfurth|Körle|Guxhagen|Baunatal-Guntershausen|Baunatal-Rengershausen|Kassel-Oberzwehren"/>
+		<dp pt="2612252235" pp="9" l="5" fb="RT 5" ppth="Kassel Hbf (tief)|Scheidemannplatz, Kassel|Wilhelmsstraße/Stadtmuseum, Kassel|Rathaus/Fünffensterstraße, Kassel|Am Weinberg, Kassel|Heinrich-Heine-Straße, Kassel|Auestadion, Kassel"/>
+	</s>
+	<s id="1418941992110769546-2612252206-1">
+		<tl f="D" t="p" o="AMRE" c="ABR" n="74741"/>
+		<dp pt="2612252206" pp="4" l="RE8" fb="RE8" ppth="Hann Münden|Witzenhausen Nord|Eichenberg|Arenshausen|Uder|Heilbad Heiligenstadt|Leinefelde"/>
+	</s>
+	<s id="-516453126867102564-2612252207-8">
+		<tl f="D" t="p" o="H4" c="RT" n="20551"/>
+		<ar pt="2612252222" pp="7" l="5" fb="RT 5" ppth="Auestadion, Kassel|Heinrich-Heine-Straße, Kassel|Am Weinberg, Kassel|Rathaus/Fünffensterstraße, Kassel|Wilhelmsstraße/Stadtmuseum, Kassel|Scheidemannplatz, Kassel|Kassel Hbf (tief)"/>
+		<dp pt="2612252224" pp="7" l="5" fb="RT 5" ppth="Kassel-Oberzwehren|Baunatal-Rengershausen|Baunatal-Guntershausen|Guxhagen|Körle|Melsungen-Röhrenfurth|Melsungen-Schwarzenberg|Melsungen Bartenwetzerbrücke|Melsungen"/>
+	</s>
+	<s id="-4492643767622412434-2612252211-2">
+		<tl f="D" t="p" o="N4" c="CAN" n="24249"/>
+		<ar pt="2612252215" pp="7" l="RB5" fb="RB5" ppth="Kassel Hbf"/>
+		<dp pt="2612252215" pp="7" l="RB5" fb="RB5" ppth="Guxhagen|Melsungen|Malsfeld|Malsfeld-Beiseförth|Altmorschen|Heinebach|Rotenburg a.d. Fulda|Lispenhausen|Bebra|Ludwigsau-Friedlos|Bad Hersfeld"/>
+	</s>
+	<s id="5615478958208041556-2612252223-2">
+		<tl f="N" t="p" o="8005MW" c="RE" n="4175"/>
+		<ar pt="2612252228" pp="7" l="RE30" fb="RE30" ppth="Kassel Hbf"/>
+		<dp pt="2612252229" pp="7" l="RE30" fb="RE30" ppth="Edermünde-Grifte|Felsberg-Gensungen|Wabern(Bz Kassel)|Borken(Hess)|Treysa|Neustadt(Kr Marburg)|Stadtallendorf|Kirchhain(Bz Kassel)|Cölbe|Marburg(Lahn)|Marburg Süd|Niederwalgern|Fronhausen(Lahn)|Lollar|Gießen|Großen Linden|Lang Göns|Kirch Göns|Butzbach|Ostheim(b Butzbach)|Bad Nauheim|Friedberg(Hess)|Bad Vilbel|Frankfurt(Main)West|Frankfurt(Main)Hbf"/>
+	</s>
+	<s id="7653514664539111059-2612252241-1">
+		<tl f="N" t="p" o="800523" c="RB" n="23035"/>
+		<dp pt="2612252241" pp="4" l="RB4" fb="RB4" ppth="Vellmar-Obervellmar|Ahnatal-Weimar|Zierenberg|Wolfhagen|Ehringen|Volkmarsen|Külte-Wetterburg|Bad Arolsen|Mengeringhausen|Twiste|Korbach Hbf"/>
+	</s>
+</timetable>
