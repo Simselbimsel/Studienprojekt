@@ -1,0 +1,35 @@
+<?xml version="1.0" ?>
+<timetable station="Kulmbach">
+	<s id="-6289128948796429498-2612291405-9">
+		<tl f="N" t="p" o="800759" c="RE" n="3441"/>
+		<ar pt="2612291535" pp="3" l="RE38" fb="RE38" ppth="Nürnberg Hbf|Hersbruck(r Pegnitz)|Pegnitz|Creußen(Oberfr)|Bayreuth Hbf|Trebgast|Neuenmarkt-Wirsberg|Untersteinach(b Stadtsteinach)"/>
+		<dp pt="2612291536" pp="3" l="RE38" fb="RE38" ppth="Burgkunstadt|Lichtenfels|Bamberg"/>
+	</s>
+	<s id="-2563033253220553536-2612291437-9">
+		<tl f="D" t="p" o="A9" c="ag" n="84618"/>
+		<ar pt="2612291509" pp="3" l="RB24" fb="RB24" ppth="Bayreuth Hbf|Bindlach|Ramsenthal|Harsdorf|Trebgast|Neuenmarkt-Wirsberg|Ludwigschorgast|Untersteinach(b Stadtsteinach)"/>
+		<dp pt="2612291510" pp="3" l="RB24" fb="RB24" ppth="Mainleus|Mainroth|Burgkunstadt|Hochstadt-Marktzeuln|Lichtenfels|Schney|Ebersdorf(b Coburg)|Grub am Forst|Creidlitz|Coburg"/>
+	</s>
+	<s id="6448386224925532697-2612291446-5">
+		<tl f="N" t="p" o="800759" c="RE" n="3009"/>
+		<ar pt="2612291525" pp="2" l="RE35" fb="RE35" ppth="Bamberg|Lichtenfels|Hochstadt-Marktzeuln|Burgkunstadt"/>
+		<dp pt="2612291526" pp="2" l="RE35" fb="RE35" ppth="Neuenmarkt-Wirsberg|Marktschorgast|Stammbach|Münchberg|Schwarzenbach(Saale)|Hof Hbf"/>
+		<tra t="v" id="8120226095252034231" ref-from="-4476692342612945088-2612291507" s="a" o="p"/>
+	</s>
+	<s id="-4476692342612945088-2612291507-4">
+		<tl f="N" t="p" o="800759" c="RE" n="3408"/>
+		<ar pt="2612291525" pp="2" l="RE32" fb="RE32" wings="6448386224925532697-2612291446" ppth="Lichtenfels|Hochstadt-Marktzeuln|Burgkunstadt"/>
+		<dp pt="2612291526" pp="2" l="RE32" fb="RE32" wings="6448386224925532697-2612291446" ppth="Neuenmarkt-Wirsberg|Bayreuth Hbf|Pegnitz|Hersbruck(r Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="8120226095252034231" ref-to="6448386224925532697-2612291446" s="a" o="p"/>
+	</s>
+	<s id="4115361989546708555-2612291509-11">
+		<tl f="D" t="p" o="A9" c="ag" n="84609"/>
+		<ar pt="2612291558" pp="2" l="RB24" fb="RB24" ppth="Coburg|Creidlitz|Grub am Forst|Ebersdorf(b Coburg)|Schney|Lichtenfels|Hochstadt-Marktzeuln|Burgkunstadt|Mainroth|Mainleus"/>
+		<dp pt="2612291558" pp="2" l="RB24" fb="RB24" ppth="Untersteinach(b Stadtsteinach)|Ludwigschorgast|Neuenmarkt-Wirsberg|Trebgast|Harsdorf|Ramsenthal|Bindlach|Bayreuth Hbf"/>
+	</s>
+	<s id="7957268565668164216-2612291528-9">
+		<tl f="D" t="p" o="A9" c="ag" n="84620"/>
+		<ar pt="2612291558" pp="3" l="RB24" fb="RB24" ppth="Bayreuth Hbf|Bindlach|Ramsenthal|Harsdorf|Trebgast|Neuenmarkt-Wirsberg|Ludwigschorgast|Untersteinach(b Stadtsteinach)"/>
+		<dp pt="2612291559" pp="3" l="RB24" fb="RB24" ppth="Mainleus|Mainroth|Burgkunstadt|Hochstadt-Marktzeuln|Lichtenfels|Schney|Ebersdorf(b Coburg)|Grub am Forst|Creidlitz|Coburg"/>
+	</s>
+</timetable>

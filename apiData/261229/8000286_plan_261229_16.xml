@@ -1,0 +1,115 @@
+<?xml version="1.0" ?>
+<timetable station="Oberhausen Hbf">
+	<s id="2365295347556932492-2612291416-21">
+		<tl t="p" o="NXRE" c="NX" n="28522"/>
+		<ar pt="2612291626" pp="9" l="RE5" fb="RE5" ppth="Koblenz Hbf|Koblenz Stadtmitte|Andernach|Bad Breisig|Sinzig(Rhein)|Remagen|Oberwinter|Bonn-Bad Godesberg|Bonn UN Campus|Bonn Hbf|Brühl|Köln Süd|Köln Hbf|Köln Messe/Deutz|Köln-Mülheim|Leverkusen Mitte|Düsseldorf-Benrath|Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf"/>
+		<dp pt="2612291627" pp="9" l="RE5" fb="RE5" ppth="Oberhausen-Sterkrade|Oberhausen-Holten|Dinslaken|Voerde(Niederrhein)|Friedrichsfeld(Niederrhein)|Wesel"/>
+	</s>
+	<s id="7368065191539910329-2612291445-17">
+		<tl f="D" t="p" o="R4NRN" c="VIA" n="20027"/>
+		<ar pt="2612291607" pp="12" l="RE19" fb="RE19" wings="-3466705818574826286-2612291515" ppth="Arnhem Centraal|Zevenaar|Emmerich-Elten|Emmerich|Praest|Millingen(b Rees)|Empel-Rees|Haldern(Rheinl)|Mehrhoog|Wesel Feldmark|Wesel|Friedrichsfeld(Niederrhein)|Voerde(Niederrhein)|Dinslaken|Oberhausen-Holten|Oberhausen-Sterkrade"/>
+		<dp pt="2612291608" pp="12" l="RE19" fb="RE19" wings="-3466705818574826286-2612291515" ppth="Duisburg Hbf|Düsseldorf Flughafen|Düsseldorf Hbf"/>
+		<tra t="v" id="-1628421303307012315" ref-to="-3466705818574826286-2612291515" s="a" o="p"/>
+	</s>
+	<s id="-8865037264866325956-2612291505-3">
+		<tl t="p" o="R4NRN" c="Bus" n="3054"/>
+		<ar pt="2612291605" pp="" l="SEV 3" fb="Bus SEV 3" ppth="Herne-Wanne-Eickel Hbf|Gelsenkirchen Hbf"/>
+	</s>
+	<s id="3420579225767693137-2612291509-11">
+		<tl f="N" t="p" o="8003L1" c="RE" n="30991"/>
+		<ar pt="2612291605" pp="9" l="RE49" fb="RE49" ppth="Wuppertal Hbf|Wuppertal-Vohwinkel|Velbert-Neviges|Velbert-Langenberg|Essen-Kupferdreh|Essen-Steele|Essen Hbf|Essen West|Mülheim(Ruhr)Hbf|Mülheim(Ruhr)Styrum"/>
+		<dp pt="2612291608" pp="9" l="RE49" fb="RE49" ppth="Oberhausen-Sterkrade|Oberhausen-Holten|Dinslaken|Voerde(Niederrhein)|Friedrichsfeld(Niederrhein)|Wesel"/>
+	</s>
+	<s id="-3466705818574826286-2612291515-12">
+		<tl f="D" t="p" o="R4NRN" c="VIA" n="77027"/>
+		<ar pt="2612291607" pp="12" l="RE19" fb="RE19" ppth="Bocholt|Bocholt-Mussum|Hamminkeln-Dingden|Hamminkeln|Wesel-Blumenkamp|Wesel|Friedrichsfeld(Niederrhein)|Voerde(Niederrhein)|Dinslaken|Oberhausen-Holten|Oberhausen-Sterkrade"/>
+		<dp pt="2612291608" pp="12" l="RE19" fb="RE19" ppth="Duisburg Hbf|Düsseldorf Flughafen|Düsseldorf Hbf"/>
+		<tra t="v" id="-1628421303307012315" ref-from="7368065191539910329-2612291445" s="a" o="p"/>
+	</s>
+	<s id="5552502731675038330-2612291533-13">
+		<tl f="S" t="p" o="8003L1" c="S" n="30349"/>
+		<ar pt="2612291614" pp="11" l="S3" fb="S3" ppth="Hattingen(Ruhr) Mitte|Hattingen(Ruhr)|Bochum-Dahlhausen|Essen-Horst|Essen-Steele Ost|Essen-Steele|Essen Hbf|Essen West|Essen-Frohnhausen|Mülheim(Ruhr)Hbf|Mülheim(Ruhr)West|Mülheim(Ruhr)Styrum"/>
+	</s>
+	<s id="7687216402469774191-2612291535-3">
+		<tl t="p" o="R4NRN" c="Bus" n="3056"/>
+		<ar pt="2612291635" pp="" l="SEV 3" fb="Bus SEV 3" ppth="Herne-Wanne-Eickel Hbf|Gelsenkirchen Hbf"/>
+	</s>
+	<s id="8187582116097718743-2612291546-4">
+		<tl f="F" t="p" o="80" c="IC" n="2008"/>
+		<ar pt="2612291641" pp="13" fb="IC 2008" ppth="Köln Hbf|Düsseldorf Hbf|Duisburg Hbf"/>
+		<dp pt="2612291643" pp="13" fb="IC 2008" ppth="Recklinghausen Hbf|Münster(Westf)Hbf|Rheine|Lingen(Ems)|Meppen|Papenburg(Ems)|Leer(Ostfriesl)|Emden Hbf"/>
+	</s>
+	<s id="5885051985978933933-2612291547-4">
+		<tl t="p" o="TDRR" c="RRB" n="26663"/>
+		<ar pt="2612291612" pp="9" l="RE44" fb="RE44" ppth="Moers|Rheinhausen|Duisburg Hbf"/>
+		<dp pt="2612291613" pp="9" l="RE44" fb="RE44" ppth="Oberhausen-Osterfeld Süd|Bottrop-Vonderort|Bottrop Hbf"/>
+	</s>
+	<s id="-2515752580595942249-2612291601-1">
+		<tl t="p" o="TDRR" c="RRB" n="28264"/>
+		<dp pt="2612291601" pp="15" l="RB36" fb="RB36" ppth="Duisburg-Obermeiderich|Duisburg-Meiderich Ost|Duisburg-Meiderich Süd|Duisburg-Ruhrort"/>
+	</s>
+	<s id="-4587362587279246444-2612291603-13">
+		<tl f="S" t="p" o="8003L1" c="S" n="30351"/>
+		<ar pt="2612291644" pp="10" l="S3" fb="S3" ppth="Hattingen(Ruhr) Mitte|Hattingen(Ruhr)|Bochum-Dahlhausen|Essen-Horst|Essen-Steele Ost|Essen-Steele|Essen Hbf|Essen West|Essen-Frohnhausen|Mülheim(Ruhr)Hbf|Mülheim(Ruhr)West|Mülheim(Ruhr)Styrum"/>
+	</s>
+	<s id="203336033999008490-2612291611-5">
+		<tl t="p" o="NXRE" c="NX" n="28525"/>
+		<ar pt="2612291632" pp="13" l="RE5" fb="RE5" ppth="Wesel|Voerde(Niederrhein)|Dinslaken|Oberhausen-Sterkrade"/>
+		<dp pt="2612291633" pp="13" l="RE5" fb="RE5" ppth="Duisburg Hbf|Düsseldorf Flughafen|Düsseldorf Hbf|Düsseldorf-Benrath|Leverkusen Mitte|Köln-Mülheim|Köln Messe/Deutz|Köln Hbf|Köln Süd|Brühl|Bonn Hbf|Bonn UN Campus|Bonn-Bad Godesberg|Oberwinter|Remagen|Sinzig(Rhein)|Bad Breisig|Andernach|Koblenz Stadtmitte|Koblenz Hbf"/>
+	</s>
+	<s id="-8655643317284911096-2612291612-4">
+		<tl f="D" t="p" o="R4NRN" c="VIA" n="20044"/>
+		<ar pt="2612291638" pp="9" l="RE19" fb="RE19" ppth="Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf"/>
+		<dp pt="2612291639" pp="9" l="RE19" fb="RE19" ppth="Oberhausen-Sterkrade|Oberhausen-Holten|Dinslaken|Voerde(Niederrhein)|Friedrichsfeld(Niederrhein)|Wesel|Wesel Feldmark|Mehrhoog|Haldern(Rheinl)|Empel-Rees|Millingen(b Rees)|Praest|Emmerich"/>
+	</s>
+	<s id="835770356798258472-2612291616-5">
+		<tl t="p" o="TDRR" c="RRB" n="28291"/>
+		<ar pt="2612291628" pp="15" l="RB36" fb="RB36" ppth="Duisburg-Ruhrort|Duisburg-Meiderich Süd|Duisburg-Meiderich Ost|Duisburg-Obermeiderich"/>
+	</s>
+	<s id="696406916473024119-2612291617-1">
+		<tl f="S" t="p" o="8003L1" c="S" n="30350"/>
+		<dp pt="2612291617" pp="10" l="S3" fb="S3" ppth="Mülheim(Ruhr)Styrum|Mülheim(Ruhr)West|Mülheim(Ruhr)Hbf|Essen-Frohnhausen|Essen West|Essen Hbf|Essen-Steele|Essen-Steele Ost|Essen-Horst|Bochum-Dahlhausen|Hattingen(Ruhr)|Hattingen(Ruhr) Mitte"/>
+	</s>
+	<s id="8712942003108767065-2612291625-1">
+		<tl t="p" o="R4NRN" c="Bus" n="3059"/>
+		<dp pt="2612291625" pp="" l="SEV 3" fb="Bus SEV 3" ppth="Gelsenkirchen Hbf|Herne-Wanne-Eickel Hbf"/>
+	</s>
+	<s id="75920702690070939-2612291626-4">
+		<tl f="D" t="p" o="R4NRN" c="VIA" n="77028"/>
+		<ar pt="2612291650" pp="9" l="RE19" fb="RE19" wings="2954819642477782247-2612291626" ppth="Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf"/>
+		<dp pt="2612291651" pp="9" l="RE19" fb="RE19" wings="2954819642477782247-2612291626" ppth="Oberhausen-Sterkrade|Oberhausen-Holten|Dinslaken|Voerde(Niederrhein)|Friedrichsfeld(Niederrhein)|Wesel|Wesel-Blumenkamp|Hamminkeln|Hamminkeln-Dingden|Bocholt-Mussum|Bocholt"/>
+		<tra t="v" id="4187591924703547345" ref-to="2954819642477782247-2612291626" s="a" o="p"/>
+	</s>
+	<s id="2954819642477782247-2612291626-4">
+		<tl f="D" t="p" o="R4NRN" c="VIA" n="20028"/>
+		<ar pt="2612291650" pp="9" l="RE19" fb="RE19" ppth="Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf"/>
+		<dp pt="2612291651" pp="9" l="RE19" fb="RE19" ppth="Oberhausen-Sterkrade|Oberhausen-Holten|Dinslaken|Voerde(Niederrhein)|Friedrichsfeld(Niederrhein)|Wesel|Wesel Feldmark|Mehrhoog|Haldern(Rheinl)|Empel-Rees|Millingen(b Rees)|Praest|Emmerich|Emmerich-Elten|Zevenaar|Arnhem Centraal"/>
+		<tra t="v" id="4187591924703547345" ref-from="75920702690070939-2612291626" s="a" o="p"/>
+	</s>
+	<s id="4811742214774169650-2612291627-7">
+		<tl f="N" t="p" o="8003L1" c="RE" n="30992"/>
+		<ar pt="2612291651" pp="12" l="RE49" fb="RE49" ppth="Wesel|Friedrichsfeld(Niederrhein)|Voerde(Niederrhein)|Dinslaken|Oberhausen-Holten|Oberhausen-Sterkrade"/>
+		<dp pt="2612291654" pp="12" l="RE49" fb="RE49" ppth="Mülheim(Ruhr)Styrum|Mülheim(Ruhr)Hbf|Essen West|Essen Hbf|Essen-Steele|Essen-Kupferdreh|Velbert-Langenberg|Velbert-Neviges|Wuppertal-Vohwinkel|Wuppertal Hbf"/>
+	</s>
+	<s id="-2892905712971008009-2612291631-1">
+		<tl t="p" o="TDRR" c="RRB" n="28257"/>
+		<dp pt="2612291631" pp="15" l="RB36" fb="RB36" ppth="Duisburg-Obermeiderich|Duisburg-Meiderich Ost|Duisburg-Meiderich Süd|Duisburg-Ruhrort"/>
+	</s>
+	<s id="-316269350495045722-2612291632-4">
+		<tl t="p" o="TDRR" c="RRB" n="26662"/>
+		<ar pt="2612291643" pp="12" l="RE44" fb="RE44" ppth="Bottrop Hbf|Bottrop-Vonderort|Oberhausen-Osterfeld Süd"/>
+		<dp pt="2612291646" pp="12" l="RE44" fb="RE44" ppth="Duisburg Hbf|Rheinhausen|Moers"/>
+	</s>
+	<s id="-6927974490264626272-2612291646-5">
+		<tl t="p" o="TDRR" c="RRB" n="56960"/>
+		<ar pt="2612291658" pp="15" l="RB36" fb="RB36" ppth="Duisburg-Ruhrort|Duisburg-Meiderich Süd|Duisburg-Meiderich Ost|Duisburg-Obermeiderich"/>
+	</s>
+	<s id="-3565321146945399269-2612291647-1">
+		<tl f="S" t="p" o="8003L1" c="S" n="30352"/>
+		<dp pt="2612291647" pp="11" l="S3" fb="S3" ppth="Mülheim(Ruhr)Styrum|Mülheim(Ruhr)West|Mülheim(Ruhr)Hbf|Essen-Frohnhausen|Essen West|Essen Hbf|Essen-Steele|Essen-Steele Ost|Essen-Horst|Bochum-Dahlhausen|Hattingen(Ruhr)|Hattingen(Ruhr) Mitte"/>
+	</s>
+	<s id="-7528157776389683672-2612291655-1">
+		<tl t="p" o="R4NRN" c="Bus" n="3061"/>
+		<dp pt="2612291655" pp="" l="SEV 3" fb="Bus SEV 3" ppth="Gelsenkirchen Hbf|Herne-Wanne-Eickel Hbf"/>
+	</s>
+</timetable>
