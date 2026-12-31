@@ -1,0 +1,82 @@
+<?xml version="1.0" ?>
+<timetable station="Singen(Hohentwiel)">
+	<s id="-3907436198245885347-2612311408-19">
+		<tl f="N" t="p" o="800647" c="RE" n="4727"/>
+		<ar pt="2612311650" pp="2" l="RE2" fb="RE2" ppth="Karlsruhe Hbf|Rastatt|Baden-Baden|Bühl(Baden)|Achern|Renchen|Appenweier|Offenburg|Gengenbach|Haslach|Hausach|Hornberg(Schwarzw)|Triberg|St Georgen(Schwarzw)|Villingen(Schwarzw)|Donaueschingen|Immendingen|Engen"/>
+		<dp pt="2612311652" pp="2" l="RE2" fb="RE2" ppth="Radolfzell|Allensbach|Konstanz-Petershausen|Konstanz"/>
+	</s>
+	<s id="-5717473498255830631-2612311416-9">
+		<tl f="N" t="p" o="NZ" c="RE" n="51089"/>
+		<ar pt="2612311625" pp="3" l="IC87" fb="RE IC87" wings="-3595564124556244845-2612311416" ppth="Stuttgart Hbf|Böblingen|Horb|Sulz(Neckar)|Oberndorf(Neckar)|Rottweil|Spaichingen|Tuttlingen"/>
+		<tra t="v" id="573382140660033092" ref-to="-3595564124556244845-2612311416" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-3595564124556244845-2612311416-9">
+		<tl f="F" t="p" o="80" c="IC" n="1089"/>
+		<ar pt="2612311625" pp="3" fb="IC 1089" ppth="Stuttgart Hbf|Böblingen|Horb|Sulz(Neckar)|Oberndorf(Neckar)|Rottweil|Spaichingen|Tuttlingen"/>
+		<dp pt="2612311632" pp="3" fb="IC 1089" ppth="Schaffhausen|Zürich HB"/>
+		<tra t="v" id="573382140660033092" ref-from="-5717473498255830631-2612311416" s="a" o="p" jt="s"/>
+	</s>
+	<s id="4423717248937301817-2612311537-3">
+		<tl f="F" t="p" o="85" c="IC" n="484"/>
+		<ar pt="2612311629" pp="4" fb="IC 484" ppth="Zürich HB|Schaffhausen"/>
+		<dp pt="2612311635" pp="4" fb="IC 484" ppth="Engen|Tuttlingen|Rottweil|Oberndorf(Neckar)|Sulz(Neckar)|Horb|Böblingen|Stuttgart Hbf"/>
+	</s>
+	<s id="980187935584430140-2612311539-5">
+		<tl f="N" t="p" o="800647" c="RE" n="4728"/>
+		<ar pt="2612311603" pp="1" l="RE2" fb="RE2" ppth="Konstanz|Konstanz-Petershausen|Allensbach|Radolfzell"/>
+		<dp pt="2612311606" pp="1" l="RE2" fb="RE2" ppth="Engen|Immendingen|Donaueschingen|Villingen(Schwarzw)|St Georgen(Schwarzw)|Triberg|Hornberg(Schwarzw)|Hausach|Haslach|Biberach(Baden)|Offenburg|Appenweier|Renchen|Achern|Bühl(Baden)|Baden-Baden|Rastatt|Karlsruhe Hbf"/>
+	</s>
+	<s id="1810114998467052377-2612311544-3">
+		<tl f="N" t="p" o="800693" c="RE" n="3063"/>
+		<ar pt="2612311614" pp="6" l="RE3" fb="RE3" ppth="Erzingen(Baden)|Schaffhausen"/>
+	</s>
+	<s id="-3972606097663925887-2612311548-5">
+		<tl t="p" o="L701" c="SBB" n="87693"/>
+		<ar pt="2612311601" pp="2" l="S6" fb="S6" ppth="Engen|Welschingen-Neuhausen|Mühlhausen(b Engen)|Singen Landesgartenschau"/>
+		<dp pt="2612311602" pp="2" l="S6" fb="S6" ppth="Singen Industriegebiet|Böhringen-Rickelshausen|Radolfzell|Markelfingen|Allensbach|Hegne|Reichenau(Baden)|Konstanz-Wollmatingen|Konstanz-Fürstenberg|Konstanz-Petershausen|Konstanz"/>
+	</s>
+	<s id="3455853333124838104-2612311553-12">
+		<tl t="p" o="L701" c="SBB" n="87696"/>
+		<ar pt="2612311626" pp="1" l="S6" fb="S6" ppth="Konstanz|Konstanz-Petershausen|Konstanz-Fürstenberg|Konstanz-Wollmatingen|Reichenau(Baden)|Hegne|Allensbach|Markelfingen|Radolfzell|Böhringen-Rickelshausen|Singen Industriegebiet"/>
+		<dp pt="2612311628" pp="1" l="S6" fb="S6" ppth="Singen Landesgartenschau|Mühlhausen(b Engen)|Welschingen-Neuhausen|Engen"/>
+	</s>
+	<s id="7010243398985549078-2612311606-1">
+		<tl t="p" o="L7" c="SBB" n="19742"/>
+		<dp pt="2612311606" pp="3" l="S62" fb="S62" ppth="Gottmadingen|Bietingen|Thayngen|Herblingen|Schaffhausen"/>
+	</s>
+	<s id="-6553953484066231179-2612311607-6">
+		<tl t="p" o="85L7" c="SBB" n="19743"/>
+		<ar pt="2612311625" pp="5F" l="S62" fb="S62" ppth="Schaffhausen|Herblingen|Thayngen|Bietingen|Gottmadingen"/>
+	</s>
+	<s id="695530924820133940-2612311618-5">
+		<tl t="p" o="L701" c="SBB" n="87695"/>
+		<ar pt="2612311631" pp="2" l="S6" fb="S6" ppth="Engen|Welschingen-Neuhausen|Mühlhausen(b Engen)|Singen Landesgartenschau"/>
+		<dp pt="2612311632" pp="2" l="S6" fb="S6" ppth="Singen Industriegebiet|Böhringen-Rickelshausen|Radolfzell|Markelfingen|Allensbach|Hegne|Reichenau(Baden)|Konstanz-Wollmatingen|Konstanz-Fürstenberg|Konstanz-Petershausen|Konstanz"/>
+	</s>
+	<s id="8815768168071699171-2612311618-4">
+		<tl f="N" t="p" o="8006D6" c="RE" n="22976"/>
+		<ar pt="2612311647" pp="1" l="RE87" fb="RE87" ppth="Konstanz|Allensbach|Radolfzell"/>
+		<dp pt="2612311649" pp="1" l="RE87" fb="RE87" ppth="Tuttlingen|Horb|Herrenberg|Böblingen|Stuttgart-Vaihingen|Stuttgart Hbf"/>
+	</s>
+	<s id="488474029793351365-2612311623-12">
+		<tl t="p" o="L701" c="SBB" n="87698"/>
+		<ar pt="2612311656" pp="1" l="S6" fb="S6" ppth="Konstanz|Konstanz-Petershausen|Konstanz-Fürstenberg|Konstanz-Wollmatingen|Reichenau(Baden)|Hegne|Allensbach|Markelfingen|Radolfzell|Böhringen-Rickelshausen|Singen Industriegebiet"/>
+		<dp pt="2612311658" pp="1" l="S6" fb="S6" ppth="Singen Landesgartenschau|Mühlhausen(b Engen)|Welschingen-Neuhausen|Engen"/>
+	</s>
+	<s id="-4788511440083209511-2612311635-1">
+		<tl f="N" t="p" o="NZ" c="RE" n="50484"/>
+		<dp pt="2612311635" pp="4" l="IC87" fb="RE IC87" ppth="Engen|Tuttlingen|Rottweil|Oberndorf(Neckar)|Sulz(Neckar)|Horb|Böblingen|Stuttgart Hbf"/>
+	</s>
+	<s id="-1174151868396960446-2612311636-1">
+		<tl t="p" o="L7" c="SBB" n="19744"/>
+		<dp pt="2612311636" pp="5" l="S62" fb="S62" ppth="Gottmadingen|Bietingen|Thayngen|Herblingen|Schaffhausen"/>
+	</s>
+	<s id="3499023541339831732-2612311637-6">
+		<tl t="p" o="85L7" c="SBB" n="19745"/>
+		<ar pt="2612311655" pp="3" l="S62" fb="S62" ppth="Schaffhausen|Herblingen|Thayngen|Bietingen|Gottmadingen"/>
+	</s>
+	<s id="-5346212332456442444-2612311645-1">
+		<tl f="N" t="p" o="800693" c="RE" n="3062"/>
+		<dp pt="2612311645" pp="6" l="RE3" fb="RE3" ppth="Schaffhausen|Erzingen(Baden)"/>
+	</s>
+</timetable>

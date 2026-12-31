@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+<timetable station="Kirchenlaibach">
+	<s id="-8344201731711466155-2612311316-13">
+		<tl f="D" t="p" o="A9" c="ag" n="84568"/>
+		<ar pt="2612311418" pp="2" l="RB39" fb="RB39" ppth="Hof Hbf|Oberkotzau|Martinlamitz|Kirchenlamitz Ost|Marktleuthen|Röslau|Wunsiedel-Holenbrunn|Marktredwitz|Waldershof|Neusorg|Immenreuth|Haidenaab-Göppmannsbühl"/>
+		<dp pt="2612311420" pp="2" l="RB39" fb="RB39" ppth="Seybothenreuth|Stockau|Bayreuth Hbf"/>
+	</s>
+	<s id="-4944361860649364038-2612311334-10">
+		<tl f="D" t="p" o="A9" c="ag" n="84655"/>
+		<ar pt="2612311419" pp="3" l="RB34" fb="RB34" ppth="Weidenberg|Görschnitz|Untersteinach(Bayr)|Döhlau|Friedrichsthal(b Bayreuth)|Laineck|Bayreuth-St Georgen|Bayreuth Hbf|Seybothenreuth"/>
+		<dp pt="2612311422" pp="3" l="RB34" fb="RB34" ppth="Kemnath-Neustadt|Trabitz|Pressath|Schwarzenbach(b Pressath)|Weiden(Oberpf)"/>
+	</s>
+	<s id="154608193161084763-2612311337-4">
+		<tl f="N" t="p" o="800759" c="RE" n="3829"/>
+		<ar pt="2612311433" pp="5" l="RE31" fb="RE31" ppth="Nürnberg Hbf|Neuhaus(Pegnitz)|Pegnitz"/>
+		<dp pt="2612311434" pp="5" l="RE31" fb="RE31" ppth="Marktredwitz"/>
+	</s>
+	<s id="-5263079976492205586-2612311337-4">
+		<tl f="N" t="p" o="800759" c="RE" n="5286"/>
+		<ar pt="2612311424" pp="2" l="RE33" fb="RE33" ppth="Cheb|Schirnding|Marktredwitz"/>
+		<dp pt="2612311425" pp="2" l="RE33" fb="RE33" ppth="Pegnitz|Neuhaus(Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="5756342863305122271" ref-from="8774871612853607255-2612311340" s="a" o="p"/>
+	</s>
+	<s id="8774871612853607255-2612311340-4">
+		<tl f="N" t="p" o="800759" c="RE" n="4886"/>
+		<ar pt="2612311424" pp="2" l="RE31" fb="RE31" wings="-5263079976492205586-2612311337" ppth="Hof Hbf|Oberkotzau|Marktredwitz"/>
+		<dp pt="2612311425" pp="2" l="RE31" fb="RE31" wings="-5263079976492205586-2612311337" ppth="Pegnitz|Neuhaus(Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="5756342863305122271" ref-to="-5263079976492205586-2612311337" s="a" o="p"/>
+	</s>
+	<s id="2772847056538868493-2612311406-6">
+		<tl f="D" t="p" o="A9" c="ag" n="84656"/>
+		<ar pt="2612311438" pp="5" l="RB34" fb="RB34" ppth="Weiden(Oberpf)|Schwarzenbach(b Pressath)|Pressath|Trabitz|Kemnath-Neustadt"/>
+		<dp pt="2612311441" pp="5" l="RB34" fb="RB34" ppth="Seybothenreuth|Bayreuth Hbf"/>
+	</s>
+	<s id="2345113868378472522-2612311419-3">
+		<tl f="D" t="p" o="A9" c="ag" n="84565"/>
+		<ar pt="2612311440" pp="4" l="RB39" fb="RB39" ppth="Bayreuth Hbf|Stockau"/>
+		<dp pt="2612311441" pp="4" l="RB39" fb="RB39" ppth="Haidenaab-Göppmannsbühl|Immenreuth|Neusorg|Waldershof|Marktredwitz|Wunsiedel-Holenbrunn|Röslau|Marktleuthen|Kirchenlamitz Ost|Martinlamitz|Oberkotzau|Hof Hbf"/>
+	</s>
+</timetable>

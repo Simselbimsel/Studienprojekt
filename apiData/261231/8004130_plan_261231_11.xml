@@ -1,0 +1,99 @@
+<?xml version="1.0" ?>
+<timetable station="München Harras">
+	<s id="-8111314385988440417-2612311003-13">
+		<tl f="D" t="p" o="T8" c="BRB" n="77372"/>
+		<ar pt="2612311124" pp="1" l="RB55" fb="RB55" ppth="Bayrischzell|Osterhofen(Oberbay)|Geitau|Fischbachau|Fischhausen-Neuhaus|Schliersee|Hausham|Agatharied|Miesbach|Darching|Holzkirchen|München-Solln"/>
+		<dp pt="2612311125" pp="1" l="RB55" fb="RB55" ppth="München Donnersbergerbrücke|München Hbf Gl.27-36"/>
+		<tra t="v" id="3692314856221088957" ref-from="7284432082356221080-2612311017" s="a" o="p"/>
+	</s>
+	<s id="7284432082356221080-2612311017-10">
+		<tl f="D" t="p" o="T8" c="BRB" n="86872"/>
+		<ar pt="2612311124" pp="1" l="RB56" fb="RB56" wings="-8111314385988440417-2612311003|-7391317134289006705-2612311022" ppth="Lenggries|Obergries|Gaißach|Bad Tölz|Reichersbeuern|Schaftlach|Warngau|Holzkirchen|München-Solln"/>
+		<dp pt="2612311125" pp="1" l="RB56" fb="RB56" wings="-8111314385988440417-2612311003|-7391317134289006705-2612311022" ppth="München Donnersbergerbrücke|München Hbf Gl.27-36"/>
+		<tra t="v" id="-3469067302524600373" ref-to="-7391317134289006705-2612311022" s="a" o="p"/>
+		<tra t="v" id="-1625661515678550370" ref-to="-7391317134289006705-2612311022" s="a" o="p"/>
+		<tra t="v" id="3692314856221088957" ref-to="-8111314385988440417-2612311003" s="a" o="p"/>
+	</s>
+	<s id="-7391317134289006705-2612311022-9">
+		<tl f="D" t="p" o="T8" c="BRB" n="86972"/>
+		<ar pt="2612311124" pp="1" l="RB57" fb="RB57" ppth="Tegernsee|Gmund(Tegernsee)|Finsterwald|Moosrain|Schaftlach|Warngau|Holzkirchen|München-Solln"/>
+		<dp pt="2612311125" pp="1" l="RB57" fb="RB57" ppth="München Donnersbergerbrücke|München Hbf Gl.27-36"/>
+		<tra t="v" id="-3469067302524600373" ref-from="7284432082356221080-2612311017" s="a" o="p"/>
+		<tra t="v" id="-1625661515678550370" ref-from="7284432082356221080-2612311017" s="a" o="p"/>
+	</s>
+	<s id="-4843070226012423871-2612311043-13">
+		<tl f="S" t="p" o="800725" c="S" n="6751"/>
+		<ar pt="2612311117" pp="1" l="S7" fb="S7" ppth="Wolfratshausen|Icking|Ebenhausen-Schäftlarn|Hohenschäftlarn|Baierbrunn|Buchenhain|Höllriegelskreuth|Pullach|Großhesselohe Isartalbf|München-Solln|München Siemenswerke|München-Mittersendling"/>
+		<dp pt="2612311117" pp="1" l="S7" fb="S7" ppth="München Heimeranplatz|München Donnersbergerbrücke|München Hbf Gl.27-36"/>
+	</s>
+	<s id="-6944681108102842441-2612311047-10">
+		<tl f="D" t="p" o="T8" c="BRB" n="86874"/>
+		<ar pt="2612311147" pp="1" l="RB56" fb="RB56" wings="8712429822744676433-2612311052" ppth="Lenggries|Obergries|Gaißach|Bad Tölz|Reichersbeuern|Schaftlach|Warngau|Holzkirchen|München-Solln"/>
+		<dp pt="2612311148" pp="1" l="RB56" fb="RB56" wings="8712429822744676433-2612311052" ppth="München Donnersbergerbrücke|München Hbf Gl.27-36"/>
+		<tra t="v" id="-5003233719255011508" ref-to="8712429822744676433-2612311052" s="a" o="p"/>
+	</s>
+	<s id="8712429822744676433-2612311052-9">
+		<tl f="D" t="p" o="T8" c="BRB" n="86974"/>
+		<ar pt="2612311147" pp="1" l="RB57" fb="RB57" ppth="Tegernsee|Gmund(Tegernsee)|Finsterwald|Moosrain|Schaftlach|Warngau|Holzkirchen|München-Solln"/>
+		<dp pt="2612311148" pp="1" l="RB57" fb="RB57" ppth="München Donnersbergerbrücke|München Hbf Gl.27-36"/>
+		<tra t="v" id="-5003233719255011508" ref-from="-6944681108102842441-2612311047" s="a" o="p"/>
+	</s>
+	<s id="-83100021498782990-2612311054-4">
+		<tl f="S" t="p" o="800725" c="S" n="6746"/>
+		<ar pt="2612311102" pp="2" l="S7" fb="S7" ppth="München Hbf Gl.27-36|München Donnersbergerbrücke|München Heimeranplatz"/>
+		<dp pt="2612311102" pp="2" l="S7" fb="S7" ppth="München-Mittersendling|München Siemenswerke|München-Solln|Großhesselohe Isartalbf|Pullach|Höllriegelskreuth|Buchenhain|Baierbrunn|Hohenschäftlarn|Ebenhausen-Schäftlarn|Icking|Wolfratshausen"/>
+	</s>
+	<s id="5961566689962017440-2612311102-3">
+		<tl f="D" t="p" o="T8" c="BRB" n="86969"/>
+		<ar pt="2612311109" pp="2" l="RB57" fb="RB57" wings="-1455149380959837433-2612311102" ppth="München Hbf Gl.27-36|München Donnersbergerbrücke"/>
+		<dp pt="2612311110" pp="2" l="RB57" fb="RB57" wings="-1455149380959837433-2612311102" ppth="München-Solln|Holzkirchen|Warngau|Schaftlach|Moosrain|Finsterwald|Gmund(Tegernsee)|Tegernsee"/>
+		<tra t="v" id="-5418388244073279709" ref-to="-1455149380959837433-2612311102" s="a" o="p"/>
+	</s>
+	<s id="-1455149380959837433-2612311102-3">
+		<tl f="D" t="p" o="T8" c="BRB" n="86869"/>
+		<ar pt="2612311109" pp="2" l="RB56" fb="RB56" ppth="München Hbf Gl.27-36|München Donnersbergerbrücke"/>
+		<dp pt="2612311110" pp="2" l="RB56" fb="RB56" ppth="München-Solln|Holzkirchen|Warngau|Schaftlach|Reichersbeuern|Bad Tölz|Gaißach|Obergries|Lenggries"/>
+		<tra t="v" id="-5418388244073279709" ref-from="5961566689962017440-2612311102" s="a" o="p"/>
+	</s>
+	<s id="-5774702192116733817-2612311103-13">
+		<tl f="S" t="p" o="800725" c="S" n="6753"/>
+		<ar pt="2612311137" pp="1" l="S7" fb="S7" ppth="Wolfratshausen|Icking|Ebenhausen-Schäftlarn|Hohenschäftlarn|Baierbrunn|Buchenhain|Höllriegelskreuth|Pullach|Großhesselohe Isartalbf|München-Solln|München Siemenswerke|München-Mittersendling"/>
+		<dp pt="2612311137" pp="1" l="S7" fb="S7" ppth="München Heimeranplatz|München Donnersbergerbrücke|München Hbf Gl.27-36"/>
+	</s>
+	<s id="516822104165960779-2612311114-4">
+		<tl f="S" t="p" o="800725" c="S" n="6748"/>
+		<ar pt="2612311122" pp="2" l="S7" fb="S7" ppth="München Hbf Gl.27-36|München Donnersbergerbrücke|München Heimeranplatz"/>
+		<dp pt="2612311122" pp="2" l="S7" fb="S7" ppth="München-Mittersendling|München Siemenswerke|München-Solln|Großhesselohe Isartalbf|Pullach|Höllriegelskreuth|Buchenhain|Baierbrunn|Hohenschäftlarn|Ebenhausen-Schäftlarn|Icking|Wolfratshausen"/>
+	</s>
+	<s id="6226619372014232549-2612311123-13">
+		<tl f="S" t="p" o="800725" c="S" n="6755"/>
+		<ar pt="2612311157" pp="1" l="S7" fb="S7" ppth="Wolfratshausen|Icking|Ebenhausen-Schäftlarn|Hohenschäftlarn|Baierbrunn|Buchenhain|Höllriegelskreuth|Pullach|Großhesselohe Isartalbf|München-Solln|München Siemenswerke|München-Mittersendling"/>
+		<dp pt="2612311157" pp="1" l="S7" fb="S7" ppth="München Heimeranplatz|München Donnersbergerbrücke|München Hbf Gl.27-36"/>
+	</s>
+	<s id="-7196650657868206448-2612311129-3">
+		<tl f="D" t="p" o="T8" c="BRB" n="86971"/>
+		<ar pt="2612311136" pp="2" l="RB57" fb="RB57" wings="8437550250042278279-2612311129" ppth="München Hbf Gl.27-36|München Donnersbergerbrücke"/>
+		<dp pt="2612311137" pp="2" l="RB57" fb="RB57" wings="8437550250042278279-2612311129" ppth="München-Solln|Holzkirchen|Warngau|Schaftlach|Moosrain|Finsterwald|Gmund(Tegernsee)|Tegernsee"/>
+		<tra t="v" id="-3459038981763956236" ref-from="-3051904338086819893-2612311129" s="a" o="p"/>
+		<tra t="v" id="350426017597330509" ref-to="8437550250042278279-2612311129" s="a" o="p"/>
+	</s>
+	<s id="-3051904338086819893-2612311129-3">
+		<tl f="D" t="p" o="T8" c="BRB" n="86871"/>
+		<ar pt="2612311136" pp="2" l="RB56" fb="RB56" wings="-7196650657868206448-2612311129|8437550250042278279-2612311129" ppth="München Hbf Gl.27-36|München Donnersbergerbrücke"/>
+		<dp pt="2612311137" pp="2" l="RB56" fb="RB56" wings="-7196650657868206448-2612311129|8437550250042278279-2612311129" ppth="München-Solln|Holzkirchen|Warngau|Schaftlach|Reichersbeuern|Bad Tölz|Gaißach|Obergries|Lenggries"/>
+		<tra t="v" id="-6440955619032867296" ref-to="8437550250042278279-2612311129" s="a" o="p"/>
+		<tra t="v" id="-3459038981763956236" ref-to="-7196650657868206448-2612311129" s="a" o="p"/>
+	</s>
+	<s id="8437550250042278279-2612311129-3">
+		<tl f="D" t="p" o="T8" c="BRB" n="77371"/>
+		<ar pt="2612311136" pp="2" l="RB55" fb="RB55" ppth="München Hbf Gl.27-36|München Donnersbergerbrücke"/>
+		<dp pt="2612311137" pp="2" l="RB55" fb="RB55" ppth="München-Solln|Holzkirchen|Darching|Miesbach|Agatharied|Hausham|Schliersee|Fischhausen-Neuhaus|Fischbachau|Geitau|Osterhofen(Oberbay)|Bayrischzell"/>
+		<tra t="v" id="-6440955619032867296" ref-from="-3051904338086819893-2612311129" s="a" o="p"/>
+		<tra t="v" id="350426017597330509" ref-from="-7196650657868206448-2612311129" s="a" o="p"/>
+	</s>
+	<s id="7436680740490650772-2612311134-4">
+		<tl f="S" t="p" o="800725" c="S" n="6750"/>
+		<ar pt="2612311142" pp="2" l="S7" fb="S7" ppth="München Hbf Gl.27-36|München Donnersbergerbrücke|München Heimeranplatz"/>
+		<dp pt="2612311142" pp="2" l="S7" fb="S7" ppth="München-Mittersendling|München Siemenswerke|München-Solln|Großhesselohe Isartalbf|Pullach|Höllriegelskreuth|Buchenhain|Baierbrunn|Hohenschäftlarn|Ebenhausen-Schäftlarn|Icking|Wolfratshausen"/>
+	</s>
+</timetable>
