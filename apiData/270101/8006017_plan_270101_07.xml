@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<timetable station="Untersteinach(b Stadtsteinach)">
+	<s id="-1014592381127973184-2701010559-14">
+		<tl f="N" t="p" o="800759" c="RE" n="3403"/>
+		<ar pt="2701010732" pp="1" l="RE32" fb="RE32" ppth="Nürnberg Hbf|Lauf(rechts Pegnitz)|Hersbruck(r Pegnitz)|Neuhaus(Pegnitz)|Pegnitz|Schnabelwaid|Creußen(Oberfr)|Bayreuth Hbf|Bindlach|Harsdorf|Trebgast|Neuenmarkt-Wirsberg|Ludwigschorgast"/>
+		<dp pt="2701010732" pp="1" l="RE32" fb="RE32" ppth="Kulmbach|Burgkunstadt|Lichtenfels|Bamberg"/>
+	</s>
+	<s id="3643530280569690631-2701010640-8">
+		<tl f="N" t="p" o="800759" c="RE" n="3001"/>
+		<ar pt="2701010727" pp="2" l="RE35" fb="RE35" wings="8294584516510842367-2701010640" ppth="Bamberg|Bad Staffelstein|Lichtenfels|Hochstadt-Marktzeuln|Burgkunstadt|Mainleus|Kulmbach"/>
+		<dp pt="2701010728" pp="2" l="RE35" fb="RE35" wings="8294584516510842367-2701010640" ppth="Ludwigschorgast|Neuenmarkt-Wirsberg|Marktschorgast|Stammbach|Münchberg|Schwarzenbach(Saale)|Hof Hbf"/>
+		<tra t="v" id="8357743349182981487" ref-to="8294584516510842367-2701010640" s="a" o="p"/>
+	</s>
+	<s id="8294584516510842367-2701010640-8">
+		<tl f="N" t="p" o="800759" c="RE" n="3400"/>
+		<ar pt="2701010727" pp="2" l="RE38" fb="RE38" ppth="Bamberg|Bad Staffelstein|Lichtenfels|Hochstadt-Marktzeuln|Burgkunstadt|Mainleus|Kulmbach"/>
+		<dp pt="2701010728" pp="2" l="RE38" fb="RE38" ppth="Ludwigschorgast|Neuenmarkt-Wirsberg|Trebgast|Harsdorf|Ramsenthal|Bindlach|Bayreuth Hbf|Pegnitz|Hersbruck(r Pegnitz)|Nürnberg Hbf"/>
+		<tra t="v" id="8357743349182981487" ref-from="3643530280569690631-2701010640" s="a" o="p"/>
+	</s>
+</timetable>

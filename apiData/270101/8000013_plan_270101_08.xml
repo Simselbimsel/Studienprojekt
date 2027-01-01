@@ -1,0 +1,113 @@
+<?xml version="1.0" ?>
+<timetable station="Augsburg Hbf">
+	<s id="4178793572863103484-2701010526-7">
+		<tl f="F" t="p" o="80" c="ICE" n="991"/>
+		<ar pt="2701010844" pp="4" fb="ICE 991" ppth="Wiesbaden Hbf|Mainz Hbf|Worms Hbf|Mannheim Hbf|Stuttgart Hbf|Ulm Hbf"/>
+		<dp pt="2701010846" pp="4" fb="ICE 991" ppth="München-Pasing|München Hbf"/>
+	</s>
+	<s id="-2725622426826997353-2701010625-18">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62731"/>
+		<ar pt="2701010809" pp="10" l="RB77" fb="RB77" ppth="Füssen|Weizern-Hopferau|Seeg|Lengenwang|Leuterschach|Marktoberdorf Schule|Marktoberdorf|Marktoberdorf Nord|Ebenhofen|Biessenhofen|Kaufbeuren|Buchloe|Schwabmünchen|Bobingen|Inningen|Augsburg Messe|Augsburg Morellstr."/>
+	</s>
+	<s id="-6283029571048682993-2701010639-17">
+		<tl f="N" t="p" o="800765" c="RE" n="59115"/>
+		<ar pt="2701010828" pp="8" l="RE16" fb="RE16" ppth="Nürnberg Hbf|Schwabach|Roth|Unterheckenhofen|Georgensgmünd|Mühlstetten|Pleinfeld|Ellingen(Bay)|Weißenburg(Bay)|Treuchtlingen|Otting-Weilheim|Donauwörth|Mertingen Bahnhof|Nordendorf|Meitingen|Augsburg-Oberhausen"/>
+	</s>
+	<s id="5797052102738224636-2701010707-8">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57505"/>
+		<ar pt="2701010818" pp="8" l="RE71" fb="RE71" wings="-8403814876657697618-2701010735" ppth="Memmingen|Sontheim(Schwab)|Stetten(Schwab)|Mindelheim|Rammingen(Bay)|Türkheim(Bay)Bf|Buchloe"/>
+		<tra t="v" id="-6983199114803206793" ref-to="-8403814876657697618-2701010735" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-2045770177944939071-2701010715-19">
+		<tl f="D" t="p" o="Y8" c="BRB" n="86522"/>
+		<ar pt="2701010836" pp="5" l="RB67" fb="RB67" ppth="Weilheim(Oberbay)|Raisting|Dießen|St Alban|Riederau|Utting|Schondorf(Bay)|St Ottilien|Geltendorf|Walleshausen|Egling|Schmiechen(Schwab)|Merching|Mering|Mering-St Afra|Kissing|Augsburg-Hochzoll|Augsburg Haunstetterstraße"/>
+		<dp pt="2701010840" pp="5" l="RB67" fb="RB67" ppth="Augsburg-Oberhausen"/>
+	</s>
+	<s id="4081821521989284129-2701010719-18">
+		<tl t="p" o="GYRE" c="ARV" n="57033"/>
+		<ar pt="2701010833" pp="9" l="RE9" fb="RE9" ppth="Ulm Hbf|Neu-Ulm|Nersingen|Leipheim|Günzburg|Offingen|Mindelaltheim|Burgau(Schwab)|Jettingen|Freihalden|Dinkelscherben|Kutzenhausen|Gessertshausen|Diedorf(Schwab)|Westheim(Schwab)|Neusäß|Augsburg-Oberhausen"/>
+		<dp pt="2701010838" pp="9" l="RE9" fb="RE9" ppth="Augsburg Haunstetterstraße|Augsburg-Hochzoll|Kissing|Mering-St Afra|Mering|München-Pasing|München Hbf"/>
+	</s>
+	<s id="1258542050866668145-2701010719-4">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3382"/>
+		<ar pt="2701010832" pp="6" l="RE17" fb="RE17" wings="-4944824062441369900-2701010719" ppth="Nürnberg Hbf|Treuchtlingen|Donauwörth"/>
+		<dp pt="2701010842" pp="6" l="RE17" fb="RE17" wings="-4944824062441369900-2701010719" ppth="Buchloe|Kaufbeuren|Biessenhofen|Günzach|Kempten(Allgäu)Hbf|Immenstadt|Blaichach(Allgäu)|Sonthofen|Fischen|Oberstdorf"/>
+		<tra t="v" id="-5809659998555307951" ref-to="-4944824062441369900-2701010719" s="a" o="p"/>
+	</s>
+	<s id="-4944824062441369900-2701010719-4">
+		<tl f="N" t="p" o="8007D5" c="RE" n="3284"/>
+		<ar pt="2701010832" pp="6" l="RE7" fb="RE7" ppth="Nürnberg Hbf|Treuchtlingen|Donauwörth"/>
+		<dp pt="2701010842" pp="6" l="RE7" fb="RE7" ppth="Buchloe|Kaufbeuren|Biessenhofen|Günzach|Kempten(Allgäu)Hbf|Immenstadt|Oberstaufen|Röthenbach(Allgäu)|Heimenkirch|Hergatz|Lindau-Insel|Lindau-Reutin"/>
+		<tra t="v" id="-5809659998555307951" ref-from="1258542050866668145-2701010719" s="a" o="p"/>
+	</s>
+	<s id="7806807968755635020-2701010720-12">
+		<tl t="p" o="GYRE" c="ARV" n="57031"/>
+		<ar pt="2701010800" pp="8" l="RB87" fb="RB87" ppth="Donauwörth|Bäumenheim|Mertingen Bahnhof|Nordendorf|Westendorf|Meitingen|Herbertshofen|Langweid(Lech)|Gablingen|Gersthofen|Augsburg-Oberhausen"/>
+		<dp pt="2701010806" pp="8" l="RB87" fb="RB87" ppth="Augsburg Haunstetterstraße|Augsburg-Hochzoll|Kissing|Mering-St Afra|Mering|Althegnenberg|Haspelmoor|Mammendorf|München-Pasing|München Hbf"/>
+	</s>
+	<s id="-8403814876657697618-2701010735-4">
+		<tl f="N" t="p" o="8007D5" c="RE" n="57525"/>
+		<ar pt="2701010818" pp="8" l="RE73" fb="RE73" ppth="Bad Wörishofen|Türkheim(Bay)Bf|Buchloe"/>
+		<tra t="v" id="-6983199114803206793" ref-from="5797052102738224636-2701010707" s="a" o="p" jt="s"/>
+	</s>
+	<s id="8724842793669349301-2701010736-8">
+		<tl t="p" o="GYRE" c="ARV" n="57218"/>
+		<ar pt="2701010818" pp="5" l="RE89" fb="RE89" ppth="München Hbf|München-Pasing|Mering|Mering-St Afra|Kissing|Augsburg-Hochzoll|Augsburg Haunstetterstraße"/>
+		<dp pt="2701010828" pp="5" l="RE89" fb="RE89" ppth="Augsburg-Oberhausen|Meitingen|Nordendorf|Mertingen Bahnhof|Donauwörth|Wörnitzstein|Ebermergen|Harburg(Schwab)|Hoppingen|Möttingen|Nördlingen|Pflaumloch|Trochtelfingen(b Bopfingen)|Bopfingen|Aufhausen(Württ)|Lauchheim|Westhausen|Goldshöfe|Wasseralfingen|Aalen Hbf"/>
+		<tra t="v" id="-3135185945204569333" ref-from="-1597256628065921253-2701010736" s="a" o="p"/>
+	</s>
+	<s id="-1597256628065921253-2701010736-8">
+		<tl t="p" o="GYRE" c="ARV" n="57118"/>
+		<ar pt="2701010818" pp="5" l="RE80" fb="RE80" wings="8724842793669349301-2701010736" ppth="München Hbf|München-Pasing|Mering|Mering-St Afra|Kissing|Augsburg-Hochzoll|Augsburg Haunstetterstraße"/>
+		<dp pt="2701010828" pp="5" l="RE80" fb="RE80" wings="8724842793669349301-2701010736" ppth="Augsburg-Oberhausen|Meitingen|Nordendorf|Mertingen Bahnhof|Donauwörth|Otting-Weilheim|Treuchtlingen|Gunzenhausen|Muhr am See|Triesdorf|Ansbach|Oberdachstetten|Burgbernheim-Wildbad|Steinach(bei Rothenburg ob der Tauber)|Uffenheim|Marktbreit|Ochsenfurt|Goßmannsdorf|Winterhausen|Würzburg-Heidingsfeld Ost|Würzburg Süd|Würzburg Hbf"/>
+		<tra t="v" id="-3135185945204569333" ref-to="8724842793669349301-2701010736" s="a" o="p"/>
+	</s>
+	<s id="7606360707180959237-2701010747-2">
+		<tl f="F" t="p" o="80" c="ICE" n="2092"/>
+		<ar pt="2701010815" pp="3" fb="ICE 2092" ppth="München Hbf"/>
+		<dp pt="2701010817" pp="3" fb="ICE 2092" ppth="Günzburg|Ulm Hbf|Stuttgart Hbf|Heidelberg Hbf|Weinheim(Bergstr)Hbf|Bensheim|Darmstadt Hbf|Frankfurt(Main)Hbf"/>
+	</s>
+	<s id="-5130438489673986793-2701010759-11">
+		<tl t="p" o="GYRB" c="ARV" n="57120"/>
+		<ar pt="2701010846" pp="5" l="RB87" fb="RB87" ppth="München Hbf|München-Pasing|Mammendorf|Haspelmoor|Althegnenberg|Mering|Mering-St Afra|Kissing|Augsburg-Hochzoll|Augsburg Haunstetterstraße"/>
+		<dp pt="2701010853" pp="5" l="RB87" fb="RB87" ppth="Augsburg-Oberhausen|Gersthofen|Gablingen|Langweid(Lech)|Herbertshofen|Meitingen|Westendorf|Nordendorf|Mertingen Bahnhof|Bäumenheim|Donauwörth"/>
+	</s>
+	<s id="133237317506932167-2701010803-3">
+		<tl f="D" t="p" o="Y8" c="BRB" n="55811"/>
+		<ar pt="2701010810" pp="501" l="RB13" fb="RB13" ppth="Augsburg-Hochzoll|Augsburg Haunstetterstraße"/>
+	</s>
+	<s id="-3992968780146420343-2701010806-10">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62917"/>
+		<ar pt="2701010842" pp="12" l="RB69" fb="RB69" ppth="Kaufering|Klosterlechfeld|Lagerlechfeld|Graben(Lechfeld)Gewerbepark|Oberottmarshausen|Bobingen|Inningen|Augsburg Messe|Augsburg Morellstr."/>
+	</s>
+	<s id="4562228920219103769-2701010809-1">
+		<tl f="N" t="p" o="8007D4" c="RE" n="57406"/>
+		<dp pt="2701010809" pp="9" l="RE79" fb="RE79" ppth="Bobingen|Schwabmünchen|Buchloe|Kaufbeuren|Kempten(Allgäu)Hbf"/>
+	</s>
+	<s id="5823908498632410012-2701010813-1">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62914"/>
+		<dp pt="2701010813" pp="12" l="RB69" fb="RB69" ppth="Augsburg Morellstr.|Augsburg Messe|Inningen|Bobingen|Oberottmarshausen|Graben(Lechfeld)Gewerbepark|Lagerlechfeld|Klosterlechfeld|Kaufering"/>
+	</s>
+	<s id="-8086443416933775487-2701010813-2">
+		<tl f="D" t="p" o="Y8" c="BRB" n="86521"/>
+		<ar pt="2701010815" pp="6" l="RB67" fb="RB67" ppth="Augsburg-Oberhausen"/>
+		<dp pt="2701010818" pp="6" l="RB67" fb="RB67" ppth="Augsburg Haunstetterstraße|Augsburg-Hochzoll|Kissing|Mering-St Afra|Mering|Merching|Schmiechen(Schwab)|Egling|Walleshausen|Geltendorf|St Ottilien|Schondorf(Bay)|Utting|Riederau|St Alban|Dießen|Raisting|Weilheim(Oberbay)"/>
+	</s>
+	<s id="-1202781486977583710-2701010819-2">
+		<tl f="F" t="p" o="80" c="ICE" n="1010"/>
+		<ar pt="2701010847" pp="3" fb="ICE 1010" ppth="München Hbf"/>
+		<dp pt="2701010849" pp="3" fb="ICE 1010" ppth="Ulm Hbf|Stuttgart Hbf|Mannheim Hbf|Frankfurt(M) Flughafen Fernbf|Köln Messe/Deutz Gl.11-12|Düsseldorf Hbf|Duisburg Hbf|Essen Hbf|Bochum Hbf|Dortmund Hbf"/>
+	</s>
+	<s id="-7077144675113108194-2701010825-1">
+		<tl t="p" o="GYRE" c="ARV" n="57122"/>
+		<dp pt="2701010825" pp="7" l="RE9" fb="RE9" ppth="Augsburg-Oberhausen|Neusäß|Westheim(Schwab)|Diedorf(Schwab)|Gessertshausen|Kutzenhausen|Dinkelscherben|Freihalden|Jettingen|Burgau(Schwab)|Mindelaltheim|Offingen|Günzburg|Leipheim|Nersingen|Neu-Ulm|Ulm Hbf"/>
+	</s>
+	<s id="5983384619014649250-2701010842-1">
+		<tl f="D" t="p" o="Y8" c="BRB" n="55812"/>
+		<dp pt="2701010842" pp="501" l="RB13" fb="RB13" ppth="Augsburg Haunstetterstraße|Augsburg-Hochzoll"/>
+	</s>
+	<s id="4279783553872471962-2701010847-1">
+		<tl f="D" t="p" o="Y8" c="BRB" n="62730"/>
+		<dp pt="2701010847" pp="10" l="RB77" fb="RB77" ppth="Augsburg Morellstr.|Augsburg Messe|Inningen|Bobingen|Schwabmünchen|Buchloe|Kaufbeuren|Biessenhofen|Ebenhofen|Marktoberdorf Nord|Marktoberdorf|Marktoberdorf Schule|Leuterschach|Lengenwang|Seeg|Weizern-Hopferau|Füssen"/>
+	</s>
+</timetable>
