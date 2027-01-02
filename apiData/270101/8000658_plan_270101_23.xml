@@ -1,0 +1,35 @@
+<?xml version="1.0" ?>
+<timetable station="Augsburg Haunstetterstraße">
+	<s id="-4021240020148242656-2701012215-18">
+		<tl f="D" t="p" o="Y8" c="BRB" n="86598"/>
+		<ar pt="2701012334" pp="3" l="RB67" fb="RB67" ppth="Weilheim(Oberbay)|Raisting|Dießen|St Alban|Riederau|Utting|Schondorf(Bay)|St Ottilien|Geltendorf|Walleshausen|Egling|Schmiechen(Schwab)|Merching|Mering|Mering-St Afra|Kissing|Augsburg-Hochzoll"/>
+		<dp pt="2701012335" pp="3" l="RB67" fb="RB67" ppth="Augsburg Hbf|Augsburg-Oberhausen"/>
+	</s>
+	<s id="8845501227344492071-2701012219-19">
+		<tl t="p" o="GYRE" c="ARV" n="57089"/>
+		<ar pt="2701012351" pp="4" l="RE9" fb="RE9" ppth="Ulm Hbf|Neu-Ulm|Nersingen|Leipheim|Günzburg|Offingen|Mindelaltheim|Burgau(Schwab)|Jettingen|Freihalden|Dinkelscherben|Kutzenhausen|Gessertshausen|Diedorf(Schwab)|Westheim(Schwab)|Neusäß|Augsburg-Oberhausen|Augsburg Hbf"/>
+		<dp pt="2701012352" pp="4" l="RE9" fb="RE9" ppth="Augsburg-Hochzoll|Kissing|Mering-St Afra|Mering|Althegnenberg|Haspelmoor|Mammendorf|München-Pasing|München Hbf"/>
+	</s>
+	<s id="4319848304629506163-2701012258-10">
+		<tl t="p" o="GYRB" c="ARV" n="57348"/>
+		<ar pt="2701012343" pp="3" l="RB87" fb="RB87" ppth="München Hbf|München-Pasing|Mammendorf|Haspelmoor|Althegnenberg|Mering|Mering-St Afra|Kissing|Augsburg-Hochzoll"/>
+		<dp pt="2701012344" pp="3" l="RB87" fb="RB87" ppth="Augsburg Hbf"/>
+		<tra t="v" id="3597051982791998316" ref-from="-6329238457590838329-2701012258" s="a" o="p"/>
+	</s>
+	<s id="-6329238457590838329-2701012258-10">
+		<tl t="p" o="GYRE" c="ARV" n="57088"/>
+		<ar pt="2701012343" pp="3" l="RE9" fb="RE9" wings="4319848304629506163-2701012258" ppth="München Hbf|München-Pasing|Mammendorf|Haspelmoor|Althegnenberg|Mering|Mering-St Afra|Kissing|Augsburg-Hochzoll"/>
+		<dp pt="2701012344" pp="3" l="RE9" fb="RE9" wings="4319848304629506163-2701012258" ppth="Augsburg Hbf|Augsburg-Oberhausen|Neusäß|Westheim(Schwab)|Diedorf(Schwab)|Gessertshausen|Kutzenhausen|Dinkelscherben|Freihalden|Jettingen|Burgau(Schwab)|Mindelaltheim|Offingen|Günzburg|Leipheim|Nersingen|Neu-Ulm|Ulm Hbf"/>
+		<tra t="v" id="3597051982791998316" ref-to="4319848304629506163-2701012258" s="a" o="p"/>
+	</s>
+	<s id="3167520098660768515-2701012302-2">
+		<tl f="D" t="p" o="Y8" c="BRB" n="55865"/>
+		<ar pt="2701012305" pp="1" l="RB13" fb="RB13" ppth="Augsburg-Hochzoll"/>
+		<dp pt="2701012305" pp="1" l="RB13" fb="RB13" ppth="Augsburg Hbf"/>
+	</s>
+	<s id="8732183210536966340-2701012312-3">
+		<tl f="D" t="p" o="Y8" c="BRB" n="86593"/>
+		<ar pt="2701012321" pp="4" l="RB67" fb="RB67" ppth="Augsburg-Oberhausen|Augsburg Hbf"/>
+		<dp pt="2701012321" pp="4" l="RB67" fb="RB67" ppth="Augsburg-Hochzoll|Kissing|Mering-St Afra|Mering|Merching|Schmiechen(Schwab)|Egling|Walleshausen|Geltendorf|St Ottilien|Schondorf(Bay)|Utting|Riederau|St Alban|Dießen|Raisting|Weilheim(Oberbay)"/>
+	</s>
+</timetable>
